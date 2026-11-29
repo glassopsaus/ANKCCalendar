@@ -1,7 +1,7 @@
 {
-  "generated": "2026-11-28T22:28:03+00:00",
+  "generated": "2026-11-29T22:32:25+00:00",
   "year": 2026,
-  "count": 2791,
+  "count": 2792,
   "sources": [
     {
       "name": "Dogs ACT",
@@ -40772,7 +40772,7 @@
       "is_past": true,
       "schedule_url": "https://www.topdogevents.com.au/trials/2248/schedule/get",
       "catalogue_url": "https://www.topdogevents.com.au/trials/2248/catalogue/get",
-      "club": "West Coast Dog Sports"
+      "club": "WCDS Sprint Dog Trial"
     },
     {
       "title": "Yuggera \u2013 Scent Work",
@@ -42557,11 +42557,10 @@
       "verified": true,
       "closes": "2026-11-20",
       "entry_url": "https://www.showmanager.com.au/events/PublicEvents/Details/49962",
-      "schedule_url": "https://dkw0th85j7rqd.cloudfront.net/documents/ap-southeast-2:92b48c4e-93b5-4f85-9486-a3c898536385/50979-SCHEDULE-Sunshine-Coast-Dog-Obedience-Club-Inc-(Trial-1)-(QLD)-V1.pdf",
-      "catalogue_url": "https://cdn.showmanager.com.au/public-files/events/49962/SunshineCoastDogObedienceClubIncTrial1_28-Nov-2026_RO_49962_Catalogue_fRPNtC_8q0KEq4PTKefqWQ.pdf",
-      "address": "Ballinger Rd Sports, Balllinger Rd, Buderim, 4560, QLD",
       "open_now": false,
-      "is_past": true
+      "is_past": true,
+      "schedule_url": "https://dkw0th85j7rqd.cloudfront.net/documents/ap-southeast-2:92b48c4e-93b5-4f85-9486-a3c898536385/50979-SCHEDULE-Sunshine-Coast-Dog-Obedience-Club-Inc-(Trial-1)-(QLD)-V1.pdf",
+      "catalogue_url": "https://cdn.showmanager.com.au/public-files/events/49962/SunshineCoastDogObedienceClubIncTrial1_28-Nov-2026_RO_49962_Catalogue_fRPNtC_8q0KEq4PTKefqWQ.pdf"
     },
     {
       "title": "Sunshine Coast \u2013 Trick Dog",
@@ -42584,11 +42583,10 @@
       "verified": true,
       "closes": "2026-11-20",
       "entry_url": "https://www.showmanager.com.au/events/PublicEvents/Details/49964",
-      "schedule_url": "https://dkw0th85j7rqd.cloudfront.net/documents/ap-southeast-2:92b48c4e-93b5-4f85-9486-a3c898536385/50981-SCHEDULE-Sunshine-Coast-Dog-Obedience-Club-Inc-(Trial-1)-(QLD)-V1.pdf",
-      "catalogue_url": "https://cdn.showmanager.com.au/public-files/events/49964/SunshineCoastDogObedienceClubIncTrial1_28-Nov-2026_TRICK_49964_Catalogue_SLSjlfpE70iz2prnyBieZA.pdf",
-      "address": "Ballinger Rd Sports, Balllinger Rd, Buderim, 4560, QLD",
       "open_now": false,
-      "is_past": true
+      "is_past": true,
+      "schedule_url": "https://dkw0th85j7rqd.cloudfront.net/documents/ap-southeast-2:92b48c4e-93b5-4f85-9486-a3c898536385/50981-SCHEDULE-Sunshine-Coast-Dog-Obedience-Club-Inc-(Trial-1)-(QLD)-V1.pdf",
+      "catalogue_url": "https://cdn.showmanager.com.au/public-files/events/49964/SunshineCoastDogObedienceClubIncTrial1_28-Nov-2026_TRICK_49964_Catalogue_SLSjlfpE70iz2prnyBieZA.pdf"
     },
     {
       "title": "29/11/2026",
@@ -42609,7 +42607,7 @@
       "verified": false,
       "entry_url": "https://tasdogs.com/2026/11/29/dogs-australia-herding-proposed-rule-amendments/",
       "open_now": false,
-      "is_past": false,
+      "is_past": true,
       "club": "29/11/2026"
     },
     {
@@ -42634,7 +42632,30 @@
       "verified": false,
       "entry_url": null,
       "open_now": false,
-      "is_past": false
+      "is_past": true
+    },
+    {
+      "title": "Dogs Australia \u2013 Retrieving \ufffd...",
+      "start": "2026-11-29",
+      "end": "2026-11-29",
+      "location": "",
+      "url": "https://tasdogs.com/2026/11/29/dogs-australia-retrieving-field-trial-hall-of-fame-2026/",
+      "category": "Retrieving",
+      "region": "TAS",
+      "source": "Dogs Tasmania",
+      "color": "#c8632a",
+      "cancelled": false,
+      "breed_group": "Group 3 (Gundogs)",
+      "sources": [
+        "Dogs Tasmania"
+      ],
+      "status": "approved_not_open",
+      "status_label": "Approved (unverified)",
+      "verified": false,
+      "entry_url": "https://tasdogs.com/2026/11/29/dogs-australia-retrieving-field-trial-hall-of-fame-2026/",
+      "open_now": false,
+      "is_past": true,
+      "club": "Dogs Australia \u2013 Retrieving \ufffd..."
     },
     {
       "title": "Oxley Dog Training Club SW 1st December 2026",
@@ -42774,16 +42795,16 @@
       "region": "WA",
       "color": "#16887a",
       "closes": "2026-11-30",
-      "topdog_open": true,
+      "topdog_open": false,
       "source": "Top Dog Events",
       "sources": [
         "Top Dog Events"
       ],
-      "status": "open",
-      "status_label": "Open (verified)",
+      "status": "closing_today",
+      "status_label": "Closing today",
       "verified": true,
       "entry_url": "https://www.topdogevents.com.au/trials/2315",
-      "open_now": true,
+      "open_now": false,
       "is_past": false,
       "club": "CASSA Events"
     },
@@ -42849,8 +42870,8 @@
       "sources": [
         "Top Dog Events"
       ],
-      "status": "closing_today",
-      "status_label": "Closing today",
+      "status": "closed",
+      "status_label": "Entries closed",
       "verified": true,
       "entry_url": "https://www.topdogevents.com.au/trials/2237",
       "open_now": false,
@@ -43082,8 +43103,8 @@
         "Dogs Queensland (trial calendar)",
         "Show Manager"
       ],
-      "status": "open",
-      "status_label": "Open (verified)",
+      "status": "closing_today",
+      "status_label": "Closing today",
       "verified": true,
       "closes": "2026-11-30",
       "entry_url": "https://www.showmanager.com.au/events/PublicEvents/Details/50193",
@@ -58886,11 +58907,11 @@
       "is_past": true
     },
     {
-      "title": "Dogs NSW SprintDog (TM) Working Party",
-      "club": "Dogs NSW SprintDog (TM) Working Party",
+      "title": "Dogs NSW SprintDog (TM) Working Party SprintDog Trial",
+      "club": "Dogs NSW SprintDog (TM) Working Party SprintDog Trial",
       "start": "2026-11-28",
       "end": "2026-11-28",
-      "location": "Orchard Hills, 44 Luddenham Rd, Orchard Hills, 2759, NSW",
+      "location": "",
       "url": "https://www.showmanager.com.au/events/PublicEvents/Details/50401",
       "category": "Sprint",
       "region": "NSW",
@@ -58905,19 +58926,19 @@
       "verified": true,
       "closes": "2026-11-10",
       "entry_url": "https://www.showmanager.com.au/events/PublicEvents/Details/50401",
-      "schedule_url": "https://cdn.showmanager.com.au/public-files/events/50401/DogsNSWSprintDogTMWorkingPartySprintDogTrial_28-Nov-2026_SPRINT_50401_Schedule_20261125_9Bue88Ezv0OJ1IhidfvXLg.pdf",
-      "catalogue_url": "https://showmanagerservice.blob.core.windows.net/public-files/events/50401/DogsNSWSprintDogTMWorkingPartySprintDogTrial_28-Nov-2026_SPRINT_50401_Catalogue_G9TzTUp4OUWyfvFsKeXyfQ.pdf",
+      "schedule_url": null,
+      "catalogue_url": null,
       "classes": null,
-      "address": "Orchard Hills, 44 Luddenham Rd, Orchard Hills, 2759, NSW",
+      "address": null,
       "open_now": false,
       "is_past": true
     },
     {
-      "title": "All Star Dog Sports \u2013 Obedience",
-      "club": "All Star Dog Sports",
+      "title": "Obedience T1- Double the Fun - All Star Dog Sports",
+      "club": "Obedience T1- Double the Fun - All Star Dog Sports",
       "start": "2026-11-28",
       "end": "2026-11-28",
-      "location": "Orchard Hills, 44 Luddenham Rd, Orchard Hills, 2759, NSW",
+      "location": "",
       "url": "https://www.showmanager.com.au/events/PublicEvents/Details/50290",
       "category": "Obedience",
       "region": "NSW",
@@ -58932,19 +58953,19 @@
       "verified": true,
       "closes": "2026-11-23",
       "entry_url": "https://www.showmanager.com.au/events/PublicEvents/Details/50290",
-      "schedule_url": "https://cdn.showmanager.com.au/public-files/events/50290/ObedienceT1DoubletheFunAllStarDogSports_28-Nov-2026_OB_50290_Schedule_20261021_e7QQR9OMyE6D3Zjc7HDHmA.pdf",
-      "catalogue_url": "https://cdn.showmanager.com.au/public-files/events/50290/ObedienceT1DoubletheFunAllStarDogSports_28-Nov-2026_OB_50290_Catalogue_bEbSQw30ck2x6qbk09R81Q.pdf",
+      "schedule_url": null,
+      "catalogue_url": null,
       "classes": null,
-      "address": "Orchard Hills, 44 Luddenham Rd, Orchard Hills, 2759, NSW",
+      "address": null,
       "open_now": false,
       "is_past": true
     },
     {
-      "title": "All Star Dog Sports \u2013 Rally Obedience",
-      "club": "All Star Dog Sports",
+      "title": "Rally T1- Double the Fun - All Star Dog Sports \u2013 Rally Obedience",
+      "club": "Rally T1- Double the Fun - All Star Dog Sports",
       "start": "2026-11-28",
       "end": "2026-11-28",
-      "location": "Orchard Hills, 44 Luddenham Rd, Orchard Hills, 2759, NSW",
+      "location": "",
       "url": "https://www.showmanager.com.au/events/PublicEvents/Details/50292",
       "category": "Rally Obedience",
       "region": "NSW",
@@ -58959,10 +58980,10 @@
       "verified": true,
       "closes": "2026-11-23",
       "entry_url": "https://www.showmanager.com.au/events/PublicEvents/Details/50292",
-      "schedule_url": "https://cdn.showmanager.com.au/public-files/events/50290/ObedienceT1DoubletheFunAllStarDogSports_28-Nov-2026_OB_50290_Schedule_20261021_e7QQR9OMyE6D3Zjc7HDHmA.pdf",
-      "catalogue_url": "https://cdn.showmanager.com.au/public-files/events/50292/RallyT1DoubletheFunAllStarDogSports_28-Nov-2026_RO_50292_Catalogue_gxaGV-eip0i5ILVbxCVrJA.pdf",
+      "schedule_url": null,
+      "catalogue_url": null,
       "classes": null,
-      "address": "Orchard Hills, 44 Luddenham Rd, Orchard Hills, 2759, NSW",
+      "address": null,
       "open_now": false,
       "is_past": true
     },
@@ -58994,11 +59015,11 @@
       "is_past": true
     },
     {
-      "title": "All Star Dog Sports \u2013 Trick Dog",
-      "club": "All Star Dog Sports",
+      "title": "Tricks T1 - Double the Fun - All Star Dog Sports \u2013 Trick Dog",
+      "club": "Tricks T1 - Double the Fun - All Star Dog Sports",
       "start": "2026-11-28",
       "end": "2026-11-28",
-      "location": "Orchard Hills, 44 Luddenham Rd, Orchard Hills, 2759, NSW",
+      "location": "",
       "url": "https://www.showmanager.com.au/events/PublicEvents/Details/50294",
       "category": "Trick Dog",
       "region": "NSW",
@@ -59013,10 +59034,10 @@
       "verified": true,
       "closes": "2026-11-23",
       "entry_url": "https://www.showmanager.com.au/events/PublicEvents/Details/50294",
-      "schedule_url": "https://cdn.showmanager.com.au/public-files/events/50293/RallyT2DoubletheFunAllStarDogSports_28-Nov-2026_RO_50293_Schedule_20261021_o1aoacpJwkuHF5OJLCr5gA.pdf",
-      "catalogue_url": "https://cdn.showmanager.com.au/public-files/events/50294/TricksT1DoubletheFunAllStarDogSports_28-Nov-2026_TRICK_50294_Catalogue_7_ok2VaQCU2dRD01TeN5eA.pdf",
+      "schedule_url": null,
+      "catalogue_url": null,
       "classes": null,
-      "address": "Orchard Hills, 44 Luddenham Rd, Orchard Hills, 2759, NSW",
+      "address": null,
       "open_now": false,
       "is_past": true
     },
@@ -59041,18 +59062,18 @@
       "closes": "2026-11-23",
       "entry_url": "https://www.showmanager.com.au/events/PublicEvents/Details/50402",
       "schedule_url": "https://cdn.showmanager.com.au/public-files/events/50402/DogsNSWSprintDogTMWorkingPartySprintDogTrial_29-Nov-2026_SPRINT_50402_Schedule_20261125_Hxi7Ouv-uUmz8RytvMRt3Q.pdf",
-      "catalogue_url": "https://cdn.showmanager.com.au/public-files/events/50402/DogsNSWSprintDogTMWorkingPartySprintDogTrial_29-Nov-2026_SPRINT_50402_Catalogue_IjOP9C0O4UKslprDGSQvIw.pdf",
+      "catalogue_url": "https://showmanagerservice.blob.core.windows.net/public-files/events/50402/DogsNSWSprintDogTMWorkingPartySprintDogTrial_29-Nov-2026_SPRINT_50402_Catalogue_IjOP9C0O4UKslprDGSQvIw.pdf",
       "classes": null,
       "address": "Orchard Hills, 44 Luddenham Rd, Orchard Hills, 2759, NSW",
       "open_now": false,
-      "is_past": false
+      "is_past": true
     },
     {
-      "title": "The Golden Retriever Club of VIC Inc \u2013 Sprint",
-      "club": "The Golden Retriever Club of VIC Inc",
+      "title": "The Golden Retriever Club of VIC Inc - Sprintdog\u2122 Trial - Sunday",
+      "club": "The Golden Retriever Club of VIC Inc - Sprintdog\u2122 Trial - Sunday",
       "start": "2026-11-29",
       "end": "2026-11-29",
-      "location": "KCC Park, 655 Dandenong-Hastings Rd, Skye, 3977, VIC",
+      "location": "",
       "url": "https://www.showmanager.com.au/events/PublicEvents/Details/49656",
       "category": "Sprint",
       "region": "VIC",
@@ -59061,18 +59082,18 @@
         "Show Manager"
       ],
       "color": "#3aa657",
-      "cancelled": false,
-      "status": "closed",
-      "status_label": "Entries closed",
+      "cancelled": true,
+      "status": "cancelled",
+      "status_label": "Cancelled",
       "verified": true,
       "closes": "2026-11-19",
       "entry_url": "https://www.showmanager.com.au/events/PublicEvents/Details/49656",
-      "schedule_url": "https://cdn.showmanager.com.au/public-files/events/49655/TheGoldenRetrieverClubofVICIncSprintdogTrial_28-Nov-2026_SPRINT_49655_Schedule_20260808_OHnI5RYiV0i-yr_9nC_YBQ.pdf",
-      "catalogue_url": "https://cdn.showmanager.com.au/public-files/events/49656/TheGoldenRetrieverClubofVICIncSprintdogTrialSunday_29-Nov-2026_SPRINT_49656_Catalogue_qPqssaTpOEKiWRxeuOYjRQ.pdf",
+      "schedule_url": null,
+      "catalogue_url": null,
       "classes": null,
-      "address": "KCC Park, 655 Dandenong-Hastings Rd, Skye, 3977, VIC",
+      "address": null,
       "open_now": false,
-      "is_past": false
+      "is_past": true
     },
     {
       "title": "DV OTEC/FOOS \u2013 Rally Obedience",
@@ -59116,8 +59137,8 @@
       ],
       "color": "#c0392b",
       "cancelled": false,
-      "status": "closing_today",
-      "status_label": "Closing today",
+      "status": "closed",
+      "status_label": "Entries closed",
       "verified": true,
       "closes": "2026-11-29",
       "entry_url": "https://www.showmanager.com.au/events/PublicEvents/Details/49951",
@@ -59125,7 +59146,7 @@
       "catalogue_url": null,
       "classes": null,
       "address": "Dogs QLD Showgrounds, 247 King Avenue, Durack, 4077, QLD",
-      "open_now": true,
+      "open_now": false,
       "is_past": false
     },
     {
@@ -59143,8 +59164,8 @@
       ],
       "color": "#c0392b",
       "cancelled": false,
-      "status": "closing_today",
-      "status_label": "Closing today",
+      "status": "closed",
+      "status_label": "Entries closed",
       "verified": true,
       "closes": "2026-11-29",
       "entry_url": "https://www.showmanager.com.au/events/PublicEvents/Details/49949",
@@ -59152,7 +59173,7 @@
       "catalogue_url": null,
       "classes": null,
       "address": "Dogs QLD Showgrounds, 247 King Avenue, Durack, 4077, QLD",
-      "open_now": true,
+      "open_now": false,
       "is_past": false
     },
     {
@@ -69626,7 +69647,7 @@
       "verified": false,
       "entry_url": null,
       "open_now": false,
-      "is_past": false,
+      "is_past": true,
       "club": "Gosford City Canine Club \u2013 Conformation"
     },
     {
@@ -69697,7 +69718,7 @@
       "verified": false,
       "entry_url": null,
       "open_now": false,
-      "is_past": false,
+      "is_past": true,
       "club": "Cooma & District Kennel & Obedience Club"
     },
     {

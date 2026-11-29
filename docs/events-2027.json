@@ -1,5 +1,5 @@
 {
-  "generated": "2026-11-28T22:34:57+00:00",
+  "generated": "2026-11-29T22:39:21+00:00",
   "year": 2027,
   "count": 1828,
   "sources": [
@@ -1443,26 +1443,29 @@
       "club": "DOGS NSW, Amenities Building"
     },
     {
-      "title": "Redlands \u2013 Agility",
-      "club": "Redlands",
+      "title": "Redlands Double Jumping trial",
       "start": "2027-01-30",
       "end": "2027-01-30",
-      "location": "Queensland",
-      "url": "https://dogsqueensland.org.au/events/showtrial-dates/",
+      "location": "Redlands Dog Obedience Club Inc",
+      "url": "https://www.topdogevents.com.au/trials/2364",
       "category": "Agility",
-      "region": "QLD",
-      "source": "Dogs Queensland (trial calendar)",
-      "color": "#c0392b",
       "cancelled": false,
+      "region": "QLD",
+      "color": "#c0392b",
+      "closes": "2026-11-20",
+      "topdog_open": false,
+      "source": "Top Dog Events",
       "sources": [
+        "Top Dog Events",
         "Dogs Queensland (trial calendar)"
       ],
-      "status": "approved_not_open",
-      "status_label": "Approved (unverified)",
-      "verified": false,
-      "entry_url": null,
+      "status": "closed",
+      "status_label": "Entries closed",
+      "verified": true,
+      "entry_url": "https://www.topdogevents.com.au/trials/2364",
       "open_now": false,
-      "is_past": false
+      "is_past": false,
+      "club": "Redlands Dog Obedience Club Inc"
     },
     {
       "title": "Sutherland Shire Dog Training Club Inc \u2013 Dances with Dogs",
@@ -39922,6 +39925,33 @@
       "club": "Newcastle Toy & All Breeds Kennel Club \u2013 Conformation"
     },
     {
+      "title": "Sprintdog\u2122 Sub-committee RCH Fund raising (Sprint Dog Committee of DV) \u2013 Admin",
+      "club": "Sprintdog\u2122 Sub-committee RCH Fund raising (Sprint Dog Committee of DV) \u2013 Admin",
+      "start": "2027-01-03",
+      "end": "2027-01-03",
+      "location": "",
+      "url": "https://www.showmanager.com.au/events/publicevents?g=2",
+      "category": "Admin",
+      "region": "VIC",
+      "source": "Show Manager",
+      "sources": [
+        "Show Manager"
+      ],
+      "color": "#3aa657",
+      "cancelled": false,
+      "status": "listed",
+      "status_label": "Listed (verified)",
+      "verified": true,
+      "closes": "2027-01-03",
+      "entry_url": "https://www.showmanager.com.au/events/publicevents?g=2",
+      "schedule_url": null,
+      "catalogue_url": null,
+      "classes": null,
+      "address": null,
+      "open_now": false,
+      "is_past": false
+    },
+    {
       "title": "Sporting Terrier Club of QLD \u2013 Sprint",
       "club": "Sporting Terrier Club of QLD",
       "start": "2027-01-15",
@@ -39972,33 +40002,6 @@
       "catalogue_url": null,
       "classes": null,
       "address": "Dogs QLD Showgrounds, 247 King Avenue, Durack, 4077, QLD",
-      "open_now": false,
-      "is_past": false
-    },
-    {
-      "title": "DCV INC-INTRODUCTION TO SCENTWORK with Sonja Needs (Dobermann Club of Victoria Inc) \u2013 Scent Work",
-      "club": "DCV INC-INTRODUCTION TO SCENTWORK with Sonja Needs (Dobermann Club of Victoria Inc)",
-      "start": "2027-01-16",
-      "end": "2027-01-16",
-      "location": "",
-      "url": "https://www.showmanager.com.au/events/publicevents?g=2",
-      "category": "Scent Work",
-      "region": "VIC",
-      "source": "Show Manager",
-      "sources": [
-        "Show Manager"
-      ],
-      "color": "#3aa657",
-      "cancelled": false,
-      "status": "listed",
-      "status_label": "Listed (verified)",
-      "verified": true,
-      "closes": "2027-01-15",
-      "entry_url": "https://www.showmanager.com.au/events/publicevents?g=2",
-      "schedule_url": null,
-      "catalogue_url": null,
-      "classes": null,
-      "address": null,
       "open_now": false,
       "is_past": false
     },
