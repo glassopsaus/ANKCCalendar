@@ -1,7 +1,7 @@
 {
-  "generated": "2026-11-29T22:39:21+00:00",
+  "generated": "2026-12-01T06:35:57+00:00",
   "year": 2027,
-  "count": 1828,
+  "count": 1831,
   "sources": [
     {
       "name": "Dogs ACT",
@@ -86,32 +86,6 @@
       "open_now": false,
       "is_past": false,
       "club": "Dogs Victoria New Year Committee"
-    },
-    {
-      "title": "Hungarian Vizsla Club of SA SprintDogTM RAFFLE",
-      "start": "2027-01-02",
-      "end": "2027-01-06",
-      "location": "Hungarian Vizsla Club of SA Inc",
-      "url": "https://www.topdogevents.com.au/trials/2346",
-      "category": "Admin",
-      "cancelled": false,
-      "region": "SA",
-      "color": "#c9a227",
-      "closes": "2026-12-31",
-      "topdog_open": true,
-      "source": "Top Dog Events",
-      "breed_group": "Group 3 (Gundogs)",
-      "breed": "vizsla",
-      "sources": [
-        "Top Dog Events"
-      ],
-      "status": "open",
-      "status_label": "Open (verified)",
-      "verified": true,
-      "entry_url": "https://www.topdogevents.com.au/trials/2346",
-      "open_now": true,
-      "is_past": false,
-      "club": "Hungarian Vizsla Club of SA Inc"
     },
     {
       "title": "New Year's Resolutions 2027",
@@ -230,6 +204,32 @@
       "open_now": false,
       "is_past": false,
       "club": "Wollondilly All Breeds Kennel Club Inc \u2013 Conformation"
+    },
+    {
+      "title": "\ud83c\udf9f\ufe0f Hungarian Vizsla Club of SA SprintDog\u2122 Guaranteed Entry Raffle",
+      "start": "2027-01-02",
+      "end": "2027-01-06",
+      "location": "Hungarian Vizsla Club of SA Inc",
+      "url": "https://www.topdogevents.com.au/trials/2346",
+      "category": "Admin",
+      "cancelled": false,
+      "region": "SA",
+      "color": "#c9a227",
+      "closes": "2026-12-31",
+      "topdog_open": true,
+      "source": "Top Dog Events",
+      "breed_group": "Group 3 (Gundogs)",
+      "breed": "vizsla",
+      "sources": [
+        "Top Dog Events"
+      ],
+      "status": "open",
+      "status_label": "Open (verified)",
+      "verified": true,
+      "entry_url": "https://www.topdogevents.com.au/trials/2346",
+      "open_now": true,
+      "is_past": false,
+      "club": "Hungarian Vizsla Club of SA Inc"
     },
     {
       "title": "DOGS NSW Fast N Furious Working Party \u2013 Conformation",
@@ -1873,6 +1873,30 @@
       "open_now": false,
       "is_past": false,
       "club": "Bega Valley Kennel & Training Club Inc"
+    },
+    {
+      "title": "DWDCSA Sharon Carroll in Adelaide; 'The Thinking Dog, the Confident Handler'. Webinars and Workshop Mock",
+      "start": "2027-02-07",
+      "end": "2027-02-07",
+      "location": "Dances with Dogs Club of SA",
+      "url": "https://www.topdogevents.com.au/trials/2339",
+      "category": "Other",
+      "cancelled": false,
+      "region": "SA",
+      "color": "#c9a227",
+      "closes": "2027-01-05",
+      "topdog_open": true,
+      "source": "Top Dog Events",
+      "sources": [
+        "Top Dog Events"
+      ],
+      "status": "open",
+      "status_label": "Open (verified)",
+      "verified": true,
+      "entry_url": "https://www.topdogevents.com.au/trials/2339",
+      "open_now": true,
+      "is_past": false,
+      "club": "Dances with Dogs Club of SA"
     },
     {
       "title": "Open Show (All Breeds) Bunbury & Dist.DC \u2013 Conformation",
@@ -3766,26 +3790,29 @@
       "club": "Southern Obedience Dog Training Club"
     },
     {
-      "title": "Sprintdog \u2122 All breeds West Coast Dog Sports",
-      "club": "Sprintdog \u2122 All breeds West Coast Dog Sports",
+      "title": "Sprint Dog Trial",
       "start": "2027-03-06",
       "end": "2027-03-06",
-      "location": "Western Australia",
-      "url": "https://dogswest.com/dogswest/Members-Yearly_Show_Date_Calendars.htm",
+      "location": "602 Warton Road, Southern River, WA, 6110",
+      "url": "https://www.topdogevents.com.au/trials/2370",
       "category": "Sprint",
-      "region": "WA",
-      "source": "Dogs West (WA calendar)",
-      "color": "#16887a",
       "cancelled": false,
+      "region": "WA",
+      "color": "#16887a",
+      "closes": "2027-02-26",
+      "topdog_open": true,
+      "source": "Top Dog Events",
       "sources": [
+        "Top Dog Events",
         "Dogs West (WA calendar)"
       ],
-      "status": "approved_not_open",
-      "status_label": "Approved (unverified)",
-      "verified": false,
-      "entry_url": null,
-      "open_now": false,
-      "is_past": false
+      "status": "open",
+      "status_label": "Open (verified)",
+      "verified": true,
+      "entry_url": "https://www.topdogevents.com.au/trials/2370",
+      "open_now": true,
+      "is_past": false,
+      "club": "West Coast Dog Sports"
     },
     {
       "title": "Staffordshire Bull Terrier Club of Vic Inc",
@@ -5639,26 +5666,29 @@
       "club": "DOGS NSW Scent Work Working Party"
     },
     {
-      "title": "Sprintdog \u2122 All breeds West Coast Dog Sports",
-      "club": "Sprintdog \u2122 All breeds West Coast Dog Sports",
+      "title": "Sprint Dog Trial",
       "start": "2027-03-26",
       "end": "2027-03-26",
-      "location": "Western Australia",
-      "url": "https://dogswest.com/dogswest/Members-Yearly_Show_Date_Calendars.htm",
+      "location": "602 Warton Road, Southern River, WA, 6110",
+      "url": "https://www.topdogevents.com.au/trials/2369",
       "category": "Sprint",
-      "region": "WA",
-      "source": "Dogs West (WA calendar)",
-      "color": "#16887a",
       "cancelled": false,
+      "region": "WA",
+      "color": "#16887a",
+      "closes": "2027-03-19",
+      "topdog_open": true,
+      "source": "Top Dog Events",
       "sources": [
+        "Top Dog Events",
         "Dogs West (WA calendar)"
       ],
-      "status": "approved_not_open",
-      "status_label": "Approved (unverified)",
-      "verified": false,
-      "entry_url": null,
-      "open_now": false,
-      "is_past": false
+      "status": "open",
+      "status_label": "Open (verified)",
+      "verified": true,
+      "entry_url": "https://www.topdogevents.com.au/trials/2369",
+      "open_now": true,
+      "is_past": false,
+      "club": "West Coast Dog Sports"
     },
     {
       "title": "Agility Dog Club of Victoria",
@@ -31124,8 +31154,8 @@
       "is_past": false
     },
     {
-      "title": "Championship & Open Show Dachshund Club \u2013 Conformation",
-      "club": "Championship & Open Show Dachshund Club \u2013 Conformation",
+      "title": "Championship & Open Show Bull Terrier Club \u2013 Conformation",
+      "club": "Championship & Open Show Bull Terrier Club \u2013 Conformation",
       "start": "2027-09-11",
       "end": "2027-09-11",
       "location": "Western Australia",
@@ -31135,8 +31165,8 @@
       "source": "Dogs West (WA calendar)",
       "color": "#16887a",
       "cancelled": false,
-      "breed_group": "Group 4 (Hounds)",
-      "breed": "dachshund",
+      "breed_group": "Group 2 (Terriers)",
+      "breed": "bull terrier",
       "sources": [
         "Dogs West (WA calendar)"
       ],
@@ -39925,6 +39955,33 @@
       "club": "Newcastle Toy & All Breeds Kennel Club \u2013 Conformation"
     },
     {
+      "title": "Poodle Club of Victoria Inc \u2013 Trick Dog",
+      "club": "Poodle Club of Victoria Inc",
+      "start": "2027-01-03",
+      "end": "2027-01-03",
+      "location": "KCC Park, 655 Dandenong-Hastings Rd, Skye, 3977, VIC",
+      "url": "https://www.showmanager.com.au/events/PublicEvents/Details/50501",
+      "category": "Trick Dog",
+      "region": "VIC",
+      "source": "Show Manager",
+      "sources": [
+        "Show Manager"
+      ],
+      "color": "#3aa657",
+      "cancelled": false,
+      "status": "open",
+      "status_label": "Open (verified)",
+      "verified": true,
+      "closes": "2027-12-24",
+      "entry_url": "https://www.showmanager.com.au/events/PublicEvents/Details/50501",
+      "schedule_url": "https://cdn.showmanager.com.au/public-files/events/50501/PoodleClubofVictoriaInc_03-Jan-2027_TRICK_50501_Schedule_20261127_uxzL9b2s40GNOhDO6s_zFg.pdf",
+      "catalogue_url": null,
+      "classes": null,
+      "address": "KCC Park, 655 Dandenong-Hastings Rd, Skye, 3977, VIC",
+      "open_now": true,
+      "is_past": false
+    },
+    {
       "title": "Sprintdog\u2122 Sub-committee RCH Fund raising (Sprint Dog Committee of DV) \u2013 Admin",
       "club": "Sprintdog\u2122 Sub-committee RCH Fund raising (Sprint Dog Committee of DV) \u2013 Admin",
       "start": "2027-01-03",
@@ -40080,6 +40137,33 @@
       "closes": "2027-01-04",
       "entry_url": "https://www.showmanager.com.au/events/PublicEvents/Details/50347",
       "schedule_url": "https://cdn.showmanager.com.au/public-files/events/50347/FieldSpanielClubofNSWSprintDogTMTrial_31-Jan-2027_SPRINT_50347_Schedule_20261108_33gcriEUI0aHsVXL3SKOIg.pdf",
+      "catalogue_url": null,
+      "classes": null,
+      "address": "Bill Spilstead Complex, Luddenham Rd, Orchard Hills, 2748, NSW",
+      "open_now": true,
+      "is_past": false
+    },
+    {
+      "title": "Bull Terrier Club Inc (NSW) \u2013 Sprint",
+      "club": "Bull Terrier Club Inc (NSW)",
+      "start": "2027-03-28",
+      "end": "2027-03-28",
+      "location": "Bill Spilstead Complex, Luddenham Rd, Orchard Hills, 2748, NSW",
+      "url": "https://www.showmanager.com.au/events/PublicEvents/Details/50509",
+      "category": "Sprint",
+      "region": "NSW",
+      "source": "Show Manager",
+      "sources": [
+        "Show Manager"
+      ],
+      "color": "#7a3ea6",
+      "cancelled": false,
+      "status": "open",
+      "status_label": "Open (verified)",
+      "verified": true,
+      "closes": "2027-03-19",
+      "entry_url": "https://www.showmanager.com.au/events/PublicEvents/Details/50509",
+      "schedule_url": null,
       "catalogue_url": null,
       "classes": null,
       "address": "Bill Spilstead Complex, Luddenham Rd, Orchard Hills, 2748, NSW",

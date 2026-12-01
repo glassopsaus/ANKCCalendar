@@ -1,5 +1,5 @@
 {
-  "generated": "2026-11-29T22:32:25+00:00",
+  "generated": "2026-12-01T06:29:10+00:00",
   "year": 2026,
   "count": 2792,
   "sources": [
@@ -39441,28 +39441,6 @@
       "is_past": true
     },
     {
-      "title": "Scent Work Trial - BDOC (PM Trial)",
-      "start": "2026-10-30",
-      "end": "2026-10-30",
-      "location": "Belconnen Dog Obedience Club grounds, 1 Morisset Road, Mitchell, ACT, 2912, Australia",
-      "url": "https://dogsact.org.au/event/scent-work-trial-bdoc-pm-trial/",
-      "category": "Scent Work",
-      "source": "Dogs ACT",
-      "cancelled": false,
-      "region": "ACT",
-      "color": "#1d6fb8",
-      "sources": [
-        "Dogs ACT"
-      ],
-      "status": "approved_not_open",
-      "status_label": "Approved (unverified)",
-      "verified": false,
-      "entry_url": null,
-      "open_now": false,
-      "is_past": true,
-      "club": "Scent Work Trial - BDOC (PM Trial)"
-    },
-    {
       "title": "Agility Trials x 2, Agility Games x 1 Geraldton & Districts KC",
       "club": "Agility Games x 1 Geraldton & Districts KC",
       "start": "2026-10-31",
@@ -39560,28 +39538,6 @@
         "Novice"
       ],
       "club": "Berwick Obedience Dog Club Inc."
-    },
-    {
-      "title": "CANCELLED - Rally Trial - ACTCDC",
-      "start": "2026-10-31",
-      "end": "2026-10-31",
-      "location": "ACT Companion Dog Club grounds, 240 Narrabundah Lane, Symonston, Canberra, ACT, 2609, Australia",
-      "url": "https://dogsact.org.au/event/rally-trial-actcdc-3/",
-      "category": "Rally Obedience",
-      "source": "Dogs ACT",
-      "cancelled": false,
-      "region": "ACT",
-      "color": "#1d6fb8",
-      "sources": [
-        "Dogs ACT"
-      ],
-      "status": "approved_not_open",
-      "status_label": "Approved (unverified)",
-      "verified": false,
-      "entry_url": null,
-      "open_now": false,
-      "is_past": true,
-      "club": "CANCELLED - Rally Trial - ACTCDC"
     },
     {
       "title": "Curly Coated Retriever Club of Vic Inc - NO SCHEDULE",
@@ -40116,8 +40072,7 @@
       "topdog_open": false,
       "source": "Top Dog Events",
       "sources": [
-        "Top Dog Events",
-        "Dogs ACT"
+        "Top Dog Events"
       ],
       "status": "listed",
       "status_label": "Listed (verified)",
@@ -40619,30 +40574,6 @@
       "club": "Hobart Dog Training Club Inc"
     },
     {
-      "title": "Obedience Trial (PM) - ACTCDC",
-      "start": "2026-11-07",
-      "end": "2026-11-07",
-      "location": "ACT Companion Dog Club grounds, 240 Narrabundah Lane, Symonston, Canberra, ACT, 2609, Australia",
-      "url": "https://dogsact.org.au/event/obedience-trial-pm-actcdc-3/",
-      "category": "Obedience",
-      "source": "Dogs ACT",
-      "cancelled": false,
-      "region": "ACT",
-      "color": "#1d6fb8",
-      "sources": [
-        "Dogs ACT",
-        "Show Manager"
-      ],
-      "status": "closed",
-      "status_label": "Entries closed",
-      "verified": true,
-      "entry_url": "https://www.showmanager.com.au/events/PublicEvents/Details/50279",
-      "closes": "2026-11-01",
-      "open_now": false,
-      "is_past": true,
-      "club": "Obedience Trial (PM) - ACTCDC"
-    },
-    {
       "title": "Portland & District Kennel Club Inc - AM",
       "start": "2026-11-07",
       "end": "2026-11-07",
@@ -40920,28 +40851,6 @@
       "club": "Portland & District Kennel Club Inc"
     },
     {
-      "title": "Tracking Trial - ACTCDC",
-      "start": "2026-11-08",
-      "end": "2026-11-08",
-      "location": "",
-      "url": "https://dogsact.org.au/event/tracking-trial-actcdc-9/",
-      "category": "Tracking",
-      "source": "Dogs ACT",
-      "cancelled": false,
-      "region": "ACT",
-      "color": "#1d6fb8",
-      "sources": [
-        "Dogs ACT"
-      ],
-      "status": "approved_not_open",
-      "status_label": "Approved (unverified)",
-      "verified": false,
-      "entry_url": null,
-      "open_now": false,
-      "is_past": true,
-      "club": "Tracking Trial - ACTCDC"
-    },
-    {
       "title": "Warrnambool & District Kennel and Obedience Dog Club Raffle",
       "start": "2026-11-08",
       "end": "2026-11-08",
@@ -41016,52 +40925,6 @@
       "entry_url": "https://www.showmanager.com.au/events/PublicEvents/Details/49955",
       "open_now": false,
       "is_past": true
-    },
-    {
-      "title": "Scent Work Trial (Evening)- TDTC",
-      "start": "2026-11-11",
-      "end": "2026-11-11",
-      "location": "Tuggeranong Dog Training Club Grounds, Cnr of Athllon Drive & Rowland Rees Crescent Greenway ACT, Canberra, ACT, Australia",
-      "url": "https://dogsact.org.au/event/scent-work-trial-evening-tdtc-5/",
-      "category": "Scent Work",
-      "source": "Dogs ACT",
-      "cancelled": false,
-      "region": "ACT",
-      "color": "#1d6fb8",
-      "sources": [
-        "Dogs ACT",
-        "Show Manager"
-      ],
-      "status": "closed",
-      "status_label": "Entries closed",
-      "verified": true,
-      "entry_url": "https://www.showmanager.com.au/events/PublicEvents/Details/50281",
-      "closes": "2026-11-02",
-      "open_now": false,
-      "is_past": true,
-      "club": "Tuggeranong Dog Training Club Grounds, Cnr of Athllon Drive & Rowland Rees Crescent Greenway ACT, Canberra, ACT, Australia"
-    },
-    {
-      "title": "Scent Work Trial (evening) - TDTC",
-      "start": "2026-11-12",
-      "end": "2026-11-12",
-      "location": "Tuggeranong Dog Training Club Grounds, Cnr of Athllon Drive & Rowland Rees Crescent Greenway ACT, Canberra, ACT, Australia",
-      "url": "https://dogsact.org.au/event/scent-work-trial-evening-tdtc-6/",
-      "category": "Scent Work",
-      "source": "Dogs ACT",
-      "cancelled": false,
-      "region": "ACT",
-      "color": "#1d6fb8",
-      "sources": [
-        "Dogs ACT"
-      ],
-      "status": "approved_not_open",
-      "status_label": "Approved (unverified)",
-      "verified": false,
-      "entry_url": null,
-      "open_now": false,
-      "is_past": true,
-      "club": "Tuggeranong Dog Training Club Grounds, Cnr of Athllon Drive & Rowland Rees Crescent Greenway ACT, Canberra, ACT, Australia"
     },
     {
       "title": "13/11/2026",
@@ -41345,30 +41208,6 @@
       "catalogue_url": "https://cdn.showmanager.com.au/public-files/events/49027/SouthernObedienceDogTrainingClubObedienceRallyAMTrial_14-Nov-2026_OB_49027_Catalogue_buRZZtiNpE6CvWM2Rn4a9A.pdf"
     },
     {
-      "title": "SprintDog Trial - Dogs ACT",
-      "start": "2026-11-14",
-      "end": "2026-11-14",
-      "location": "",
-      "url": "https://dogsact.org.au/event/dogs-act-sprintdog-trial-7/",
-      "category": "Sprint",
-      "source": "Dogs ACT",
-      "cancelled": false,
-      "region": "ACT",
-      "color": "#1d6fb8",
-      "sources": [
-        "Dogs ACT",
-        "Show Manager"
-      ],
-      "status": "closed",
-      "status_label": "Entries closed",
-      "verified": true,
-      "closes": "2026-11-07",
-      "entry_url": "https://www.showmanager.com.au/events/PublicEvents/Details/50028",
-      "club": "Dogs ACT - Sprint Dog - Part A Restricted",
-      "open_now": false,
-      "is_past": true
-    },
-    {
       "title": "Sprintdog\u2122 Trial Whippet Club",
       "club": "Whippet Club of WA",
       "start": "2026-11-14",
@@ -41575,21 +41414,22 @@
       "club": "Oxley Dog Training Club Inc"
     },
     {
-      "title": "Agility Ribbon Trial (Jumping) - BDOC",
+      "title": "BDOC Jumping Ribbon Trial",
       "start": "2026-11-18",
       "end": "2026-11-18",
-      "location": "Belconnen Dog Obedience Club grounds, 1 Morisset Road, Mitchell, ACT, 2912, Australia",
-      "url": "https://dogsact.org.au/event/bdoc-agility-ribbon-trial-3/",
+      "location": "Belconnen Dog Obedience Club",
+      "url": "https://www.topdogevents.com.au/trials/2302",
       "category": "Agility",
-      "source": "Dogs ACT",
       "cancelled": false,
       "region": "ACT",
       "color": "#1d6fb8",
-      "sources": [
-        "Dogs ACT",
-        "Top Dog Events"
-      ],
+      "closes": null,
       "topdog_open": true,
+      "source": "Top Dog Events",
+      "sources": [
+        "Top Dog Events",
+        "Dogs ACT"
+      ],
       "status": "closed",
       "status_label": "Entries closed",
       "verified": true,
@@ -41678,28 +41518,6 @@
       "club": "Dobermann Club of Victoria"
     },
     {
-      "title": "Scent Work Trial - Canberra Scent Sport Club",
-      "start": "2026-11-19",
-      "end": "2026-11-19",
-      "location": "",
-      "url": "https://dogsact.org.au/event/scent-work-trial-canberra-scent-sport-club-18/",
-      "category": "Scent Work",
-      "source": "Dogs ACT",
-      "cancelled": false,
-      "region": "ACT",
-      "color": "#1d6fb8",
-      "sources": [
-        "Dogs ACT"
-      ],
-      "status": "approved_not_open",
-      "status_label": "Approved (unverified)",
-      "verified": false,
-      "entry_url": null,
-      "open_now": false,
-      "is_past": true,
-      "club": "Scent Work Trial - Canberra Scent Sport Club"
-    },
-    {
       "title": "Albany All Breeds Dog Club Agility, Obedience, Rally and Tricks Trials Agility Obedience Rally",
       "start": "2026-11-21",
       "end": "2026-11-22",
@@ -41746,28 +41564,6 @@
       "entry_url": null,
       "open_now": false,
       "is_past": true
-    },
-    {
-      "title": "Championship Shows - Dogs ACT",
-      "start": "2026-11-21",
-      "end": "2026-11-22",
-      "location": "Dogs ACT Canine Complex, Exhibition Park, Cnr Stirling Ave & Federal Highway, Mitchell, ACT., Canberra, ACT, Australia",
-      "url": "https://dogsact.org.au/event/championship-shows-dogs-act-2/",
-      "category": "Conformation",
-      "source": "Dogs ACT",
-      "cancelled": false,
-      "region": "ACT",
-      "color": "#1d6fb8",
-      "sources": [
-        "Dogs ACT"
-      ],
-      "status": "approved_not_open",
-      "status_label": "Approved (unverified)",
-      "verified": false,
-      "entry_url": null,
-      "open_now": false,
-      "is_past": true,
-      "club": "Dogs ACT Canine Complex, Exhibition Park, Cnr Stirling Ave & Federal Highway, Mitchell, ACT., Canberra, ACT, Australia"
     },
     {
       "title": "Dances with Dogs Club of Victoria - DWD Competition",
@@ -42658,37 +42454,6 @@
       "club": "Dogs Australia \u2013 Retrieving \ufffd..."
     },
     {
-      "title": "Oxley Dog Training Club SW 1st December 2026",
-      "start": "2026-12-01",
-      "end": "2026-12-01",
-      "location": "Oxley Dog Training Club Inc",
-      "url": "https://www.topdogevents.com.au/trials/2322",
-      "category": "Scent Work",
-      "cancelled": false,
-      "region": "NSW",
-      "color": "#7a3ea6",
-      "closes": "2026-11-23",
-      "topdog_open": false,
-      "source": "Top Dog Events",
-      "sources": [
-        "Top Dog Events"
-      ],
-      "status": "closed",
-      "status_label": "Entries closed",
-      "verified": true,
-      "entry_url": "https://www.topdogevents.com.au/trials/2322",
-      "open_now": false,
-      "is_past": false,
-      "catalogue_url": "https://www.topdogevents.com.au/trials/2322/catalogue/get",
-      "classes": [
-        "Novice",
-        "Advanced",
-        "Excellent",
-        "Masters"
-      ],
-      "club": "Oxley Dog Training Club Inc"
-    },
-    {
       "title": "Championship Show (All Breeds) Labrador Retriever Club \u2013 Conformation",
       "club": "Championship Show (All Breeds) Labrador Retriever Club \u2013 Conformation",
       "start": "2026-12-04",
@@ -42800,8 +42565,8 @@
       "sources": [
         "Top Dog Events"
       ],
-      "status": "closing_today",
-      "status_label": "Closing today",
+      "status": "closed",
+      "status_label": "Entries closed",
       "verified": true,
       "entry_url": "https://www.topdogevents.com.au/trials/2315",
       "open_now": false,
@@ -42829,6 +42594,28 @@
       "entry_url": null,
       "open_now": false,
       "is_past": false
+    },
+    {
+      "title": "Championship Shows - ACT Ladies & Canberra All Breeds Kennel Clubs",
+      "start": "2026-12-05",
+      "end": "2026-12-06",
+      "location": "Dogs ACT Canine Complex, Exhibition Park, Cnr Stirling Ave & Federal Highway, Mitchell, ACT., Canberra, ACT, Australia",
+      "url": "https://dogsact.org.au/event/championship-shows-act-ladies-canberra-all-breeds-kennel-clubs-2/",
+      "category": "Conformation",
+      "source": "Dogs ACT",
+      "cancelled": false,
+      "region": "ACT",
+      "color": "#1d6fb8",
+      "sources": [
+        "Dogs ACT"
+      ],
+      "status": "approved_not_open",
+      "status_label": "Approved (unverified)",
+      "verified": false,
+      "entry_url": null,
+      "open_now": false,
+      "is_past": false,
+      "club": "Dogs ACT Canine Complex, Exhibition Park, Cnr Stirling Ave & Federal Highway, Mitchell, ACT., Canberra, ACT, Australia"
     },
     {
       "title": "Dobermann Club of Vic",
@@ -43060,7 +42847,7 @@
       "verified": true,
       "closes": "2026-11-25",
       "entry_url": "https://www.showmanager.com.au/events/PublicEvents/Details/50191",
-      "schedule_url": "https://cdn.showmanager.com.au/public-files/events/50191/YuggeraCanineClub_08-Dec-2026_SPRINT_50191_Schedule_20261123_UWTStKvgYkennV5HFM0i-w.pdf",
+      "schedule_url": "https://cdn.showmanager.com.au/public-files/events/50191/YuggeraCanineClub_08-Dec-2026_SPRINT_50191_Schedule_20261201_Z-hrIqb-LEaLoan5zESkOQ.pdf",
       "address": "Dogs QLD Showgrounds, 247 King Avenue, Durack, 4077, QLD",
       "open_now": false,
       "is_past": false
@@ -43103,14 +42890,14 @@
         "Dogs Queensland (trial calendar)",
         "Show Manager"
       ],
-      "status": "closing_today",
-      "status_label": "Closing today",
+      "status": "closed",
+      "status_label": "Entries closed",
       "verified": true,
       "closes": "2026-11-30",
       "entry_url": "https://www.showmanager.com.au/events/PublicEvents/Details/50193",
       "schedule_url": "https://cdn.showmanager.com.au/public-files/events/50193/SprintdogClubofQLDInc_11-Dec-2026_SPRINT_50193_Schedule_20261021_CakjPrlxhU6r5b7O23JgGQ.pdf",
       "address": "Dogs QLD Showgrounds, 247 King Avenue, Durack, 4077, QLD",
-      "open_now": true,
+      "open_now": false,
       "is_past": false
     },
     {
@@ -43284,18 +43071,18 @@
       "club": "Setter Club of SA Inc"
     },
     {
-      "title": "K9 Scent Club Inc",
-      "start": "2026-12-19",
-      "end": "2026-12-19",
-      "location": "Victoria",
-      "url": "https://dogsvictoria.org.au/events/shows-and-trials-calendar/",
+      "title": "Scent Work Trial - CSSC",
+      "start": "2026-12-17",
+      "end": "2026-12-17",
+      "location": "",
+      "url": "https://dogsact.org.au/event/scent-work-trial-cssc-7/",
       "category": "Scent Work",
-      "region": "VIC",
-      "source": "Dogs Victoria (official calendar)",
-      "color": "#3aa657",
+      "source": "Dogs ACT",
       "cancelled": false,
+      "region": "ACT",
+      "color": "#1d6fb8",
       "sources": [
-        "Dogs Victoria (official calendar)"
+        "Dogs ACT"
       ],
       "status": "approved_not_open",
       "status_label": "Approved (unverified)",
@@ -43303,6 +43090,58 @@
       "entry_url": null,
       "open_now": false,
       "is_past": false,
+      "club": "Scent Work Trial - CSSC"
+    },
+    {
+      "title": "Scent Work Trial - Canberra Scent Sport Club",
+      "start": "2026-12-18",
+      "end": "2026-12-18",
+      "location": "",
+      "url": "https://dogsact.org.au/event/scent-work-trial-canberra-scent-sport-club-19/",
+      "category": "Scent Work",
+      "source": "Dogs ACT",
+      "cancelled": false,
+      "region": "ACT",
+      "color": "#1d6fb8",
+      "sources": [
+        "Dogs ACT"
+      ],
+      "status": "approved_not_open",
+      "status_label": "Approved (unverified)",
+      "verified": false,
+      "entry_url": null,
+      "open_now": false,
+      "is_past": false,
+      "club": "Scent Work Trial - Canberra Scent Sport Club"
+    },
+    {
+      "title": "K9 Scent Club Inc",
+      "start": "2026-12-19",
+      "end": "2026-12-19",
+      "location": "122 Westernport Hwy, Lang Lang",
+      "url": "https://dogsvictoria.org.au/events/shows-and-trials-calendar/",
+      "category": "Scent Work",
+      "region": "VIC",
+      "source": "Dogs Victoria (official calendar)",
+      "color": "#3aa657",
+      "cancelled": false,
+      "sources": [
+        "Dogs Victoria (official calendar)",
+        "Top Dog Events"
+      ],
+      "topdog_open": true,
+      "closes": "2026-12-12",
+      "status": "open",
+      "status_label": "Open (verified)",
+      "verified": true,
+      "entry_url": "https://www.topdogevents.com.au/trials/2367",
+      "open_now": true,
+      "is_past": false,
+      "schedule_url": "https://www.topdogevents.com.au/trials/2367/event_files/559/get",
+      "classes": [
+        "Excellent",
+        "Masters"
+      ],
       "club": "K9 Scent Club Inc"
     },
     {
@@ -43471,7 +43310,7 @@
       "club": "Gawler Dog Training Club Inc."
     },
     {
-      "title": "Jumpers, Gamblers NYE FR Trial",
+      "title": "Jumpers, Gamblers NYE FR Trial - Fancy Dress",
       "start": "2026-12-31",
       "end": "2026-12-31",
       "location": "Dogs Qld Sports Grounds, 247 King Ave, Durack  Qld  4077",
@@ -58195,6 +58034,34 @@
       "is_past": true
     },
     {
+      "title": "ACT Companion Dog Club \u2013 Obedience",
+      "club": "ACT Companion Dog Club",
+      "start": "2026-11-07",
+      "end": "2026-11-07",
+      "location": "ACT Companion Dog Club grounds, 240 Narrabundah Lane, Symonston, Canberra, ACT, 2609, Australia",
+      "url": "https://www.showmanager.com.au/events/PublicEvents/Details/50279",
+      "category": "Obedience",
+      "region": "ACT",
+      "source": "Show Manager",
+      "sources": [
+        "Show Manager",
+        "Dogs ACT"
+      ],
+      "color": "#1d6fb8",
+      "cancelled": false,
+      "status": "closed",
+      "status_label": "Entries closed",
+      "verified": true,
+      "closes": "2026-11-01",
+      "entry_url": "https://www.showmanager.com.au/events/PublicEvents/Details/50279",
+      "schedule_url": null,
+      "catalogue_url": null,
+      "classes": null,
+      "address": null,
+      "open_now": false,
+      "is_past": true
+    },
+    {
       "title": "Bairnsdale & District Dog Obedience Club (Ring 4) \u2013 Rally Obedience",
       "club": "Bairnsdale & District Dog Obedience Club (Ring 4)",
       "start": "2026-11-07",
@@ -58362,6 +58229,62 @@
       "is_past": true
     },
     {
+      "title": "Tuggeranong Dog Training Club Novice Element Trial \u2013 Scent Work",
+      "club": "Tuggeranong Dog Training Club Novice Element Trial",
+      "start": "2026-11-11",
+      "end": "2026-11-11",
+      "location": "Tuggeranong Dog Training Club Grounds, Cnr of Athllon Drive & Rowland Rees Crescent Greenway ACT, Canberra, ACT, Australia",
+      "url": "https://www.showmanager.com.au/events/PublicEvents/Details/50281",
+      "category": "Scent Work",
+      "region": "ACT",
+      "source": "Show Manager",
+      "sources": [
+        "Show Manager",
+        "Dogs ACT"
+      ],
+      "color": "#1d6fb8",
+      "cancelled": false,
+      "status": "closed",
+      "status_label": "Entries closed",
+      "verified": true,
+      "closes": "2026-11-02",
+      "entry_url": "https://www.showmanager.com.au/events/PublicEvents/Details/50281",
+      "schedule_url": null,
+      "catalogue_url": null,
+      "classes": null,
+      "address": null,
+      "open_now": false,
+      "is_past": true
+    },
+    {
+      "title": "Tuggeranong Dog Training Club Advanced Element Trial \u2013 Scent Work",
+      "club": "Tuggeranong Dog Training Club Advanced Element Trial",
+      "start": "2026-11-12",
+      "end": "2026-11-12",
+      "location": "Tuggeranong Dog Training Club Grounds, Cnr of Athllon Drive & Rowland Rees Crescent Greenway ACT, Canberra, ACT, Australia",
+      "url": "https://www.showmanager.com.au/events/PublicEvents/Details/50282",
+      "category": "Scent Work",
+      "region": "ACT",
+      "source": "Show Manager",
+      "sources": [
+        "Show Manager",
+        "Dogs ACT"
+      ],
+      "color": "#1d6fb8",
+      "cancelled": false,
+      "status": "closed",
+      "status_label": "Entries closed",
+      "verified": true,
+      "closes": "2026-11-02",
+      "entry_url": "https://www.showmanager.com.au/events/PublicEvents/Details/50282",
+      "schedule_url": null,
+      "catalogue_url": null,
+      "classes": null,
+      "address": null,
+      "open_now": false,
+      "is_past": true
+    },
+    {
       "title": "Blacktown Kennel & Training Club Inc \u2013 Obedience",
       "club": "Blacktown Kennel & Training Club Inc",
       "start": "2026-11-14",
@@ -58410,6 +58333,34 @@
       "entry_url": "https://www.showmanager.com.au/events/PublicEvents/Details/50150",
       "schedule_url": "https://cdn.showmanager.com.au/public-files/events/50150/BullaAmenitiesShowCommittee_14-Nov-2026_SPRINT_50150_Schedule_20260929_KqoeggA-WkKr10aOBBuBkQ.pdf",
       "catalogue_url": "https://cdn.showmanager.com.au/public-files/events/50150/BullaAmenitiesShowCommittee_14-Nov-2026_SPRINT_50150_Catalogue_dyr0nwWXjUO-WLYAP7imTQ.pdf",
+      "classes": null,
+      "address": null,
+      "open_now": false,
+      "is_past": true
+    },
+    {
+      "title": "Dogs ACT - Sprint Dog - Part A Restricted",
+      "club": "Dogs ACT - Sprint Dog - Part A Restricted",
+      "start": "2026-11-14",
+      "end": "2026-11-14",
+      "location": "",
+      "url": "https://www.showmanager.com.au/events/PublicEvents/Details/50028",
+      "category": "Sprint",
+      "region": "ACT",
+      "source": "Show Manager",
+      "sources": [
+        "Show Manager",
+        "Dogs ACT"
+      ],
+      "color": "#1d6fb8",
+      "cancelled": false,
+      "status": "closed",
+      "status_label": "Entries closed",
+      "verified": true,
+      "closes": "2026-11-07",
+      "entry_url": "https://www.showmanager.com.au/events/PublicEvents/Details/50028",
+      "schedule_url": null,
+      "catalogue_url": null,
       "classes": null,
       "address": null,
       "open_now": false,
@@ -59042,11 +58993,11 @@
       "is_past": true
     },
     {
-      "title": "Dogs NSW SprintDog (TM) Working Party",
-      "club": "Dogs NSW SprintDog (TM) Working Party",
+      "title": "Dogs NSW SprintDog (TM) Working Party SprintDog Trial",
+      "club": "Dogs NSW SprintDog (TM) Working Party SprintDog Trial",
       "start": "2026-11-29",
       "end": "2026-11-29",
-      "location": "Orchard Hills, 44 Luddenham Rd, Orchard Hills, 2759, NSW",
+      "location": "",
       "url": "https://www.showmanager.com.au/events/PublicEvents/Details/50402",
       "category": "Sprint",
       "region": "NSW",
@@ -59061,10 +59012,10 @@
       "verified": true,
       "closes": "2026-11-23",
       "entry_url": "https://www.showmanager.com.au/events/PublicEvents/Details/50402",
-      "schedule_url": "https://cdn.showmanager.com.au/public-files/events/50402/DogsNSWSprintDogTMWorkingPartySprintDogTrial_29-Nov-2026_SPRINT_50402_Schedule_20261125_Hxi7Ouv-uUmz8RytvMRt3Q.pdf",
-      "catalogue_url": "https://showmanagerservice.blob.core.windows.net/public-files/events/50402/DogsNSWSprintDogTMWorkingPartySprintDogTrial_29-Nov-2026_SPRINT_50402_Catalogue_IjOP9C0O4UKslprDGSQvIw.pdf",
+      "schedule_url": null,
+      "catalogue_url": null,
       "classes": null,
-      "address": "Orchard Hills, 44 Luddenham Rd, Orchard Hills, 2759, NSW",
+      "address": null,
       "open_now": false,
       "is_past": true
     },
@@ -59167,7 +59118,7 @@
       "status": "closed",
       "status_label": "Entries closed",
       "verified": true,
-      "closes": "2026-11-29",
+      "closes": "2026-12-01",
       "entry_url": "https://www.showmanager.com.au/events/PublicEvents/Details/49949",
       "schedule_url": "https://dkw0th85j7rqd.cloudfront.net/documents/ap-southeast-2:92b48c4e-93b5-4f85-9486-a3c898536385/50964-SCHEDULE-Yuggera-Canine-Club-(Trial-1)-(QLD)-V1.pdf",
       "catalogue_url": null,
@@ -60230,6 +60181,116 @@
       "address": null,
       "open_now": false,
       "is_past": true
+    },
+    {
+      "title": "Scent Work Trial - BDOC (PM Trial)",
+      "start": "2026-10-30",
+      "end": "2026-10-30",
+      "location": "Belconnen Dog Obedience Club grounds, 1 Morisset Road, Mitchell, ACT, 2912, Australia",
+      "url": "https://dogsact.org.au/event/scent-work-trial-bdoc-pm-trial/",
+      "category": "Scent Work",
+      "source": "Dogs ACT",
+      "cancelled": false,
+      "region": "ACT",
+      "color": "#1d6fb8",
+      "sources": [
+        "Dogs ACT"
+      ],
+      "status": "approved_not_open",
+      "status_label": "Approved (unverified)",
+      "verified": false,
+      "entry_url": null,
+      "open_now": false,
+      "is_past": true,
+      "club": "Scent Work Trial - BDOC (PM Trial)"
+    },
+    {
+      "title": "CANCELLED - Rally Trial - ACTCDC",
+      "start": "2026-10-31",
+      "end": "2026-10-31",
+      "location": "ACT Companion Dog Club grounds, 240 Narrabundah Lane, Symonston, Canberra, ACT, 2609, Australia",
+      "url": "https://dogsact.org.au/event/rally-trial-actcdc-3/",
+      "category": "Rally Obedience",
+      "source": "Dogs ACT",
+      "cancelled": false,
+      "region": "ACT",
+      "color": "#1d6fb8",
+      "sources": [
+        "Dogs ACT"
+      ],
+      "status": "approved_not_open",
+      "status_label": "Approved (unverified)",
+      "verified": false,
+      "entry_url": null,
+      "open_now": false,
+      "is_past": true,
+      "club": "CANCELLED - Rally Trial - ACTCDC"
+    },
+    {
+      "title": "Tracking Trial - ACTCDC",
+      "start": "2026-11-08",
+      "end": "2026-11-08",
+      "location": "",
+      "url": "https://dogsact.org.au/event/tracking-trial-actcdc-9/",
+      "category": "Tracking",
+      "source": "Dogs ACT",
+      "cancelled": false,
+      "region": "ACT",
+      "color": "#1d6fb8",
+      "sources": [
+        "Dogs ACT"
+      ],
+      "status": "approved_not_open",
+      "status_label": "Approved (unverified)",
+      "verified": false,
+      "entry_url": null,
+      "open_now": false,
+      "is_past": true,
+      "club": "Tracking Trial - ACTCDC"
+    },
+    {
+      "title": "Scent Work Trial - Canberra Scent Sport Club",
+      "start": "2026-11-19",
+      "end": "2026-11-19",
+      "location": "",
+      "url": "https://dogsact.org.au/event/scent-work-trial-canberra-scent-sport-club-18/",
+      "category": "Scent Work",
+      "source": "Dogs ACT",
+      "cancelled": false,
+      "region": "ACT",
+      "color": "#1d6fb8",
+      "sources": [
+        "Dogs ACT"
+      ],
+      "status": "approved_not_open",
+      "status_label": "Approved (unverified)",
+      "verified": false,
+      "entry_url": null,
+      "open_now": false,
+      "is_past": true,
+      "club": "Scent Work Trial - Canberra Scent Sport Club"
+    },
+    {
+      "title": "Championship Shows - Dogs ACT",
+      "start": "2026-11-21",
+      "end": "2026-11-22",
+      "location": "Dogs ACT Canine Complex, Exhibition Park, Cnr Stirling Ave & Federal Highway, Mitchell, ACT., Canberra, ACT, Australia",
+      "url": "https://dogsact.org.au/event/championship-shows-dogs-act-2/",
+      "category": "Conformation",
+      "source": "Dogs ACT",
+      "cancelled": false,
+      "region": "ACT",
+      "color": "#1d6fb8",
+      "sources": [
+        "Dogs ACT"
+      ],
+      "status": "approved_not_open",
+      "status_label": "Approved (unverified)",
+      "verified": false,
+      "entry_url": null,
+      "open_now": false,
+      "is_past": true,
+      "club": "Dogs ACT Canine Complex, Exhibition Park, Cnr Stirling Ave & Federal Highway, Mitchell, ACT., Canberra, ACT, Australia"
     },
     {
       "title": "Obedience Trial \u2013 Evening (CCD & CD) \u2013 BDOC",
@@ -61531,50 +61592,6 @@
       "open_now": false,
       "is_past": false,
       "club": "Championship Shows \u2013 ACT Ladies & Canberra All Breeds Kennel Clubs"
-    },
-    {
-      "title": "Scent Work Trial \u2013 CSSC",
-      "start": "2026-12-17",
-      "end": "2026-12-17",
-      "location": "",
-      "url": "https://dogsact.org.au/event/scent-work-trial-cssc-7/",
-      "category": "Scent Work",
-      "source": "Dogs ACT",
-      "cancelled": false,
-      "region": "ACT",
-      "color": "#1d6fb8",
-      "sources": [
-        "Dogs ACT"
-      ],
-      "status": "approved_not_open",
-      "status_label": "Approved (unverified)",
-      "verified": false,
-      "entry_url": null,
-      "open_now": false,
-      "is_past": false,
-      "club": "Scent Work Trial \u2013 CSSC"
-    },
-    {
-      "title": "Scent Work Trial \u2013 Canberra Scent Sport Club",
-      "start": "2026-12-18",
-      "end": "2026-12-18",
-      "location": "",
-      "url": "https://dogsact.org.au/event/scent-work-trial-canberra-scent-sport-club-19/",
-      "category": "Scent Work",
-      "source": "Dogs ACT",
-      "cancelled": false,
-      "region": "ACT",
-      "color": "#1d6fb8",
-      "sources": [
-        "Dogs ACT"
-      ],
-      "status": "approved_not_open",
-      "status_label": "Approved (unverified)",
-      "verified": false,
-      "entry_url": null,
-      "open_now": false,
-      "is_past": false,
-      "club": "Scent Work Trial \u2013 Canberra Scent Sport Club"
     },
     {
       "title": "Wollondilly All Breeds Kennel Club Inc \u2013 Conformation",
@@ -69599,7 +69616,7 @@
       "verified": false,
       "entry_url": null,
       "open_now": false,
-      "is_past": false,
+      "is_past": true,
       "club": "DOGS NSW Spring Fair SprintDog\u2122\ufe0f \u2013 Sled Sports"
     },
     {
@@ -69695,7 +69712,7 @@
       "verified": false,
       "entry_url": null,
       "open_now": false,
-      "is_past": false,
+      "is_past": true,
       "club": "Cooma & District Kennel & Obedience Club \u2013 Conformation"
     },
     {
