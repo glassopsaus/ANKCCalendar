@@ -1,7 +1,7 @@
 {
-  "generated": "2026-12-01T06:35:57+00:00",
+  "generated": "2026-12-02T13:43:21+00:00",
   "year": 2027,
-  "count": 1831,
+  "count": 1835,
   "sources": [
     {
       "name": "Dogs ACT",
@@ -773,6 +773,30 @@
       "open_now": false,
       "is_past": false,
       "club": "Lang Lang P A & H Society Inc"
+    },
+    {
+      "title": "NCODC Agility seminar & Lunch Mock",
+      "start": "2027-01-16",
+      "end": "2027-01-16",
+      "location": "Noarlunga City Obedience Dog Club Inc",
+      "url": "https://www.topdogevents.com.au/trials/2373",
+      "category": "Other",
+      "cancelled": false,
+      "region": "SA",
+      "color": "#c9a227",
+      "closes": "2027-01-13",
+      "topdog_open": true,
+      "source": "Top Dog Events",
+      "sources": [
+        "Top Dog Events"
+      ],
+      "status": "open",
+      "status_label": "Open (verified)",
+      "verified": true,
+      "entry_url": "https://www.topdogevents.com.au/trials/2373",
+      "open_now": true,
+      "is_past": false,
+      "club": "Noarlunga City Obedience Dog Club Inc"
     },
     {
       "title": "Northern Suburbs Dog Training Club Inc \u2013 Scent Work",
@@ -2516,6 +2540,30 @@
       "club": "Lyndhurst Canine Country Club Inc"
     },
     {
+      "title": "The Bobby Dances with dogs & tricks scholarship raffle",
+      "start": "2027-02-14",
+      "end": "2027-02-14",
+      "location": "920 Old Port Wakefield Road, Virginia, SA, Australia, South Australia",
+      "url": "https://www.topdogevents.com.au/trials/2374",
+      "category": "Admin",
+      "cancelled": false,
+      "region": "SA",
+      "color": "#c9a227",
+      "closes": "2027-02-14",
+      "topdog_open": true,
+      "source": "Top Dog Events",
+      "sources": [
+        "Top Dog Events"
+      ],
+      "status": "open",
+      "status_label": "Open (verified)",
+      "verified": true,
+      "entry_url": "https://www.topdogevents.com.au/trials/2374",
+      "open_now": true,
+      "is_past": false,
+      "club": "Dances with Dogs Advisory Committee - South Australia"
+    },
+    {
       "title": "Trick Dog Tests Albany All Breeds DC",
       "club": "Trick Dog Tests Albany All Breeds DC",
       "start": "2027-02-14",
@@ -3151,6 +3199,54 @@
       "open_now": false,
       "is_past": false,
       "club": "DOGS NSW Agility Committee"
+    },
+    {
+      "title": "February 2027 Obedience Trials",
+      "start": "2027-02-27",
+      "end": "2027-02-27",
+      "location": "Tasmanian Dog Training Club Inc.",
+      "url": "https://www.topdogevents.com.au/trials/2340",
+      "category": "Obedience",
+      "cancelled": false,
+      "region": "TAS",
+      "color": "#c8632a",
+      "closes": "2027-02-13",
+      "topdog_open": true,
+      "source": "Top Dog Events",
+      "sources": [
+        "Top Dog Events"
+      ],
+      "status": "open",
+      "status_label": "Open (verified)",
+      "verified": true,
+      "entry_url": "https://www.topdogevents.com.au/trials/2340",
+      "open_now": true,
+      "is_past": false,
+      "club": "Tasmanian Dog Training Club Inc."
+    },
+    {
+      "title": "February 2027 Rally Trials",
+      "start": "2027-02-27",
+      "end": "2027-02-28",
+      "location": "Tasmanian Dog Training Club Inc.",
+      "url": "https://www.topdogevents.com.au/trials/2341",
+      "category": "Rally Obedience",
+      "cancelled": false,
+      "region": "TAS",
+      "color": "#c8632a",
+      "closes": "2027-02-13",
+      "topdog_open": true,
+      "source": "Top Dog Events",
+      "sources": [
+        "Top Dog Events"
+      ],
+      "status": "open",
+      "status_label": "Open (verified)",
+      "verified": true,
+      "entry_url": "https://www.topdogevents.com.au/trials/2341",
+      "open_now": true,
+      "is_past": false,
+      "club": "Tasmanian Dog Training Club Inc."
     },
     {
       "title": "Gundog & Heavy Breeds Club (Cacib Show) \u2013 Championship Show",
@@ -13519,8 +13615,8 @@
       "club": "North East Tracking & Scent Club"
     },
     {
-      "title": "Novice All Pointing Breeds C/S United Field Trial Club of WA",
-      "club": "Novice All Pointing Breeds C/S United Field Trial Club of WA",
+      "title": "Novice Utility Field Trial C/S United Field Trial Club of WA",
+      "club": "Novice Utility Field Trial C/S United Field Trial Club of WA",
       "start": "2027-05-22",
       "end": "2027-05-22",
       "location": "Western Australia",
@@ -14015,8 +14111,8 @@
       "club": "Gorden Setter Club of Victoria - RTG3 RTG"
     },
     {
-      "title": "Open APB C/S United Field Trial Club of WA",
-      "club": "Open APB C/S United Field Trial Club of WA",
+      "title": "Novice Utility Field Trial C/S United Field Trial Club of WA",
+      "club": "Novice Utility Field Trial C/S United Field Trial Club of WA",
       "start": "2027-05-23",
       "end": "2027-05-23",
       "location": "Western Australia",

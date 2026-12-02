@@ -1,7 +1,7 @@
 {
-  "generated": "2026-12-01T06:29:10+00:00",
+  "generated": "2026-12-02T13:36:03+00:00",
   "year": 2026,
-  "count": 2792,
+  "count": 2794,
   "sources": [
     {
       "name": "Dogs ACT",
@@ -41368,7 +41368,7 @@
     {
       "title": "Dances with Dogs Advisory committee - Tricks and DWD National 2027 fundraising raffle",
       "start": "2026-11-17",
-      "end": "2026-12-12",
+      "end": "2026-11-17",
       "location": "Dances with Dogs Advisory Committee - South Australia",
       "url": "https://www.topdogevents.com.au/trials/2284",
       "category": "Admin",
@@ -41386,7 +41386,7 @@
       "verified": true,
       "entry_url": "https://www.topdogevents.com.au/trials/2284",
       "open_now": false,
-      "is_past": false,
+      "is_past": true,
       "club": "Dances with Dogs Advisory Committee - South Australia"
     },
     {
@@ -41424,14 +41424,13 @@
       "region": "ACT",
       "color": "#1d6fb8",
       "closes": null,
-      "topdog_open": true,
+      "topdog_open": false,
       "source": "Top Dog Events",
       "sources": [
-        "Top Dog Events",
-        "Dogs ACT"
+        "Top Dog Events"
       ],
-      "status": "closed",
-      "status_label": "Entries closed",
+      "status": "listed",
+      "status_label": "Listed (verified)",
       "verified": true,
       "entry_url": "https://www.topdogevents.com.au/trials/2302",
       "open_now": false,
@@ -42454,6 +42453,37 @@
       "club": "Dogs Australia \u2013 Retrieving \ufffd..."
     },
     {
+      "title": "Oxley Dog Training Club SW 1st December 2026",
+      "start": "2026-12-01",
+      "end": "2026-12-01",
+      "location": "Oxley Dog Training Club Inc",
+      "url": "https://www.topdogevents.com.au/trials/2322",
+      "category": "Scent Work",
+      "cancelled": false,
+      "region": "NSW",
+      "color": "#7a3ea6",
+      "closes": null,
+      "topdog_open": true,
+      "source": "Top Dog Events",
+      "sources": [
+        "Top Dog Events"
+      ],
+      "status": "closed",
+      "status_label": "Entries closed",
+      "verified": true,
+      "entry_url": "https://www.topdogevents.com.au/trials/2322",
+      "open_now": false,
+      "is_past": true,
+      "catalogue_url": "https://www.topdogevents.com.au/trials/2322/catalogue/get",
+      "classes": [
+        "Novice",
+        "Advanced",
+        "Excellent",
+        "Masters"
+      ],
+      "club": "Oxley Dog Training Club Inc"
+    },
+    {
       "title": "Championship Show (All Breeds) Labrador Retriever Club \u2013 Conformation",
       "club": "Championship Show (All Breeds) Labrador Retriever Club \u2013 Conformation",
       "start": "2026-12-04",
@@ -42498,7 +42528,8 @@
       "entry_url": "https://www.topdogevents.com.au/trials/2249",
       "open_now": false,
       "is_past": false,
-      "schedule_url": "https://www.topdogevents.com.au/trials/2249/schedule/get"
+      "schedule_url": "https://www.topdogevents.com.au/trials/2249/schedule/get",
+      "catalogue_url": "https://www.topdogevents.com.au/trials/2249/catalogue/get"
     },
     {
       "title": "Agility Games and Open Night Southern River A&ODC",
@@ -42516,13 +42547,12 @@
         "Dogs West (WA calendar)",
         "Top Dog Events"
       ],
-      "topdog_open": true,
       "closes": "2026-12-02",
-      "status": "open",
-      "status_label": "Open (verified)",
+      "status": "closed",
+      "status_label": "Entries closed",
       "verified": true,
       "entry_url": "https://www.topdogevents.com.au/trials/2295",
-      "open_now": true,
+      "open_now": false,
       "is_past": false
     },
     {
@@ -42663,6 +42693,7 @@
       "entry_url": "https://www.topdogevents.com.au/trials/2237",
       "open_now": false,
       "is_past": false,
+      "catalogue_url": "https://www.topdogevents.com.au/trials/2237/catalogue/get",
       "club": "Hawkesbury Dog Agility Club"
     },
     {
@@ -42688,6 +42719,7 @@
       "open_now": false,
       "is_past": false,
       "schedule_url": "https://www.topdogevents.com.au/trials/2223/schedule/get",
+      "catalogue_url": "https://www.topdogevents.com.au/trials/2223/catalogue/get",
       "club": "Noarlunga City Obedience Dog Club Inc"
     },
     {
@@ -42713,6 +42745,7 @@
       "open_now": false,
       "is_past": false,
       "schedule_url": "https://www.topdogevents.com.au/trials/2299/schedule/get",
+      "catalogue_url": "https://www.topdogevents.com.au/trials/2299/catalogue/get",
       "club": "Victorian Gundog Club"
     },
     {
@@ -42769,6 +42802,7 @@
       "open_now": false,
       "is_past": false,
       "schedule_url": "https://www.topdogevents.com.au/trials/2306/schedule/get",
+      "catalogue_url": "https://www.topdogevents.com.au/trials/2306/catalogue/get",
       "club": "K9 Scent Club Inc"
     },
     {
@@ -43091,6 +43125,30 @@
       "open_now": false,
       "is_past": false,
       "club": "Scent Work Trial - CSSC"
+    },
+    {
+      "title": "CSSC Scent Work Trial",
+      "start": "2026-12-18",
+      "end": "2026-12-18",
+      "location": "Lions Youth Haven, Westwood Lodge, 244 Kambah Pool Road, Kambah",
+      "url": "https://readyentries.com/view-event-group/1796115832893x357718953647931400",
+      "category": "Scent Work",
+      "region": "ACT",
+      "cancelled": false,
+      "color": "#1d6fb8",
+      "entry_url": "https://readyentries.com/view-event-group/1796115832893x357718953647931400",
+      "closes": "2026-12-13",
+      "status": "open",
+      "ep_status": "open",
+      "source": "Ready Entries",
+      "sources": [
+        "Ready Entries"
+      ],
+      "status_label": "Open (verified)",
+      "verified": true,
+      "open_now": true,
+      "is_past": false,
+      "club": "CSSC Scent Work Trial"
     },
     {
       "title": "Scent Work Trial - Canberra Scent Sport Club",
@@ -58044,8 +58102,7 @@
       "region": "ACT",
       "source": "Show Manager",
       "sources": [
-        "Show Manager",
-        "Dogs ACT"
+        "Show Manager"
       ],
       "color": "#1d6fb8",
       "cancelled": false,
@@ -58230,7 +58287,7 @@
     },
     {
       "title": "Tuggeranong Dog Training Club Novice Element Trial \u2013 Scent Work",
-      "club": "Tuggeranong Dog Training Club Novice Element Trial",
+      "club": "Tuggeranong Dog Training Club Grounds, Cnr of Athllon Drive & Rowland Rees Crescent Greenway ACT, Canberra, ACT, Australia",
       "start": "2026-11-11",
       "end": "2026-11-11",
       "location": "Tuggeranong Dog Training Club Grounds, Cnr of Athllon Drive & Rowland Rees Crescent Greenway ACT, Canberra, ACT, Australia",
@@ -58239,8 +58296,7 @@
       "region": "ACT",
       "source": "Show Manager",
       "sources": [
-        "Show Manager",
-        "Dogs ACT"
+        "Show Manager"
       ],
       "color": "#1d6fb8",
       "cancelled": false,
@@ -58258,7 +58314,7 @@
     },
     {
       "title": "Tuggeranong Dog Training Club Advanced Element Trial \u2013 Scent Work",
-      "club": "Tuggeranong Dog Training Club Advanced Element Trial",
+      "club": "Tuggeranong Dog Training Club Grounds, Cnr of Athllon Drive & Rowland Rees Crescent Greenway ACT, Canberra, ACT, Australia",
       "start": "2026-11-12",
       "end": "2026-11-12",
       "location": "Tuggeranong Dog Training Club Grounds, Cnr of Athllon Drive & Rowland Rees Crescent Greenway ACT, Canberra, ACT, Australia",
@@ -58267,8 +58323,7 @@
       "region": "ACT",
       "source": "Show Manager",
       "sources": [
-        "Show Manager",
-        "Dogs ACT"
+        "Show Manager"
       ],
       "color": "#1d6fb8",
       "cancelled": false,
@@ -58349,8 +58404,7 @@
       "region": "ACT",
       "source": "Show Manager",
       "sources": [
-        "Show Manager",
-        "Dogs ACT"
+        "Show Manager"
       ],
       "color": "#1d6fb8",
       "cancelled": false,
@@ -59047,11 +59101,11 @@
       "is_past": true
     },
     {
-      "title": "DV OTEC/FOOS \u2013 Rally Obedience",
-      "club": "DV OTEC/FOOS",
+      "title": "Dogs Victoria Obedience, Tracking & Endurance Committee \u2013 Rally Obedience",
+      "club": "Dogs Victoria Obedience, Tracking & Endurance Committee",
       "start": "2026-12-01",
       "end": "2026-12-01",
-      "location": "KCC Park, 655 Dandenong-Hastings Rd, Skye, 3977, VIC",
+      "location": "",
       "url": "https://www.showmanager.com.au/events/PublicEvents/Details/50165",
       "category": "Rally Obedience",
       "region": "VIC",
@@ -59066,12 +59120,12 @@
       "verified": true,
       "closes": "2026-11-23",
       "entry_url": "https://www.showmanager.com.au/events/PublicEvents/Details/50165",
-      "schedule_url": "https://cdn.showmanager.com.au/public-files/events/50165/DogsVictoriaObedienceTrackingEnduranceCommittee_01-Dec-2026_RO_50165_Schedule_20261027_DfzURscbUUiV9aOkTg2SHg.pdf",
-      "catalogue_url": "https://cdn.showmanager.com.au/public-files/events/50165/DogsVictoriaObedienceTrackingEnduranceCommittee_01-Dec-2026_RO_50165_Catalogue__WdFH1Y_AUWJT_52bPFHdw.pdf",
+      "schedule_url": null,
+      "catalogue_url": null,
       "classes": null,
-      "address": "KCC Park, 655 Dandenong-Hastings Rd, Skye, 3977, VIC",
+      "address": null,
       "open_now": false,
-      "is_past": false
+      "is_past": true
     },
     {
       "title": "Yuggera Canine Club \u2013 Trick Dog",
@@ -59094,7 +59148,7 @@
       "closes": "2026-11-29",
       "entry_url": "https://www.showmanager.com.au/events/PublicEvents/Details/49951",
       "schedule_url": "https://dkw0th85j7rqd.cloudfront.net/documents/ap-southeast-2:92b48c4e-93b5-4f85-9486-a3c898536385/50966-SCHEDULE-Yuggera-Canine-Club-(QLD)-V1.pdf",
-      "catalogue_url": null,
+      "catalogue_url": "https://cdn.showmanager.com.au/public-files/events/49951/YuggeraCanineClub_03-Dec-2026_TRICK_49951_Catalogue_EYyXxLYKe0WHWtY9B_xgOQ.pdf",
       "classes": null,
       "address": "Dogs QLD Showgrounds, 247 King Avenue, Durack, 4077, QLD",
       "open_now": false,
@@ -59118,10 +59172,10 @@
       "status": "closed",
       "status_label": "Entries closed",
       "verified": true,
-      "closes": "2026-12-01",
+      "closes": "2026-12-03",
       "entry_url": "https://www.showmanager.com.au/events/PublicEvents/Details/49949",
       "schedule_url": "https://dkw0th85j7rqd.cloudfront.net/documents/ap-southeast-2:92b48c4e-93b5-4f85-9486-a3c898536385/50964-SCHEDULE-Yuggera-Canine-Club-(Trial-1)-(QLD)-V1.pdf",
-      "catalogue_url": null,
+      "catalogue_url": "https://cdn.showmanager.com.au/public-files/events/49949/YuggeraCanineClubTrial1_03-Dec-2026_RO_49949_Catalogue_0uLUm9kwvEenvOOH_4wykA.pdf",
       "classes": null,
       "address": "Dogs QLD Showgrounds, 247 King Avenue, Durack, 4077, QLD",
       "open_now": false,
