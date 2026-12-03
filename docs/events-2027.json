@@ -1,7 +1,7 @@
 {
-  "generated": "2026-12-02T13:43:21+00:00",
+  "generated": "2026-12-03T17:57:50+00:00",
   "year": 2027,
-  "count": 1835,
+  "count": 1836,
   "sources": [
     {
       "name": "Dogs ACT",
@@ -820,6 +820,31 @@
       "open_now": false,
       "is_past": false,
       "club": "Northern Suburbs Dog Training Club Inc"
+    },
+    {
+      "title": "Trick Dog Test",
+      "start": "2027-01-16",
+      "end": "2027-01-16",
+      "location": "Flynn Community Hub, Hedland Cct, Flynn",
+      "url": "https://readyentries.com/view-event-group/1796271048642x946938603506499600",
+      "category": "Trick Dog",
+      "region": "ACT",
+      "cancelled": false,
+      "color": "#1d6fb8",
+      "entry_url": "https://readyentries.com/view-event-group/1796271048642x946938603506499600",
+      "closes": "2027-01-08",
+      "status": "open",
+      "ep_status": "open",
+      "source": "Ready Entries",
+      "sources": [
+        "Ready Entries",
+        "Dogs ACT"
+      ],
+      "status_label": "Open (verified)",
+      "verified": true,
+      "open_now": true,
+      "is_past": false,
+      "club": "Flynn Community Hub, Hedland Cct, Flynn"
     },
     {
       "title": "All Star Dog Sports \u2013 Dances with Dogs",
@@ -1852,6 +1877,30 @@
       "entry_url": null,
       "open_now": false,
       "is_past": false
+    },
+    {
+      "title": "Tassie Flying Paws Gets Tricky",
+      "start": "2027-02-06",
+      "end": "2027-02-06",
+      "location": "Tassie Flying Paws Dog Club Inc",
+      "url": "https://www.topdogevents.com.au/trials/2305",
+      "category": "Trick Dog",
+      "cancelled": false,
+      "region": "TAS",
+      "color": "#c8632a",
+      "closes": "2027-01-29",
+      "topdog_open": true,
+      "source": "Top Dog Events",
+      "sources": [
+        "Top Dog Events"
+      ],
+      "status": "open",
+      "status_label": "Open (verified)",
+      "verified": true,
+      "entry_url": "https://www.topdogevents.com.au/trials/2305",
+      "open_now": true,
+      "is_past": false,
+      "club": "Tassie Flying Paws Dog Club Inc"
     },
     {
       "title": "Allora Ag \u2013 Championship Show",
@@ -40265,28 +40314,6 @@
       "address": "Bill Spilstead Complex, Luddenham Rd, Orchard Hills, 2748, NSW",
       "open_now": true,
       "is_past": false
-    },
-    {
-      "title": "Trick Trial \u2013 BDOC",
-      "start": "2027-01-16",
-      "end": "2027-01-16",
-      "location": "",
-      "url": "https://dogsact.org.au/event/trick-trial-bdoc/",
-      "category": "Trick Dog",
-      "source": "Dogs ACT",
-      "cancelled": false,
-      "region": "ACT",
-      "color": "#1d6fb8",
-      "sources": [
-        "Dogs ACT"
-      ],
-      "status": "approved_not_open",
-      "status_label": "Approved (unverified)",
-      "verified": false,
-      "entry_url": null,
-      "open_now": false,
-      "is_past": false,
-      "club": "Trick Trial \u2013 BDOC"
     },
     {
       "title": "Dances with Dogs \u2013 BDOC",
