@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-03T17:57:50+00:00",
+  "generated": "2026-12-04T23:21:27+00:00",
   "year": 2027,
   "count": 1836,
   "sources": [
@@ -464,7 +464,7 @@
       "is_past": false
     },
     {
-      "title": "Tassie\u2019s Got Moves! Tasmania\u2019s Inaugural Dances with Dogs Trials",
+      "title": "Paws On The Dance Floor Tasmania\u2019s Inaugural Dances with Dogs Trials",
       "start": "2027-01-09",
       "end": "2027-01-09",
       "location": "2 Winkleigh Road, Exeter TAS 7275",
@@ -485,6 +485,7 @@
       "entry_url": "https://www.topdogevents.com.au/trials/2324",
       "open_now": true,
       "is_past": false,
+      "schedule_url": "https://www.topdogevents.com.au/trials/2324/schedule/get",
       "club": "Canine Performance Association of Tasmania"
     },
     {
@@ -532,6 +533,7 @@
       "entry_url": "https://www.topdogevents.com.au/trials/2325",
       "open_now": true,
       "is_past": false,
+      "schedule_url": "https://www.topdogevents.com.au/trials/2325/schedule/get",
       "club": "Canine Performance Association of Tasmania"
     },
     {
@@ -740,15 +742,14 @@
       "color": "#1d6fb8",
       "entry_url": "https://readyentries.com/view-event-group/1793943157279x528324741794889700",
       "closes": "2027-01-08",
-      "status": "open",
-      "ep_status": "open",
       "source": "Ready Entries",
       "sources": [
         "Ready Entries"
       ],
-      "status_label": "Open (verified)",
+      "status": "listed",
+      "status_label": "Listed (verified)",
       "verified": true,
-      "open_now": true,
+      "open_now": false,
       "is_past": false,
       "club": "ACT CDC Grounds, Narrabundah Lane, Symonston"
     },
@@ -837,8 +838,7 @@
       "ep_status": "open",
       "source": "Ready Entries",
       "sources": [
-        "Ready Entries",
-        "Dogs ACT"
+        "Ready Entries"
       ],
       "status_label": "Open (verified)",
       "verified": true,
