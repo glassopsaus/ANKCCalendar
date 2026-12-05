@@ -1,7 +1,7 @@
 {
-  "generated": "2026-12-04T23:07:54+00:00",
+  "generated": "2026-12-05T22:41:05+00:00",
   "year": 2026,
-  "count": 2791,
+  "count": 2795,
   "sources": [
     {
       "name": "Dogs ACT",
@@ -40993,7 +40993,7 @@
       "open_now": false,
       "is_past": true,
       "catalogue_url": "https://www.topdogevents.com.au/trials/2176/catalogue/get",
-      "club": "Queensland Dog Sports - Agility Sub-Committee"
+      "club": "Agility, Jumpers, Strategic Pairs FR Trial"
     },
     {
       "title": "Sprintdog Club \u2013 Sprint",
@@ -41527,14 +41527,14 @@
       "region": "WA",
       "color": "#16887a",
       "closes": null,
-      "topdog_open": true,
+      "topdog_open": false,
       "source": "Top Dog Events",
       "sources": [
         "Top Dog Events",
         "Dogs West (WA calendar)"
       ],
-      "status": "closed",
-      "status_label": "Entries closed",
+      "status": "listed",
+      "status_label": "Listed (verified)",
       "verified": true,
       "entry_url": "https://www.topdogevents.com.au/trials/2234",
       "open_now": false,
@@ -41654,9 +41654,8 @@
         "Dogs Victoria (official calendar)",
         "Top Dog Events"
       ],
-      "topdog_open": true,
-      "status": "closed",
-      "status_label": "Entries closed",
+      "status": "listed",
+      "status_label": "Listed (verified)",
       "verified": true,
       "entry_url": "https://www.topdogevents.com.au/trials/2207",
       "open_now": false,
@@ -41679,13 +41678,13 @@
       "region": "QLD",
       "color": "#c0392b",
       "closes": null,
-      "topdog_open": true,
+      "topdog_open": false,
       "source": "Top Dog Events",
       "sources": [
         "Top Dog Events"
       ],
-      "status": "closed",
-      "status_label": "Entries closed",
+      "status": "listed",
+      "status_label": "Listed (verified)",
       "verified": true,
       "entry_url": "https://www.topdogevents.com.au/trials/2169",
       "open_now": false,
@@ -41774,14 +41773,14 @@
       "region": "QLD",
       "color": "#c0392b",
       "closes": null,
-      "topdog_open": true,
+      "topdog_open": false,
       "source": "Top Dog Events",
       "sources": [
         "Top Dog Events",
         "Dogs Queensland (trial calendar)"
       ],
-      "status": "closed",
-      "status_label": "Entries closed",
+      "status": "listed",
+      "status_label": "Listed (verified)",
       "verified": true,
       "entry_url": "https://www.topdogevents.com.au/trials/2235",
       "open_now": false,
@@ -41801,13 +41800,13 @@
       "region": "TAS",
       "color": "#c8632a",
       "closes": null,
-      "topdog_open": true,
+      "topdog_open": false,
       "source": "Top Dog Events",
       "sources": [
         "Top Dog Events"
       ],
-      "status": "closed",
-      "status_label": "Entries closed",
+      "status": "listed",
+      "status_label": "Listed (verified)",
       "verified": true,
       "entry_url": "https://www.topdogevents.com.au/trials/2152",
       "open_now": false,
@@ -42566,14 +42565,16 @@
       "color": "#16887a",
       "cancelled": false,
       "sources": [
-        "Dogs West (WA calendar)"
+        "Dogs West (WA calendar)",
+        "Top Dog Events"
       ],
-      "status": "approved_not_open",
-      "status_label": "Approved (unverified)",
-      "verified": false,
-      "entry_url": null,
+      "topdog_open": true,
+      "status": "closed",
+      "status_label": "Entries closed",
+      "verified": true,
+      "entry_url": "https://www.topdogevents.com.au/trials/2295",
       "open_now": false,
-      "is_past": false,
+      "is_past": true,
       "catalogue_url": "https://www.topdogevents.com.au/trials/2295/catalogue/get"
     },
     {
@@ -42597,8 +42598,32 @@
       "verified": false,
       "entry_url": null,
       "open_now": false,
-      "is_past": false,
+      "is_past": true,
       "club": "Border Collie Club of Vic Inc"
+    },
+    {
+      "title": "CASSA Scent Work Trial",
+      "start": "2026-12-05",
+      "end": "2026-12-05",
+      "location": "17 Royal Street, Kenwick",
+      "url": "https://www.topdogevents.com.au/trials/2315",
+      "category": "Scent Work",
+      "cancelled": false,
+      "region": "WA",
+      "color": "#16887a",
+      "closes": null,
+      "topdog_open": true,
+      "source": "Top Dog Events",
+      "sources": [
+        "Top Dog Events"
+      ],
+      "status": "closed",
+      "status_label": "Entries closed",
+      "verified": true,
+      "entry_url": "https://www.topdogevents.com.au/trials/2315",
+      "open_now": false,
+      "is_past": true,
+      "club": "CASSA Events"
     },
     {
       "title": "Championship Show (All Breeds) Labrador Retriever Club \u2013 Conformation",
@@ -42620,7 +42645,7 @@
       "verified": false,
       "entry_url": null,
       "open_now": false,
-      "is_past": false
+      "is_past": true
     },
     {
       "title": "Championship Shows - ACT Ladies & Canberra All Breeds Kennel Clubs",
@@ -42665,21 +42690,21 @@
       "verified": false,
       "entry_url": null,
       "open_now": false,
-      "is_past": false,
+      "is_past": true,
       "club": "Dobermann Club of Vic"
     },
     {
-      "title": "GRAFTON 6 December Containers trial",
-      "start": "2026-12-06",
-      "end": "2026-12-06",
-      "location": "Grafton Dog Obedience Club Inc",
-      "url": "https://www.topdogevents.com.au/trials/2308",
-      "category": "Scent Work",
+      "title": "Hawkesbury Dog Agility Club December Trial 2026",
+      "start": "2026-12-05",
+      "end": "2026-12-05",
+      "location": "40 Racecourse Road, Clarendon NSW 2756",
+      "url": "https://www.topdogevents.com.au/trials/2237",
+      "category": "Agility",
       "cancelled": false,
       "region": "NSW",
       "color": "#7a3ea6",
-      "closes": "2026-11-28",
-      "topdog_open": false,
+      "closes": null,
+      "topdog_open": true,
       "source": "Top Dog Events",
       "sources": [
         "Top Dog Events"
@@ -42687,30 +42712,74 @@
       "status": "closed",
       "status_label": "Entries closed",
       "verified": true,
-      "entry_url": "https://www.topdogevents.com.au/trials/2308",
+      "entry_url": "https://www.topdogevents.com.au/trials/2237",
       "open_now": false,
-      "is_past": false,
-      "catalogue_url": "https://www.topdogevents.com.au/trials/2308/event_files/544/get",
-      "classes": [
-        "Novice",
-        "Advanced",
-        "Excellent",
-        "Masters"
-      ],
-      "club": "Grafton Dog Obedience Club Inc"
+      "is_past": true,
+      "catalogue_url": "https://www.topdogevents.com.au/trials/2237/catalogue/get",
+      "club": "Hawkesbury Dog Agility Club"
     },
     {
-      "title": "k9 Scent Club MEMBERS ONLY Fun Day",
-      "start": "2026-12-06",
-      "end": "2026-12-06",
-      "location": "K9 Scent Club Inc",
-      "url": "https://www.topdogevents.com.au/trials/2306",
-      "category": "Other",
+      "title": "Noarlunga SprintDog\u2122 trial December 2026",
+      "start": "2026-12-05",
+      "end": "2026-12-05",
+      "location": "Sports Park Road, Morphett Vale SA 5162",
+      "url": "https://www.topdogevents.com.au/trials/2223",
+      "category": "Sprint",
+      "cancelled": false,
+      "region": "SA",
+      "color": "#c9a227",
+      "closes": null,
+      "topdog_open": true,
+      "source": "Top Dog Events",
+      "sources": [
+        "Top Dog Events"
+      ],
+      "status": "closed",
+      "status_label": "Entries closed",
+      "verified": true,
+      "entry_url": "https://www.topdogevents.com.au/trials/2223",
+      "open_now": false,
+      "is_past": true,
+      "schedule_url": "https://www.topdogevents.com.au/trials/2223/schedule/get",
+      "catalogue_url": "https://www.topdogevents.com.au/trials/2223/catalogue/get",
+      "club": "Noarlunga City Obedience Dog Club Inc"
+    },
+    {
+      "title": "Sausage sizzle Mock",
+      "start": "2026-12-05",
+      "end": "2026-12-05",
+      "location": "602 Warton Road, Southern River, WA, 6110",
+      "url": "https://www.topdogevents.com.au/trials/2377",
+      "category": "Obedience",
+      "cancelled": false,
+      "region": "WA",
+      "color": "#16887a",
+      "closes": null,
+      "topdog_open": true,
+      "source": "Top Dog Events",
+      "sources": [
+        "Top Dog Events"
+      ],
+      "status": "closed",
+      "status_label": "Entries closed",
+      "verified": true,
+      "entry_url": "https://www.topdogevents.com.au/trials/2377",
+      "open_now": false,
+      "is_past": true,
+      "club": "Southern River Agility and Obedience Dog Club"
+    },
+    {
+      "title": "Victorian Gundog Club SprintDog Trial",
+      "start": "2026-12-05",
+      "end": "2026-12-05",
+      "location": "655 Westernport Hwy, Ske  VIC  3977",
+      "url": "https://www.topdogevents.com.au/trials/2299",
+      "category": "Sprint",
       "cancelled": false,
       "region": "VIC",
       "color": "#3aa657",
-      "closes": "2026-11-28",
-      "topdog_open": false,
+      "closes": null,
+      "topdog_open": true,
       "source": "Top Dog Events",
       "sources": [
         "Top Dog Events"
@@ -42718,12 +42787,12 @@
       "status": "closed",
       "status_label": "Entries closed",
       "verified": true,
-      "entry_url": "https://www.topdogevents.com.au/trials/2306",
+      "entry_url": "https://www.topdogevents.com.au/trials/2299",
       "open_now": false,
-      "is_past": false,
-      "schedule_url": "https://www.topdogevents.com.au/trials/2306/schedule/get",
-      "catalogue_url": "https://www.topdogevents.com.au/trials/2306/catalogue/get",
-      "club": "K9 Scent Club Inc"
+      "is_past": true,
+      "schedule_url": "https://www.topdogevents.com.au/trials/2299/schedule/get",
+      "catalogue_url": "https://www.topdogevents.com.au/trials/2299/catalogue/get",
+      "club": "Victorian Gundog Club"
     },
     {
       "title": "Redlands Scentwork - Vehicles trial",
@@ -42776,6 +42845,7 @@
       "closes": "2026-12-04",
       "entry_url": "https://www.showmanager.com.au/events/PublicEvents/Details/50124",
       "schedule_url": "https://cdn.showmanager.com.au/public-files/events/50124/QLDObedStateTrialsSubCommitteeDoubleObedienceTrial_08-Dec-2026_OB_50124_Schedule_20260923_eQY_3OhnN0KqN0SJOTUfAw.pdf",
+      "catalogue_url": "https://cdn.showmanager.com.au/public-files/events/50124/QLDObedStateTrialsSubCommitteeTrial1_08-Dec-2026_OB_50124_Catalogue_bLdZKuQ_OUSpS7mngwn6Qw.pdf",
       "address": "Dogs QLD Showgrounds, 247 King Avenue, Durack, 4077, QLD",
       "open_now": false,
       "is_past": false
@@ -42998,6 +43068,36 @@
       "is_past": false
     },
     {
+      "title": "Oatlands Mock Trial Mock",
+      "start": "2026-12-13",
+      "end": "2026-12-13",
+      "location": "Hobart Dog Training Club Inc",
+      "url": "https://www.topdogevents.com.au/trials/2354",
+      "category": "Scent Work",
+      "cancelled": false,
+      "region": "TAS",
+      "color": "#c8632a",
+      "closes": "2026-12-06",
+      "topdog_open": false,
+      "source": "Top Dog Events",
+      "sources": [
+        "Top Dog Events"
+      ],
+      "status": "closed",
+      "status_label": "Entries closed",
+      "verified": true,
+      "entry_url": "https://www.topdogevents.com.au/trials/2354",
+      "open_now": false,
+      "is_past": false,
+      "classes": [
+        "Novice",
+        "Advanced",
+        "Excellent",
+        "Masters"
+      ],
+      "club": "Hobart Dog Training Club Inc"
+    },
+    {
       "title": "Setter Club of SA Inc - Inaugural SprintDogTM Trial",
       "start": "2026-12-13",
       "end": "2026-12-13",
@@ -43008,18 +43108,18 @@
       "region": "SA",
       "color": "#c9a227",
       "closes": "2026-12-06",
-      "topdog_open": true,
+      "topdog_open": false,
       "source": "Top Dog Events",
       "breed_group": "Group 3 (Gundogs)",
       "breed": "setter",
       "sources": [
         "Top Dog Events"
       ],
-      "status": "open",
-      "status_label": "Open (verified)",
+      "status": "closing_today",
+      "status_label": "Closing today",
       "verified": true,
       "entry_url": "https://www.topdogevents.com.au/trials/2307",
-      "open_now": true,
+      "open_now": false,
       "is_past": false,
       "schedule_url": "https://www.topdogevents.com.au/trials/2307/schedule/get",
       "club": "Setter Club of SA Inc"
@@ -59126,7 +59226,7 @@
       "classes": null,
       "address": "Tahmoor Sports Ground, Thirlmere Way. Tahmoor, Thirlmere Way, Tahmoor, 2573, NSW",
       "open_now": false,
-      "is_past": false
+      "is_past": true
     },
     {
       "title": "Northern Suburbs Dog Training Club Inc \u2013 Scent Work",
