@@ -1,7 +1,7 @@
 {
-  "generated": "2026-12-05T22:48:19+00:00",
+  "generated": "2026-12-06T22:48:25+00:00",
   "year": 2027,
-  "count": 1836,
+  "count": 1837,
   "sources": [
     {
       "name": "Dogs ACT",
@@ -40282,6 +40282,33 @@
       "closes": "2027-01-04",
       "entry_url": "https://www.showmanager.com.au/events/PublicEvents/Details/50347",
       "schedule_url": "https://cdn.showmanager.com.au/public-files/events/50347/FieldSpanielClubofNSWSprintDogTMTrial_31-Jan-2027_SPRINT_50347_Schedule_20261108_33gcriEUI0aHsVXL3SKOIg.pdf",
+      "catalogue_url": null,
+      "classes": null,
+      "address": "Bill Spilstead Complex, Luddenham Rd, Orchard Hills, 2748, NSW",
+      "open_now": true,
+      "is_past": false
+    },
+    {
+      "title": "Field Spaniel Club of NSW \u2013 Sprint",
+      "club": "Field Spaniel Club of NSW",
+      "start": "2027-03-12",
+      "end": "2027-03-12",
+      "location": "Bill Spilstead Complex, Luddenham Rd, Orchard Hills, 2748, NSW",
+      "url": "https://www.showmanager.com.au/events/PublicEvents/Details/50530",
+      "category": "Sprint",
+      "region": "NSW",
+      "source": "Show Manager",
+      "sources": [
+        "Show Manager"
+      ],
+      "color": "#7a3ea6",
+      "cancelled": false,
+      "status": "open",
+      "status_label": "Open (verified)",
+      "verified": true,
+      "closes": "2027-02-24",
+      "entry_url": "https://www.showmanager.com.au/events/PublicEvents/Details/50530",
+      "schedule_url": "https://cdn.showmanager.com.au/public-files/events/50530/FieldSpanielClubofNSWSprintDogTMTrial_12-Mar-2027_SPRINT_50530_Schedule_20261204_AJwasobNFUmXbJArRSarNQ.pdf",
       "catalogue_url": null,
       "classes": null,
       "address": "Bill Spilstead Complex, Luddenham Rd, Orchard Hills, 2748, NSW",

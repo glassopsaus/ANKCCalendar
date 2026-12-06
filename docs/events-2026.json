@@ -1,7 +1,7 @@
 {
-  "generated": "2026-12-05T22:41:05+00:00",
+  "generated": "2026-12-06T22:41:18+00:00",
   "year": 2026,
-  "count": 2795,
+  "count": 2798,
   "sources": [
     {
       "name": "Dogs ACT",
@@ -41286,8 +41286,8 @@
       "open_now": false,
       "is_past": true,
       "schedule_url": "https://www.topdogevents.com.au/trials/2272/schedule/get",
-      "club": "Western Sydney Scent Work Club",
-      "catalogue_url": "https://cdn.showmanager.com.au/public-files/events/50276/ISDSCNovemberScentWorkTrialAMTrial_15-Nov-2026_SW_50276_Catalogue_-XDNLNGOZEOb0piDAg3d1w.pdf"
+      "catalogue_url": "https://cdn.showmanager.com.au/public-files/events/50276/ISDSCNovemberScentWorkTrialAMTrial_15-Nov-2026_SW_50276_Catalogue_-XDNLNGOZEOb0piDAg3d1w.pdf",
+      "club": "Western Sydney Scent Work Club"
     },
     {
       "title": "Wear It Pink - Charity Fundraiser Trial",
@@ -41599,7 +41599,7 @@
       "region": "SA",
       "color": "#c9a227",
       "closes": null,
-      "topdog_open": true,
+      "topdog_open": false,
       "source": "Top Dog Events",
       "sources": [
         "Top Dog Events"
@@ -41607,8 +41607,8 @@
       "classes": [
         "Excellent"
       ],
-      "status": "closed",
-      "status_label": "Entries closed",
+      "status": "listed",
+      "status_label": "Listed (verified)",
       "verified": true,
       "entry_url": "https://www.topdogevents.com.au/trials/2293",
       "open_now": false,
@@ -41894,13 +41894,13 @@
       "region": "VIC",
       "color": "#3aa657",
       "closes": null,
-      "topdog_open": true,
+      "topdog_open": false,
       "source": "Top Dog Events",
       "sources": [
         "Top Dog Events"
       ],
-      "status": "closed",
-      "status_label": "Entries closed",
+      "status": "listed",
+      "status_label": "Listed (verified)",
       "verified": true,
       "entry_url": "https://www.topdogevents.com.au/trials/2099",
       "open_now": false,
@@ -42666,7 +42666,7 @@
       "verified": false,
       "entry_url": null,
       "open_now": false,
-      "is_past": false,
+      "is_past": true,
       "club": "Dogs ACT Canine Complex, Exhibition Park, Cnr Stirling Ave & Federal Highway, Mitchell, ACT., Canberra, ACT, Australia"
     },
     {
@@ -42795,33 +42795,83 @@
       "club": "Victorian Gundog Club"
     },
     {
-      "title": "Redlands Scentwork - Vehicles trial",
-      "start": "2026-12-07",
-      "end": "2026-12-07",
-      "location": "Redlands Dog Obedience Club Inc",
-      "url": "https://www.topdogevents.com.au/trials/2010",
+      "title": "GRAFTON 6 December Containers trial",
+      "start": "2026-12-06",
+      "end": "2026-12-06",
+      "location": "Grafton Dog Obedience Club Inc",
+      "url": "https://www.topdogevents.com.au/trials/2308",
       "category": "Scent Work",
       "cancelled": false,
-      "region": "QLD",
-      "color": "#c0392b",
-      "closes": "2026-11-28",
-      "topdog_open": false,
+      "region": "NSW",
+      "color": "#7a3ea6",
+      "closes": null,
+      "topdog_open": true,
       "source": "Top Dog Events",
       "sources": [
-        "Top Dog Events",
-        "Dogs Queensland (trial calendar)"
+        "Top Dog Events"
       ],
       "status": "closed",
       "status_label": "Entries closed",
       "verified": true,
-      "entry_url": "https://www.topdogevents.com.au/trials/2010",
+      "entry_url": "https://www.topdogevents.com.au/trials/2308",
       "open_now": false,
-      "is_past": false,
+      "is_past": true,
+      "catalogue_url": "https://www.topdogevents.com.au/trials/2308/event_files/544/get",
       "classes": [
         "Novice",
-        "Excellent"
+        "Advanced",
+        "Excellent",
+        "Masters"
       ],
-      "club": "Redlands Dog Obedience Club Inc"
+      "club": "Grafton Dog Obedience Club Inc"
+    },
+    {
+      "title": "k9 Scent Club MEMBERS ONLY Fun Day",
+      "start": "2026-12-06",
+      "end": "2026-12-06",
+      "location": "K9 Scent Club Inc",
+      "url": "https://www.topdogevents.com.au/trials/2306",
+      "category": "Other",
+      "cancelled": false,
+      "region": "VIC",
+      "color": "#3aa657",
+      "closes": null,
+      "topdog_open": true,
+      "source": "Top Dog Events",
+      "sources": [
+        "Top Dog Events"
+      ],
+      "status": "closed",
+      "status_label": "Entries closed",
+      "verified": true,
+      "entry_url": "https://www.topdogevents.com.au/trials/2306",
+      "open_now": false,
+      "is_past": true,
+      "schedule_url": "https://www.topdogevents.com.au/trials/2306/schedule/get",
+      "catalogue_url": "https://www.topdogevents.com.au/trials/2306/catalogue/get",
+      "club": "K9 Scent Club Inc"
+    },
+    {
+      "title": "Redlands \u2013 Scent Work",
+      "club": "Redlands",
+      "start": "2026-12-07",
+      "end": "2026-12-07",
+      "location": "Queensland",
+      "url": "https://dogsqueensland.org.au/events/showtrial-dates/",
+      "category": "Scent Work",
+      "region": "QLD",
+      "source": "Dogs Queensland (trial calendar)",
+      "color": "#c0392b",
+      "cancelled": false,
+      "sources": [
+        "Dogs Queensland (trial calendar)"
+      ],
+      "status": "approved_not_open",
+      "status_label": "Approved (unverified)",
+      "verified": false,
+      "entry_url": null,
+      "open_now": false,
+      "is_past": false
     },
     {
       "title": "Obed State Trials \u2013 Obedience",
@@ -43115,8 +43165,8 @@
       "sources": [
         "Top Dog Events"
       ],
-      "status": "closing_today",
-      "status_label": "Closing today",
+      "status": "closed",
+      "status_label": "Entries closed",
       "verified": true,
       "entry_url": "https://www.topdogevents.com.au/trials/2307",
       "open_now": false,
@@ -43221,6 +43271,30 @@
         "Masters"
       ],
       "club": "K9 Scent Club Inc"
+    },
+    {
+      "title": "Wigglebutts Mock Jumping Trial Mock",
+      "start": "2026-12-19",
+      "end": "2026-12-19",
+      "location": "Wigglebutts Boarding Training and Agility",
+      "url": "https://www.topdogevents.com.au/trials/2383",
+      "category": "Agility",
+      "cancelled": false,
+      "region": "WA",
+      "color": "#16887a",
+      "closes": "2026-12-17",
+      "topdog_open": true,
+      "source": "Top Dog Events",
+      "sources": [
+        "Top Dog Events"
+      ],
+      "status": "open",
+      "status_label": "Open (verified)",
+      "verified": true,
+      "entry_url": "https://www.topdogevents.com.au/trials/2383",
+      "open_now": true,
+      "is_past": false,
+      "club": "Wigglebutts Boarding Training and Agility"
     },
     {
       "title": "Sovereign City Kennel Club Inc",
@@ -59202,11 +59276,11 @@
       "is_past": true
     },
     {
-      "title": "Wollondilly All Breeds Kennel Club Inc \u2013 Obedience",
-      "club": "Wollondilly All Breeds Kennel Club Inc",
+      "title": "Wollondilly All Breeds Kennel Club Inc Trial 1 \u2013 Obedience",
+      "club": "Wollondilly All Breeds Kennel Club Inc Trial 1",
       "start": "2026-12-05",
       "end": "2026-12-05",
-      "location": "Tahmoor Sports Ground, Thirlmere Way. Tahmoor, Thirlmere Way, Tahmoor, 2573, NSW",
+      "location": "",
       "url": "https://www.showmanager.com.au/events/PublicEvents/Details/50031",
       "category": "Obedience",
       "region": "NSW",
@@ -59221,10 +59295,10 @@
       "verified": true,
       "closes": "2026-11-28",
       "entry_url": "https://www.showmanager.com.au/events/PublicEvents/Details/50031",
-      "schedule_url": "https://cdn.showmanager.com.au/public-files/events/50031/WollondillyAllBreedsKennelClubIncTrial1_05-Dec-2026_OB_50031_Schedule_20261027_JRXv3ia15UyVO0obnQG30Q.pdf",
-      "catalogue_url": "https://cdn.showmanager.com.au/public-files/events/50031/WollondillyAllBreedsKennelClubIncTrial1_05-Dec-2026_OB_50031_Catalogue_N-Gfh49DT0iwVv96T116UQ.pdf",
+      "schedule_url": null,
+      "catalogue_url": null,
       "classes": null,
-      "address": "Tahmoor Sports Ground, Thirlmere Way. Tahmoor, Thirlmere Way, Tahmoor, 2573, NSW",
+      "address": null,
       "open_now": false,
       "is_past": true
     },
@@ -69832,7 +69906,7 @@
       "verified": false,
       "entry_url": null,
       "open_now": false,
-      "is_past": false,
+      "is_past": true,
       "club": "Blacktown Kennel & Training Club Inc \u2013 Conformation"
     },
     {
