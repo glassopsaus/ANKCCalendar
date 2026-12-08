@@ -1,7 +1,7 @@
 {
-  "generated": "2026-12-06T22:41:18+00:00",
+  "generated": "2026-12-08T04:52:58+00:00",
   "year": 2026,
-  "count": 2798,
+  "count": 2799,
   "sources": [
     {
       "name": "Dogs ACT",
@@ -41258,7 +41258,7 @@
       "entry_url": "https://www.topdogevents.com.au/trials/2279",
       "open_now": false,
       "is_past": true,
-      "club": "Western Agility Group"
+      "club": "WAG November K9 replacement Trial"
     },
     {
       "title": "WSSW Ultimate Trial",
@@ -41962,17 +41962,17 @@
       "region": "WA",
       "color": "#16887a",
       "closes": null,
-      "topdog_open": true,
+      "topdog_open": false,
       "source": "Top Dog Events",
       "sources": [
         "Top Dog Events"
       ],
-      "status": "open",
-      "status_label": "Open (verified)",
+      "status": "listed",
+      "status_label": "Listed (verified)",
       "verified": true,
       "entry_url": "https://www.topdogevents.com.au/trials/2318",
-      "open_now": true,
-      "is_past": false,
+      "open_now": false,
+      "is_past": true,
       "classes": [
         "Advanced"
       ],
@@ -42852,26 +42852,33 @@
       "club": "K9 Scent Club Inc"
     },
     {
-      "title": "Redlands \u2013 Scent Work",
-      "club": "Redlands",
+      "title": "Redlands Scentwork - Vehicles trial",
       "start": "2026-12-07",
       "end": "2026-12-07",
-      "location": "Queensland",
-      "url": "https://dogsqueensland.org.au/events/showtrial-dates/",
+      "location": "Redlands Dog Obedience Club Inc",
+      "url": "https://www.topdogevents.com.au/trials/2010",
       "category": "Scent Work",
-      "region": "QLD",
-      "source": "Dogs Queensland (trial calendar)",
-      "color": "#c0392b",
       "cancelled": false,
+      "region": "QLD",
+      "color": "#c0392b",
+      "closes": null,
+      "topdog_open": true,
+      "source": "Top Dog Events",
       "sources": [
+        "Top Dog Events",
         "Dogs Queensland (trial calendar)"
       ],
-      "status": "approved_not_open",
-      "status_label": "Approved (unverified)",
-      "verified": false,
-      "entry_url": null,
+      "status": "closed",
+      "status_label": "Entries closed",
+      "verified": true,
+      "entry_url": "https://www.topdogevents.com.au/trials/2010",
       "open_now": false,
-      "is_past": false
+      "is_past": true,
+      "classes": [
+        "Novice",
+        "Excellent"
+      ],
+      "club": "Redlands Dog Obedience Club Inc"
     },
     {
       "title": "Obed State Trials \u2013 Obedience",
@@ -42922,6 +42929,7 @@
       "closes": "2026-11-25",
       "entry_url": "https://www.showmanager.com.au/events/PublicEvents/Details/50191",
       "schedule_url": "https://cdn.showmanager.com.au/public-files/events/50191/YuggeraCanineClub_08-Dec-2026_SPRINT_50191_Schedule_20261201_Z-hrIqb-LEaLoan5zESkOQ.pdf",
+      "catalogue_url": "https://cdn.showmanager.com.au/public-files/events/50191/YuggeraCanineClub_08-Dec-2026_SPRINT_50191_Catalogue_lcIUdvb9fEOwkoKlGgLn3A.pdf",
       "address": "Dogs QLD Showgrounds, 247 King Avenue, Durack, 4077, QLD",
       "open_now": false,
       "is_past": false
@@ -43344,6 +43352,34 @@
       "is_past": false,
       "schedule_url": "https://www.topdogevents.com.au/trials/2342/schedule/get",
       "club": "The Pointer Club of South Australia Inc"
+    },
+    {
+      "title": "WSSW - Giddy Up Ultimate Trial",
+      "start": "2026-12-27",
+      "end": "2026-12-27",
+      "location": "118-120 Culloden Rd, Marsfield NSW",
+      "url": "https://www.topdogevents.com.au/trials/2378",
+      "category": "Scent Work",
+      "cancelled": false,
+      "region": "NSW",
+      "color": "#7a3ea6",
+      "closes": "2026-12-20",
+      "topdog_open": true,
+      "source": "Top Dog Events",
+      "sources": [
+        "Top Dog Events"
+      ],
+      "classes": [
+        "Ultimate"
+      ],
+      "status": "open",
+      "status_label": "Open (verified)",
+      "verified": true,
+      "entry_url": "https://www.topdogevents.com.au/trials/2378",
+      "open_now": true,
+      "is_past": false,
+      "schedule_url": "https://www.topdogevents.com.au/trials/2378/schedule/get",
+      "club": "Western Sydney Scent Work Club"
     },
     {
       "title": "Festive Fiesta / Kaq / Doty \u2013 Championship Show",
@@ -69929,7 +69965,7 @@
       "verified": false,
       "entry_url": null,
       "open_now": false,
-      "is_past": false,
+      "is_past": true,
       "club": "DOGS NSW Complex Fundraising Working \u2013 Conformation"
     },
     {

@@ -1,7 +1,7 @@
 {
-  "generated": "2026-12-06T22:48:25+00:00",
+  "generated": "2026-12-08T05:00:43+00:00",
   "year": 2027,
-  "count": 1837,
+  "count": 1841,
   "sources": [
     {
       "name": "Dogs ACT",
@@ -86,6 +86,30 @@
       "open_now": false,
       "is_past": false,
       "club": "Dogs Victoria New Year Committee"
+    },
+    {
+      "title": "CASSA Novelty Challenge",
+      "start": "2027-01-02",
+      "end": "2027-01-02",
+      "location": "17 Royal Street, Kenwick",
+      "url": "https://www.topdogevents.com.au/trials/2387",
+      "category": "Scent Work",
+      "cancelled": false,
+      "region": "WA",
+      "color": "#16887a",
+      "closes": "2026-12-28",
+      "topdog_open": true,
+      "source": "Top Dog Events",
+      "sources": [
+        "Top Dog Events"
+      ],
+      "status": "open",
+      "status_label": "Open (verified)",
+      "verified": true,
+      "entry_url": "https://www.topdogevents.com.au/trials/2387",
+      "open_now": true,
+      "is_past": false,
+      "club": "CASSA Events"
     },
     {
       "title": "New Year's Resolutions 2027",
@@ -704,6 +728,31 @@
       "club": "Bulli District Kennel Club Inc \u2013 Conformation"
     },
     {
+      "title": "Hervey Bay Double Trick Trial",
+      "start": "2027-01-16",
+      "end": "2027-01-16",
+      "location": "204 Boundary Road, Wondunna, Hervey Bay, 4655",
+      "url": "https://www.topdogevents.com.au/trials/2365",
+      "category": "Trick Dog",
+      "cancelled": false,
+      "region": "QLD",
+      "color": "#c0392b",
+      "closes": "2027-01-08",
+      "topdog_open": true,
+      "source": "Top Dog Events",
+      "sources": [
+        "Top Dog Events"
+      ],
+      "status": "open",
+      "status_label": "Open (verified)",
+      "verified": true,
+      "entry_url": "https://www.topdogevents.com.au/trials/2365",
+      "open_now": true,
+      "is_past": false,
+      "schedule_url": "https://www.topdogevents.com.au/trials/2365/schedule/get",
+      "club": "Hervey Bay Dog Obedience and Agility Club Inc"
+    },
+    {
       "title": "Hungarian Vizsla Club of SA Inc Inaugural Lure Coursing Trial & Lure Pursuit Test",
       "start": "2027-01-16",
       "end": "2027-01-17",
@@ -1165,6 +1214,35 @@
       "club": "West Coast Dog Sports"
     },
     {
+      "title": "'Get Your Aussie On' 2027",
+      "start": "2027-01-24",
+      "end": "2027-01-26",
+      "location": "Para District Obedience Dog Club",
+      "url": "https://www.topdogevents.com.au/trials/2335",
+      "category": "Scent Work",
+      "cancelled": false,
+      "region": "SA",
+      "color": "#c9a227",
+      "closes": "2027-01-17",
+      "topdog_open": true,
+      "source": "Top Dog Events",
+      "sources": [
+        "Top Dog Events"
+      ],
+      "status": "open",
+      "status_label": "Open (verified)",
+      "verified": true,
+      "entry_url": "https://www.topdogevents.com.au/trials/2335",
+      "open_now": true,
+      "is_past": false,
+      "schedule_url": "https://www.topdogevents.com.au/trials/2335/schedule/get",
+      "classes": [
+        "Excellent",
+        "Ultimate"
+      ],
+      "club": "Para District Obedience Dog Club"
+    },
+    {
       "title": "Australia Day International Dog Club Inc",
       "start": "2027-01-24",
       "end": "2027-01-26",
@@ -1501,18 +1579,18 @@
       "cancelled": false,
       "region": "QLD",
       "color": "#c0392b",
-      "closes": "2026-11-20",
-      "topdog_open": false,
+      "closes": "2027-01-20",
+      "topdog_open": true,
       "source": "Top Dog Events",
       "sources": [
         "Top Dog Events",
         "Dogs Queensland (trial calendar)"
       ],
-      "status": "closed",
-      "status_label": "Entries closed",
+      "status": "open",
+      "status_label": "Open (verified)",
       "verified": true,
       "entry_url": "https://www.topdogevents.com.au/trials/2364",
-      "open_now": false,
+      "open_now": true,
       "is_past": false,
       "club": "Redlands Dog Obedience Club Inc"
     },
@@ -16035,30 +16113,6 @@
       "cancelled": false,
       "breed_group": "Group 3 (Gundogs)",
       "breed": "labrador retriever",
-      "sources": [
-        "Dogs West (WA calendar)"
-      ],
-      "status": "approved_not_open",
-      "status_label": "Approved (unverified)",
-      "verified": false,
-      "entry_url": null,
-      "open_now": false,
-      "is_past": false
-    },
-    {
-      "title": "Lure Coursing Whippet Club",
-      "club": "Lure Coursing Whippet Club",
-      "start": "2027-06-07",
-      "end": "2027-06-07",
-      "location": "Western Australia",
-      "url": "https://dogswest.com/dogswest/Members-Yearly_Show_Date_Calendars.htm",
-      "category": "Lure Coursing",
-      "region": "WA",
-      "source": "Dogs West (WA calendar)",
-      "color": "#16887a",
-      "cancelled": false,
-      "breed_group": "Group 4 (Hounds)",
-      "breed": "whippet",
       "sources": [
         "Dogs West (WA calendar)"
       ],
@@ -35762,30 +35816,6 @@
       "club": "Kyabram A & P Society Inc AM"
     },
     {
-      "title": "Lure Coursing Whippet Club",
-      "club": "Lure Coursing Whippet Club",
-      "start": "2027-10-16",
-      "end": "2027-10-16",
-      "location": "Western Australia",
-      "url": "https://dogswest.com/dogswest/Members-Yearly_Show_Date_Calendars.htm",
-      "category": "Lure Coursing",
-      "region": "WA",
-      "source": "Dogs West (WA calendar)",
-      "color": "#16887a",
-      "cancelled": false,
-      "breed_group": "Group 4 (Hounds)",
-      "breed": "whippet",
-      "sources": [
-        "Dogs West (WA calendar)"
-      ],
-      "status": "approved_not_open",
-      "status_label": "Approved (unverified)",
-      "verified": false,
-      "entry_url": null,
-      "open_now": false,
-      "is_past": false
-    },
-    {
       "title": "Melbourne Lure Dog Club",
       "start": "2027-10-16",
       "end": "2027-10-17",
@@ -36006,30 +36036,6 @@
       "open_now": false,
       "is_past": false,
       "club": "Echuca & District Kennel Club Inc AM"
-    },
-    {
-      "title": "Lure Coursing Whippet Club",
-      "club": "Lure Coursing Whippet Club",
-      "start": "2027-10-17",
-      "end": "2027-10-17",
-      "location": "Western Australia",
-      "url": "https://dogswest.com/dogswest/Members-Yearly_Show_Date_Calendars.htm",
-      "category": "Lure Coursing",
-      "region": "WA",
-      "source": "Dogs West (WA calendar)",
-      "color": "#16887a",
-      "cancelled": false,
-      "breed_group": "Group 4 (Hounds)",
-      "breed": "whippet",
-      "sources": [
-        "Dogs West (WA calendar)"
-      ],
-      "status": "approved_not_open",
-      "status_label": "Approved (unverified)",
-      "verified": false,
-      "entry_url": null,
-      "open_now": false,
-      "is_past": false
     },
     {
       "title": "Scent Work Trial Midland Dog Club",
@@ -37096,6 +37102,28 @@
       "open_now": false,
       "is_past": false,
       "club": "Hills Dog Club Inc"
+    },
+    {
+      "title": "Jumping & Games Trials Cloverdale Canine Companions \u2013 Agility",
+      "club": "Jumping & Games Trials Cloverdale Canine Companions",
+      "start": "2027-10-30",
+      "end": "2027-10-30",
+      "location": "Western Australia",
+      "url": "https://dogswest.com/dogswest/Members-Yearly_Show_Date_Calendars.htm",
+      "category": "Agility",
+      "region": "WA",
+      "source": "Dogs West (WA calendar)",
+      "color": "#16887a",
+      "cancelled": false,
+      "sources": [
+        "Dogs West (WA calendar)"
+      ],
+      "status": "approved_not_open",
+      "status_label": "Approved (unverified)",
+      "verified": false,
+      "entry_url": null,
+      "open_now": false,
+      "is_past": false
     },
     {
       "title": "Maryborough Kc (Cacib Show) \u2013 Championship Show",
@@ -38366,30 +38394,6 @@
       "open_now": false,
       "is_past": false,
       "club": "Southern Obedience Dog Training Club Inc"
-    },
-    {
-      "title": "Sprintdog\u2122 Trial Whippet Club",
-      "club": "Sprintdog\u2122 Trial Whippet Club",
-      "start": "2027-11-13",
-      "end": "2027-11-13",
-      "location": "Western Australia",
-      "url": "https://dogswest.com/dogswest/Members-Yearly_Show_Date_Calendars.htm",
-      "category": "Sprint",
-      "region": "WA",
-      "source": "Dogs West (WA calendar)",
-      "color": "#16887a",
-      "cancelled": false,
-      "breed_group": "Group 4 (Hounds)",
-      "breed": "whippet",
-      "sources": [
-        "Dogs West (WA calendar)"
-      ],
-      "status": "approved_not_open",
-      "status_label": "Approved (unverified)",
-      "verified": false,
-      "entry_url": null,
-      "open_now": false,
-      "is_past": false
     },
     {
       "title": "Western Sydney Scent Work Club Inc \u2013 Scent Work",
@@ -40289,6 +40293,33 @@
       "is_past": false
     },
     {
+      "title": "GIPPSLAND RETRIEVING CLUB OF VIC \u2013 Retrieving",
+      "club": "GIPPSLAND RETRIEVING CLUB OF VIC",
+      "start": "2027-02-14",
+      "end": "2027-02-14",
+      "location": "",
+      "url": "https://www.showmanager.com.au/events/PublicEvents/Details/50534",
+      "category": "Retrieving",
+      "region": "VIC",
+      "source": "Show Manager",
+      "sources": [
+        "Show Manager"
+      ],
+      "color": "#3aa657",
+      "cancelled": false,
+      "status": "open",
+      "status_label": "Open (verified)",
+      "verified": true,
+      "closes": "2027-02-07",
+      "entry_url": "https://www.showmanager.com.au/events/PublicEvents/Details/50534",
+      "schedule_url": "https://cdn.showmanager.com.au/public-files/events/50534/GIPPSLANDRETRIEVINGCLUBOFVIC_14-Feb-2027_RETRIEVE_50534_Schedule_20261205_X7WQzjN1-06wAUNgjXDZEA.pdf",
+      "catalogue_url": null,
+      "classes": null,
+      "address": null,
+      "open_now": true,
+      "is_past": false
+    },
+    {
       "title": "Field Spaniel Club of NSW \u2013 Sprint",
       "club": "Field Spaniel Club of NSW",
       "start": "2027-03-12",
@@ -40309,6 +40340,87 @@
       "closes": "2027-02-24",
       "entry_url": "https://www.showmanager.com.au/events/PublicEvents/Details/50530",
       "schedule_url": "https://cdn.showmanager.com.au/public-files/events/50530/FieldSpanielClubofNSWSprintDogTMTrial_12-Mar-2027_SPRINT_50530_Schedule_20261204_AJwasobNFUmXbJArRSarNQ.pdf",
+      "catalogue_url": null,
+      "classes": null,
+      "address": "Bill Spilstead Complex, Luddenham Rd, Orchard Hills, 2748, NSW",
+      "open_now": true,
+      "is_past": false
+    },
+    {
+      "title": "Field Spaniel Club of NSW \u2013 Sprint",
+      "club": "Field Spaniel Club of NSW",
+      "start": "2027-03-13",
+      "end": "2027-03-13",
+      "location": "Bill Spilstead Complex, Luddenham Rd, Orchard Hills, 2748, NSW",
+      "url": "https://www.showmanager.com.au/events/PublicEvents/Details/50531",
+      "category": "Sprint",
+      "region": "NSW",
+      "source": "Show Manager",
+      "sources": [
+        "Show Manager"
+      ],
+      "color": "#7a3ea6",
+      "cancelled": false,
+      "status": "open",
+      "status_label": "Open (verified)",
+      "verified": true,
+      "closes": "2027-02-24",
+      "entry_url": "https://www.showmanager.com.au/events/PublicEvents/Details/50531",
+      "schedule_url": "https://cdn.showmanager.com.au/public-files/events/50530/FieldSpanielClubofNSWSprintDogTMTrial_12-Mar-2027_SPRINT_50530_Schedule_20261204_AJwasobNFUmXbJArRSarNQ.pdf",
+      "catalogue_url": null,
+      "classes": null,
+      "address": "Bill Spilstead Complex, Luddenham Rd, Orchard Hills, 2748, NSW",
+      "open_now": true,
+      "is_past": false
+    },
+    {
+      "title": "Field Spaniel Club of NSW \u2013 Sprint",
+      "club": "Field Spaniel Club of NSW",
+      "start": "2027-03-14",
+      "end": "2027-03-14",
+      "location": "Bill Spilstead Complex, Luddenham Rd, Orchard Hills, 2748, NSW",
+      "url": "https://www.showmanager.com.au/events/PublicEvents/Details/50532",
+      "category": "Sprint",
+      "region": "NSW",
+      "source": "Show Manager",
+      "sources": [
+        "Show Manager"
+      ],
+      "color": "#7a3ea6",
+      "cancelled": false,
+      "status": "open",
+      "status_label": "Open (verified)",
+      "verified": true,
+      "closes": "2027-02-24",
+      "entry_url": "https://www.showmanager.com.au/events/PublicEvents/Details/50532",
+      "schedule_url": "https://cdn.showmanager.com.au/public-files/events/50530/FieldSpanielClubofNSWSprintDogTMTrial_12-Mar-2027_SPRINT_50530_Schedule_20261204_AJwasobNFUmXbJArRSarNQ.pdf",
+      "catalogue_url": null,
+      "classes": null,
+      "address": "Bill Spilstead Complex, Luddenham Rd, Orchard Hills, 2748, NSW",
+      "open_now": true,
+      "is_past": false
+    },
+    {
+      "title": "Field Spaniel Club of NSW \u2013 Sprint",
+      "club": "Field Spaniel Club of NSW",
+      "start": "2027-03-27",
+      "end": "2027-03-27",
+      "location": "Bill Spilstead Complex, Luddenham Rd, Orchard Hills, 2748, NSW",
+      "url": "https://www.showmanager.com.au/events/PublicEvents/Details/50529",
+      "category": "Sprint",
+      "region": "NSW",
+      "source": "Show Manager",
+      "sources": [
+        "Show Manager"
+      ],
+      "color": "#7a3ea6",
+      "cancelled": false,
+      "status": "open",
+      "status_label": "Open (verified)",
+      "verified": true,
+      "closes": "2027-03-11",
+      "entry_url": "https://www.showmanager.com.au/events/PublicEvents/Details/50529",
+      "schedule_url": "https://cdn.showmanager.com.au/public-files/events/50529/FieldSpanielClubofNSWSprintDogTrial_27-Mar-2027_SPRINT_50529_Schedule_20261204_s-g7ibilG0igUiSWoTMz3A.pdf",
       "catalogue_url": null,
       "classes": null,
       "address": "Bill Spilstead Complex, Luddenham Rd, Orchard Hills, 2748, NSW",
