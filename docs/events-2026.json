@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-08T04:52:58+00:00",
+  "generated": "2026-12-09T01:41:14+00:00",
   "year": 2026,
   "count": 2799,
   "sources": [
@@ -42901,11 +42901,10 @@
       "verified": true,
       "closes": "2026-12-04",
       "entry_url": "https://www.showmanager.com.au/events/PublicEvents/Details/50124",
-      "schedule_url": "https://cdn.showmanager.com.au/public-files/events/50124/QLDObedStateTrialsSubCommitteeDoubleObedienceTrial_08-Dec-2026_OB_50124_Schedule_20260923_eQY_3OhnN0KqN0SJOTUfAw.pdf",
-      "catalogue_url": "https://cdn.showmanager.com.au/public-files/events/50124/QLDObedStateTrialsSubCommitteeTrial1_08-Dec-2026_OB_50124_Catalogue_bLdZKuQ_OUSpS7mngwn6Qw.pdf",
-      "address": "Dogs QLD Showgrounds, 247 King Avenue, Durack, 4077, QLD",
       "open_now": false,
-      "is_past": false
+      "is_past": true,
+      "schedule_url": "https://cdn.showmanager.com.au/public-files/events/50124/QLDObedStateTrialsSubCommitteeDoubleObedienceTrial_08-Dec-2026_OB_50124_Schedule_20260923_eQY_3OhnN0KqN0SJOTUfAw.pdf",
+      "catalogue_url": "https://cdn.showmanager.com.au/public-files/events/50124/QLDObedStateTrialsSubCommitteeTrial1_08-Dec-2026_OB_50124_Catalogue_bLdZKuQ_OUSpS7mngwn6Qw.pdf"
     },
     {
       "title": "Yuggera \u2013 Sprint",
@@ -42928,8 +42927,8 @@
       "verified": true,
       "closes": "2026-11-25",
       "entry_url": "https://www.showmanager.com.au/events/PublicEvents/Details/50191",
-      "schedule_url": "https://cdn.showmanager.com.au/public-files/events/50191/YuggeraCanineClub_08-Dec-2026_SPRINT_50191_Schedule_20261201_Z-hrIqb-LEaLoan5zESkOQ.pdf",
-      "catalogue_url": "https://cdn.showmanager.com.au/public-files/events/50191/YuggeraCanineClub_08-Dec-2026_SPRINT_50191_Catalogue_lcIUdvb9fEOwkoKlGgLn3A.pdf",
+      "schedule_url": "https://cdn.showmanager.com.au/public-files/events/50192/YuggeraCanineClub_09-Dec-2026_SPRINT_50192_Schedule_20261201_ZNtz3zPQ-USozotUaXhqVw.pdf",
+      "catalogue_url": "https://cdn.showmanager.com.au/public-files/events/50192/YuggeraCanineClub_09-Dec-2026_SPRINT_50192_Catalogue_5299rikDpUytPux3nm6x4g.pdf",
       "address": "Dogs QLD Showgrounds, 247 King Avenue, Durack, 4077, QLD",
       "open_now": false,
       "is_past": false
@@ -43043,17 +43042,17 @@
       "region": "WA",
       "color": "#16887a",
       "closes": "2026-12-09",
-      "topdog_open": true,
+      "topdog_open": false,
       "source": "Top Dog Events",
       "sources": [
         "Top Dog Events",
         "Dogs West (WA calendar)"
       ],
-      "status": "open",
-      "status_label": "Open (verified)",
+      "status": "closing_today",
+      "status_label": "Closing today",
       "verified": true,
       "entry_url": "https://www.topdogevents.com.au/trials/2262",
-      "open_now": true,
+      "open_now": false,
       "is_past": false,
       "club": "Agility Club of WA"
     },
@@ -59359,7 +59358,7 @@
       "closes": "2026-12-04",
       "entry_url": "https://www.showmanager.com.au/events/PublicEvents/Details/50340",
       "schedule_url": "https://cdn.showmanager.com.au/public-files/events/50340/DecemberDoubleUltimateEveningTrial_11-Dec-2026_SW_50340_Schedule_20261031_LakTk4IreE-aTgk4ZuJamQ.pdf",
-      "catalogue_url": null,
+      "catalogue_url": "https://cdn.showmanager.com.au/public-files/events/50340/DecemberDoubleUltimateEveningTrial_11-Dec-2026_SW_50340_Catalogue_zJey18t0s0qU14VPwZJVjg.pdf",
       "classes": [
         "Ultimate"
       ],

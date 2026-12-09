@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-08T05:00:43+00:00",
+  "generated": "2026-12-09T01:51:13+00:00",
   "year": 2027,
   "count": 1841,
   "sources": [
@@ -5914,26 +5914,30 @@
       "club": "West Coast Dog Sports"
     },
     {
-      "title": "Agility Dog Club of Victoria",
+      "title": "ADCV Easter Agility, Jumoing  and games trial.",
       "start": "2027-03-27",
       "end": "2027-03-27",
-      "location": "Victoria",
-      "url": "https://dogsvictoria.org.au/events/shows-and-trials-calendar/",
+      "location": "Agility Dog Club Victoria",
+      "url": "https://www.topdogevents.com.au/trials/2388",
       "category": "Agility",
-      "region": "VIC",
-      "source": "Dogs Victoria (official calendar)",
-      "color": "#3aa657",
       "cancelled": false,
+      "region": "VIC",
+      "color": "#3aa657",
+      "closes": "2027-03-21",
+      "topdog_open": true,
+      "source": "Top Dog Events",
       "sources": [
+        "Top Dog Events",
         "Dogs Victoria (official calendar)"
       ],
-      "status": "approved_not_open",
-      "status_label": "Approved (unverified)",
-      "verified": false,
-      "entry_url": null,
-      "open_now": false,
+      "status": "open",
+      "status_label": "Open (verified)",
+      "verified": true,
+      "entry_url": "https://www.topdogevents.com.au/trials/2388",
+      "open_now": true,
       "is_past": false,
-      "club": "Agility Dog Club of Victoria"
+      "schedule_url": "https://www.topdogevents.com.au/trials/2388/schedule/get",
+      "club": "Agility Dog Club Victoria"
     },
     {
       "title": "Alaskan Malamute \u2013 Weight Pull",
