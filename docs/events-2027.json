@@ -1,7 +1,7 @@
 {
-  "generated": "2026-12-09T01:51:13+00:00",
+  "generated": "2026-12-10T06:20:50+00:00",
   "year": 2027,
-  "count": 1841,
+  "count": 1842,
   "sources": [
     {
       "name": "Dogs ACT",
@@ -431,6 +431,30 @@
       "entry_url": null,
       "open_now": false,
       "is_past": false
+    },
+    {
+      "title": "Molly Turns 21! Dusk \u2018til (nearly) Dawn",
+      "start": "2027-01-09",
+      "end": "2027-01-10",
+      "location": "Manly & District Kennel & Dog Training Club Inc",
+      "url": "https://www.topdogevents.com.au/trials/2389",
+      "category": "Agility",
+      "cancelled": false,
+      "region": "NSW",
+      "color": "#7a3ea6",
+      "closes": "2027-01-04",
+      "topdog_open": true,
+      "source": "Top Dog Events",
+      "sources": [
+        "Top Dog Events"
+      ],
+      "status": "open",
+      "status_label": "Open (verified)",
+      "verified": true,
+      "entry_url": "https://www.topdogevents.com.au/trials/2389",
+      "open_now": true,
+      "is_past": false,
+      "club": "Manly & District Kennel & Dog Training Club Inc"
     },
     {
       "title": "Northern Suburbs Dog Training Club Inc \u2013 Rally Obedience",
@@ -36947,6 +36971,31 @@
       "club": "Berwick Obedience Dog Club"
     },
     {
+      "title": "Cloverdale Jumping and Games Trial",
+      "start": "2027-10-30",
+      "end": "2027-10-30",
+      "location": "Belmont Oval, Abernethy Rd, Cloverdale, WA, 6105",
+      "url": "https://www.topdogevents.com.au/trials/2282",
+      "category": "Agility",
+      "cancelled": false,
+      "region": "WA",
+      "color": "#16887a",
+      "closes": "2027-10-25",
+      "topdog_open": true,
+      "source": "Top Dog Events",
+      "sources": [
+        "Top Dog Events",
+        "Dogs West (WA calendar)"
+      ],
+      "status": "open",
+      "status_label": "Open (verified)",
+      "verified": true,
+      "entry_url": "https://www.topdogevents.com.au/trials/2282",
+      "open_now": true,
+      "is_past": false,
+      "club": "Cloverdale Canine Companions Inc"
+    },
+    {
       "title": "Club L'Epagneul Breton Victoria",
       "start": "2027-10-30",
       "end": "2027-10-30",
@@ -37106,28 +37155,6 @@
       "open_now": false,
       "is_past": false,
       "club": "Hills Dog Club Inc"
-    },
-    {
-      "title": "Jumping & Games Trials Cloverdale Canine Companions \u2013 Agility",
-      "club": "Jumping & Games Trials Cloverdale Canine Companions",
-      "start": "2027-10-30",
-      "end": "2027-10-30",
-      "location": "Western Australia",
-      "url": "https://dogswest.com/dogswest/Members-Yearly_Show_Date_Calendars.htm",
-      "category": "Agility",
-      "region": "WA",
-      "source": "Dogs West (WA calendar)",
-      "color": "#16887a",
-      "cancelled": false,
-      "sources": [
-        "Dogs West (WA calendar)"
-      ],
-      "status": "approved_not_open",
-      "status_label": "Approved (unverified)",
-      "verified": false,
-      "entry_url": null,
-      "open_now": false,
-      "is_past": false
     },
     {
       "title": "Maryborough Kc (Cacib Show) \u2013 Championship Show",
@@ -38263,31 +38290,6 @@
       "is_past": false
     },
     {
-      "title": "Cloverdale Jumping and Games Trial",
-      "start": "2027-11-13",
-      "end": "2027-11-13",
-      "location": "Belmont Oval, Abernethy Rd, Cloverdale, WA, 6105",
-      "url": "https://www.topdogevents.com.au/trials/2282",
-      "category": "Agility",
-      "cancelled": false,
-      "region": "WA",
-      "color": "#16887a",
-      "closes": "2027-11-08",
-      "topdog_open": true,
-      "source": "Top Dog Events",
-      "sources": [
-        "Top Dog Events",
-        "Dogs West (WA calendar)"
-      ],
-      "status": "open",
-      "status_label": "Open (verified)",
-      "verified": true,
-      "entry_url": "https://www.topdogevents.com.au/trials/2282",
-      "open_now": true,
-      "is_past": false,
-      "club": "Cloverdale Canine Companions Inc"
-    },
-    {
       "title": "DOGS NSW Fast N Furious Working Party \u2013 Conformation",
       "start": "2027-11-13",
       "end": "2027-11-13",
@@ -38309,6 +38311,28 @@
       "open_now": false,
       "is_past": false,
       "club": "NSW Womens Dog Club Inc \u2013 Conformation"
+    },
+    {
+      "title": "Jumping & Games Trials Cloverdale Canine Companions \u2013 Agility",
+      "club": "Jumping & Games Trials Cloverdale Canine Companions",
+      "start": "2027-11-13",
+      "end": "2027-11-13",
+      "location": "Western Australia",
+      "url": "https://dogswest.com/dogswest/Members-Yearly_Show_Date_Calendars.htm",
+      "category": "Agility",
+      "region": "WA",
+      "source": "Dogs West (WA calendar)",
+      "color": "#16887a",
+      "cancelled": false,
+      "sources": [
+        "Dogs West (WA calendar)"
+      ],
+      "status": "approved_not_open",
+      "status_label": "Approved (unverified)",
+      "verified": false,
+      "entry_url": null,
+      "open_now": false,
+      "is_past": false
     },
     {
       "title": "K9 Agility Club Inc",
@@ -40314,9 +40338,9 @@
       "status": "open",
       "status_label": "Open (verified)",
       "verified": true,
-      "closes": "2027-02-07",
+      "closes": "2027-02-05",
       "entry_url": "https://www.showmanager.com.au/events/PublicEvents/Details/50534",
-      "schedule_url": "https://cdn.showmanager.com.au/public-files/events/50534/GIPPSLANDRETRIEVINGCLUBOFVIC_14-Feb-2027_RETRIEVE_50534_Schedule_20261205_X7WQzjN1-06wAUNgjXDZEA.pdf",
+      "schedule_url": "https://cdn.showmanager.com.au/public-files/events/50534/GIPPSLANDRETRIEVINGCLUBOFVIC_14-Feb-2027_RETRIEVE_50534_Schedule_20261210_31zdsWdj90-zxXi28B5T3Q.pdf",
       "catalogue_url": null,
       "classes": null,
       "address": null,
