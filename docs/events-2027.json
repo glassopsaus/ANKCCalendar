@@ -1,7 +1,7 @@
 {
-  "generated": "2026-12-10T06:20:50+00:00",
+  "generated": "2026-12-11T08:08:50+00:00",
   "year": 2027,
-  "count": 1842,
+  "count": 1844,
   "sources": [
     {
       "name": "Dogs ACT",
@@ -166,7 +166,7 @@
       "title": "RCH Fundraising - DV SprintDog Committee",
       "start": "2027-01-02",
       "end": "2027-01-02",
-      "location": "Victoria",
+      "location": "KCC Park, 655 Dandenong-Hastings Rd, Skye, 3977, VIC",
       "url": "https://dogsvictoria.org.au/events/shows-and-trials-calendar/",
       "category": "Sprint",
       "region": "VIC",
@@ -174,15 +174,19 @@
       "color": "#3aa657",
       "cancelled": false,
       "sources": [
-        "Dogs Victoria (official calendar)"
+        "Dogs Victoria (official calendar)",
+        "Show Manager"
       ],
-      "status": "approved_not_open",
-      "status_label": "Approved (unverified)",
-      "verified": false,
-      "entry_url": null,
-      "open_now": false,
-      "is_past": false,
-      "club": "RCH Fundraising - DV SprintDog Committee"
+      "status": "open",
+      "status_label": "Open (verified)",
+      "verified": true,
+      "closes": "2027-12-21",
+      "entry_url": "https://www.showmanager.com.au/events/PublicEvents/Details/50421",
+      "schedule_url": "https://cdn.showmanager.com.au/public-files/events/50421/SprintdogCommitteeofDVSprintdogTrial_02-Jan-2027_SPRINT_50421_Schedule_20261111_SaBu5w5lU0mMTCJ__yMlGA.pdf",
+      "address": "KCC Park, 655 Dandenong-Hastings Rd, Skye, 3977, VIC",
+      "club": "Sprint Dog Committee of DV",
+      "open_now": true,
+      "is_past": false
     },
     {
       "title": "Wide Bay Kc \u2013 Championship Show",
@@ -433,7 +437,7 @@
       "is_past": false
     },
     {
-      "title": "Molly Turns 21! Dusk \u2018til (nearly) Dawn",
+      "title": "Molly Turns 21 - Dusk \u2018til (nearly) Dawn",
       "start": "2027-01-09",
       "end": "2027-01-10",
       "location": "Manly & District Kennel & Dog Training Club Inc",
@@ -1157,6 +1161,33 @@
       "entry_url": null,
       "open_now": false,
       "is_past": false
+    },
+    {
+      "title": "Hungarian Vizsla Club of SA Inc Inaugural SprintDogTM",
+      "start": "2027-01-23",
+      "end": "2027-01-24",
+      "location": "Talunga Oval, Melrose Street. Mount Pleasant, South Australia, 5235",
+      "url": "https://www.topdogevents.com.au/trials/2344",
+      "category": "Sprint",
+      "cancelled": false,
+      "region": "SA",
+      "color": "#c9a227",
+      "closes": "2027-01-14",
+      "topdog_open": true,
+      "source": "Top Dog Events",
+      "breed_group": "Group 3 (Gundogs)",
+      "breed": "vizsla",
+      "sources": [
+        "Top Dog Events"
+      ],
+      "status": "open",
+      "status_label": "Open (verified)",
+      "verified": true,
+      "entry_url": "https://www.topdogevents.com.au/trials/2344",
+      "open_now": true,
+      "is_past": false,
+      "schedule_url": "https://www.topdogevents.com.au/trials/2344/schedule/get",
+      "club": "Hungarian Vizsla Club of SA Inc"
     },
     {
       "title": "PDODC MEMBER ONLY WORKSHOPS Mock",
@@ -11926,6 +11957,37 @@
       "open_now": false,
       "is_past": false,
       "club": "Working Gundog Club of NSW"
+    },
+    {
+      "title": "'Back to School'",
+      "start": "2027-05-09",
+      "end": "2027-05-09",
+      "location": "17 Cudmore Terrace, Henley Beach",
+      "url": "https://www.topdogevents.com.au/trials/2393",
+      "category": "Scent Work",
+      "cancelled": false,
+      "region": "SA",
+      "color": "#c9a227",
+      "closes": "2027-05-02",
+      "topdog_open": true,
+      "source": "Top Dog Events",
+      "sources": [
+        "Top Dog Events"
+      ],
+      "status": "open",
+      "status_label": "Open (verified)",
+      "verified": true,
+      "entry_url": "https://www.topdogevents.com.au/trials/2393",
+      "open_now": true,
+      "is_past": false,
+      "schedule_url": "https://www.topdogevents.com.au/trials/2393/schedule/get",
+      "classes": [
+        "Novice",
+        "Advanced",
+        "Excellent",
+        "Masters"
+      ],
+      "club": "Gundog Club of S.A. Inc"
     },
     {
       "title": "Amstaff Club \u2013 Lure Coursing",

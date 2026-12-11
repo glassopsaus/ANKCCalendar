@@ -1,7 +1,7 @@
 {
-  "generated": "2026-12-10T06:11:14+00:00",
+  "generated": "2026-12-11T08:00:52+00:00",
   "year": 2026,
-  "count": 2799,
+  "count": 2798,
   "sources": [
     {
       "name": "Dogs ACT",
@@ -62,6 +62,12 @@
       "region": null,
       "color": "#9c6d7f",
       "url": "https://dogsaustralia.org.au/members/events/national-events/"
+    },
+    {
+      "name": "Dogs Victoria (Vic Dog Trials)",
+      "region": "VIC",
+      "color": "#3aa657",
+      "url": "https://vicdog.com/events-page/"
     }
   ],
   "events": [
@@ -402,6 +408,28 @@
       "club": "Western Sydney Scent Work Club"
     },
     {
+      "title": "14/01/2026",
+      "start": "2026-01-14",
+      "end": "2026-01-14",
+      "location": "",
+      "url": "https://tasdogs.com/2026/01/14/breed-numbers-hobart-dog-club-17-jan-2026/",
+      "category": "Conformation",
+      "region": "TAS",
+      "source": "Dogs Tasmania",
+      "color": "#c8632a",
+      "cancelled": false,
+      "sources": [
+        "Dogs Tasmania"
+      ],
+      "status": "approved_not_open",
+      "status_label": "Approved (unverified)",
+      "verified": false,
+      "entry_url": "https://tasdogs.com/2026/01/14/breed-numbers-hobart-dog-club-17-jan-2026/",
+      "open_now": false,
+      "is_past": true,
+      "club": "14/01/2026"
+    },
+    {
       "title": "WSSW Summer Sizzler",
       "start": "2026-01-16",
       "end": "2026-01-16",
@@ -589,6 +617,28 @@
       "club": "Exhibition Park in Canberra"
     },
     {
+      "title": "22/01/2026",
+      "start": "2026-01-22",
+      "end": "2026-01-22",
+      "location": "",
+      "url": "https://tasdogs.com/2026/01/22/breed-numbers-tas-toy-dog-club-26-jan-2026/",
+      "category": "Conformation",
+      "region": "TAS",
+      "source": "Dogs Tasmania",
+      "color": "#c8632a",
+      "cancelled": false,
+      "sources": [
+        "Dogs Tasmania"
+      ],
+      "status": "approved_not_open",
+      "status_label": "Approved (unverified)",
+      "verified": false,
+      "entry_url": "https://tasdogs.com/2026/01/22/breed-numbers-tas-toy-dog-club-26-jan-2026/",
+      "open_now": false,
+      "is_past": true,
+      "club": "22/01/2026"
+    },
+    {
       "title": "Stellar Dogs Training & Education - Beginners Scentwork Course",
       "start": "2026-01-22",
       "end": "2026-01-22",
@@ -611,6 +661,28 @@
       "open_now": false,
       "is_past": true,
       "club": "Stellar Dogs Training & Education - Beginners Scentwork Course"
+    },
+    {
+      "title": "23/01/2026",
+      "start": "2026-01-23",
+      "end": "2026-01-23",
+      "location": "",
+      "url": "https://tasdogs.com/2026/01/23/breed-numbers-ulverstone-30-jan-to-1-feb-2026/",
+      "category": "Conformation",
+      "region": "TAS",
+      "source": "Dogs Tasmania",
+      "color": "#c8632a",
+      "cancelled": false,
+      "sources": [
+        "Dogs Tasmania"
+      ],
+      "status": "approved_not_open",
+      "status_label": "Approved (unverified)",
+      "verified": false,
+      "entry_url": "https://tasdogs.com/2026/01/23/breed-numbers-ulverstone-30-jan-to-1-feb-2026/",
+      "open_now": false,
+      "is_past": true,
+      "club": "23/01/2026"
     },
     {
       "title": "Championship Show (CFR - All Breeds) CAWA Events Ctee \u2013 Conformation",
@@ -1208,6 +1280,28 @@
       "entry_url": "https://www.showmanager.com.au/events/PublicEvents/Details/46417",
       "open_now": false,
       "is_past": true
+    },
+    {
+      "title": "04/02/2026",
+      "start": "2026-02-04",
+      "end": "2026-02-04",
+      "location": "",
+      "url": "https://tasdogs.com/2026/02/04/breed-numbers-kennel-club-of-tas-sth-6-7-feb-2026/",
+      "category": "Conformation",
+      "region": "TAS",
+      "source": "Dogs Tasmania",
+      "color": "#c8632a",
+      "cancelled": false,
+      "sources": [
+        "Dogs Tasmania"
+      ],
+      "status": "approved_not_open",
+      "status_label": "Approved (unverified)",
+      "verified": false,
+      "entry_url": "https://tasdogs.com/2026/02/04/breed-numbers-kennel-club-of-tas-sth-6-7-feb-2026/",
+      "open_now": false,
+      "is_past": true,
+      "club": "04/02/2026"
     },
     {
       "title": "Ribbon Jumping trial",
@@ -1971,20 +2065,21 @@
       "cancelled": false,
       "region": "VIC",
       "color": "#3aa657",
-      "closes": null,
+      "closes": "2026-02-09",
       "topdog_open": true,
       "source": "Top Dog Events",
       "sources": [
         "Top Dog Events",
-        "Dogs Victoria (official calendar)"
+        "Dogs Victoria (official calendar)",
+        "Dogs Victoria (Vic Dog Trials)"
       ],
       "status": "closed",
       "status_label": "Entries closed",
       "verified": true,
       "entry_url": "https://www.topdogevents.com.au/trials/1285",
+      "schedule_url": "https://vicdog.com/wp-content/uploads/2026/01/20260214-Warragul-Scent-Work-Schedule.pdf",
       "open_now": false,
       "is_past": true,
-      "schedule_url": "https://vicdog.com/wp-content/uploads/2026/01/20260214-Warragul-Scent-Work-Schedule.pdf",
       "catalogue_url": "https://www.topdogevents.com.au/trials/1285/catalogue/get",
       "classes": [
         "Novice"
@@ -2183,6 +2278,28 @@
       "schedule_url": "https://www.topdogevents.com.au/trials/1284/schedule/get",
       "catalogue_url": "https://www.topdogevents.com.au/trials/1284/catalogue/get",
       "club": "Wollongong Dog Sports Club Inc."
+    },
+    {
+      "title": "21/02/2026",
+      "start": "2026-02-21",
+      "end": "2026-02-21",
+      "location": "",
+      "url": "https://tasdogs.com/2026/02/21/breed-numbers-tkc-breed-numbers-21-feb-2026/",
+      "category": "Conformation",
+      "region": "TAS",
+      "source": "Dogs Tasmania",
+      "color": "#c8632a",
+      "cancelled": false,
+      "sources": [
+        "Dogs Tasmania"
+      ],
+      "status": "approved_not_open",
+      "status_label": "Approved (unverified)",
+      "verified": false,
+      "entry_url": "https://tasdogs.com/2026/02/21/breed-numbers-tkc-breed-numbers-21-feb-2026/",
+      "open_now": false,
+      "is_past": true,
+      "club": "21/02/2026"
     },
     {
       "title": "Beagle Club Of Qld \u2013 Open Show",
@@ -2502,6 +2619,28 @@
       "open_now": false,
       "is_past": true,
       "club": "2026 QLD Nationals Committee"
+    },
+    {
+      "title": "24/02/2026",
+      "start": "2026-02-24",
+      "end": "2026-02-24",
+      "location": "",
+      "url": "https://tasdogs.com/2026/02/24/breed-numbers-cradle-coast-kennel-club-28-feb-01-mar/",
+      "category": "Conformation",
+      "region": "TAS",
+      "source": "Dogs Tasmania",
+      "color": "#c8632a",
+      "cancelled": false,
+      "sources": [
+        "Dogs Tasmania"
+      ],
+      "status": "approved_not_open",
+      "status_label": "Approved (unverified)",
+      "verified": false,
+      "entry_url": "https://tasdogs.com/2026/02/24/breed-numbers-cradle-coast-kennel-club-28-feb-01-mar/",
+      "open_now": false,
+      "is_past": true,
+      "club": "24/02/2026"
     },
     {
       "title": "Caboolture \u2013 Scent Work",
@@ -3663,25 +3802,26 @@
       "cancelled": false,
       "region": "VIC",
       "color": "#3aa657",
-      "closes": null,
+      "closes": "2026-02-23",
       "topdog_open": true,
       "source": "Top Dog Events",
       "sources": [
         "Top Dog Events",
+        "Dogs Victoria (Vic Dog Trials)",
         "Dogs Victoria (official calendar)"
       ],
       "status": "closed",
       "status_label": "Entries closed",
       "verified": true,
       "entry_url": "https://www.topdogevents.com.au/trials/1366",
+      "schedule_url": "https://vicdog.com/wp-content/uploads/2026/01/20260309-Lagotta-Scent-Work-Schedule.pdf",
+      "club": "Southern Obedience Dog Training Club",
       "open_now": false,
       "is_past": true,
-      "schedule_url": "https://vicdog.com/wp-content/uploads/2026/01/20260309-Lagotta-Scent-Work-Schedule.pdf",
       "classes": [
         "Novice",
         "Excellent"
-      ],
-      "club": "Southern Obedience Dog Training Club"
+      ]
     },
     {
       "title": "Sprintdog \u2122 All Breeds West Coast Dog Sports",
@@ -3893,23 +4033,24 @@
       "cancelled": false,
       "region": "VIC",
       "color": "#3aa657",
-      "closes": null,
+      "closes": "2026-02-23",
       "topdog_open": false,
       "source": "Top Dog Events",
       "sources": [
-        "Top Dog Events"
+        "Top Dog Events",
+        "Dogs Victoria (Vic Dog Trials)"
       ],
       "classes": [
         "Masters"
       ],
-      "status": "listed",
-      "status_label": "Listed (verified)",
+      "status": "closed",
+      "status_label": "Entries closed",
       "verified": true,
       "entry_url": "https://www.topdogevents.com.au/trials/1322",
-      "open_now": false,
-      "is_past": true,
       "schedule_url": "https://vicdog.com/wp-content/uploads/2026/01/20260309-Lagotta-Scent-Work-Schedule.pdf",
-      "club": "Lagotto Romagnolo Club of Victoria"
+      "club": "Lagotto Romagnolo Club of Victoria",
+      "open_now": false,
+      "is_past": true
     },
     {
       "title": "Gawler Dog Training Club Inc Scent Work Trial- Excellent Vehicles",
@@ -3938,6 +4079,28 @@
       "is_past": true,
       "schedule_url": "https://www.topdogevents.com.au/trials/1245/schedule/get",
       "club": "Gawler Dog Training Club Inc."
+    },
+    {
+      "title": "11/03/2026",
+      "start": "2026-03-11",
+      "end": "2026-03-11",
+      "location": "",
+      "url": "https://tasdogs.com/2026/03/11/breed-numbers-tas-ladies-kennel-club-14-mar-2026/",
+      "category": "Conformation",
+      "region": "TAS",
+      "source": "Dogs Tasmania",
+      "color": "#c8632a",
+      "cancelled": false,
+      "sources": [
+        "Dogs Tasmania"
+      ],
+      "status": "approved_not_open",
+      "status_label": "Approved (unverified)",
+      "verified": false,
+      "entry_url": "https://tasdogs.com/2026/03/11/breed-numbers-tas-ladies-kennel-club-14-mar-2026/",
+      "open_now": false,
+      "is_past": true,
+      "club": "11/03/2026"
     },
     {
       "title": "Logan \u2013 Scent Work",
@@ -4774,6 +4937,28 @@
         "Masters"
       ],
       "club": "Cairns City Kennel Club"
+    },
+    {
+      "title": "17/03/2026",
+      "start": "2026-03-17",
+      "end": "2026-03-17",
+      "location": "",
+      "url": "https://tasdogs.com/2026/03/17/breed-numbers-brighton-kennel-club-21-mar-2026/",
+      "category": "Conformation",
+      "region": "TAS",
+      "source": "Dogs Tasmania",
+      "color": "#c8632a",
+      "cancelled": false,
+      "sources": [
+        "Dogs Tasmania"
+      ],
+      "status": "approved_not_open",
+      "status_label": "Approved (unverified)",
+      "verified": false,
+      "entry_url": "https://tasdogs.com/2026/03/17/breed-numbers-brighton-kennel-club-21-mar-2026/",
+      "open_now": false,
+      "is_past": true,
+      "club": "17/03/2026"
     },
     {
       "title": "Oxley Dog Training Club Scentwork Trial",
@@ -5643,6 +5828,28 @@
       "entry_url": null,
       "open_now": false,
       "is_past": true
+    },
+    {
+      "title": "26/03/2026",
+      "start": "2026-03-26",
+      "end": "2026-03-26",
+      "location": "",
+      "url": "https://tasdogs.com/2026/03/26/breed-numbers-western-tiers-28-mar-2026/",
+      "category": "Conformation",
+      "region": "TAS",
+      "source": "Dogs Tasmania",
+      "color": "#c8632a",
+      "cancelled": false,
+      "sources": [
+        "Dogs Tasmania"
+      ],
+      "status": "approved_not_open",
+      "status_label": "Approved (unverified)",
+      "verified": false,
+      "entry_url": "https://tasdogs.com/2026/03/26/breed-numbers-western-tiers-28-mar-2026/",
+      "open_now": false,
+      "is_past": true,
+      "club": "26/03/2026"
     },
     {
       "title": "VGC SprintDog Trial - Fundraiser for Cancer Research",
@@ -7431,6 +7638,28 @@
       "club": "Dances with Dogs Club of SA"
     },
     {
+      "title": "10/04/2026",
+      "start": "2026-04-10",
+      "end": "2026-04-10",
+      "location": "",
+      "url": "https://tasdogs.com/2026/04/10/survey-to-members-from-dogs-australia-via-vero-voting/",
+      "category": "Conformation",
+      "region": "TAS",
+      "source": "Dogs Tasmania",
+      "color": "#c8632a",
+      "cancelled": false,
+      "sources": [
+        "Dogs Tasmania"
+      ],
+      "status": "approved_not_open",
+      "status_label": "Approved (unverified)",
+      "verified": false,
+      "entry_url": "https://tasdogs.com/2026/04/10/survey-to-members-from-dogs-australia-via-vero-voting/",
+      "open_now": false,
+      "is_past": true,
+      "club": "10/04/2026"
+    },
+    {
       "title": "Amstaff \u2013 Sprint",
       "club": "Amstaff",
       "start": "2026-04-10",
@@ -7959,16 +8188,17 @@
       "sources": [
         "Top Dog Events",
         "Dogs Victoria (official calendar)",
-        "Show Manager"
+        "Show Manager",
+        "Dogs Victoria (Vic Dog Trials)"
       ],
       "status": "closed",
       "status_label": "Entries closed",
       "verified": true,
       "entry_url": "https://www.topdogevents.com.au/trials/1511",
+      "catalogue_url": "https://vicdog.com/wp-content/uploads/2026/04/20260411-Warragul-Scent-Work-Catalogue.pdf",
       "open_now": false,
       "is_past": true,
       "schedule_url": "https://www.topdogevents.com.au/trials/1511/schedule/get",
-      "catalogue_url": "https://vicdog.com/wp-content/uploads/2026/04/20260411-Warragul-Scent-Work-Catalogue.pdf",
       "classes": [
         "Excellent",
         "Masters"
@@ -8183,16 +8413,18 @@
       "cancelled": false,
       "sources": [
         "Dogs Victoria (official calendar)",
-        "Top Dog Events"
+        "Top Dog Events",
+        "Dogs Victoria (Vic Dog Trials)"
       ],
-      "status": "listed",
-      "status_label": "Listed (verified)",
+      "status": "closed",
+      "status_label": "Entries closed",
       "verified": true,
+      "closes": "2026-04-05",
       "entry_url": "https://www.topdogevents.com.au/trials/1521",
-      "open_now": false,
-      "is_past": true,
       "schedule_url": "https://vicdog.com/wp-content/uploads/2026/03/20260412-Gippsland-Scent-Schedule.pdf",
-      "club": "Gippsland Obedience Dog Club"
+      "club": "Gippsland Obedience Dog Club",
+      "open_now": false,
+      "is_past": true
     },
     {
       "title": "MDODTC",
@@ -8406,25 +8638,48 @@
       "cancelled": false,
       "region": "VIC",
       "color": "#3aa657",
-      "closes": null,
+      "closes": "2026-04-10",
       "topdog_open": false,
       "source": "Top Dog Events",
       "sources": [
         "Top Dog Events",
-        "Dogs Victoria (official calendar)"
+        "Dogs Victoria (official calendar)",
+        "Dogs Victoria (Vic Dog Trials)"
       ],
-      "status": "listed",
-      "status_label": "Listed (verified)",
+      "status": "closed",
+      "status_label": "Entries closed",
       "verified": true,
       "entry_url": "https://www.topdogevents.com.au/trials/1371",
-      "open_now": false,
-      "is_past": true,
       "schedule_url": "https://vicdog.com/wp-content/uploads/2026/01/20260416-Australian-Shepherd-Club-Scent-Work-Schedule.pdf",
       "catalogue_url": "https://vicdog.com/wp-content/uploads/2026/04/20260416-Australian-Shepherd-Scent-Work-Catalogue.pdf",
+      "open_now": false,
+      "is_past": true,
       "classes": [
         "Advanced"
       ],
       "club": "Australian Shepherd Club of Victoria"
+    },
+    {
+      "title": "17/04/2026",
+      "start": "2026-04-17",
+      "end": "2026-04-17",
+      "location": "",
+      "url": "https://tasdogs.com/2026/04/17/breed-numbers-huon-channel-kennel-club-18-apr-2026/",
+      "category": "Conformation",
+      "region": "TAS",
+      "source": "Dogs Tasmania",
+      "color": "#c8632a",
+      "cancelled": false,
+      "sources": [
+        "Dogs Tasmania"
+      ],
+      "status": "approved_not_open",
+      "status_label": "Approved (unverified)",
+      "verified": false,
+      "entry_url": "https://tasdogs.com/2026/04/17/breed-numbers-huon-channel-kennel-club-18-apr-2026/",
+      "open_now": false,
+      "is_past": true,
+      "club": "17/04/2026"
     },
     {
       "title": "All Breeds Tracking \u2013 Track & Search",
@@ -8458,27 +8713,28 @@
       "cancelled": false,
       "region": "VIC",
       "color": "#3aa657",
-      "closes": null,
+      "closes": "2026-04-10",
       "topdog_open": false,
       "source": "Top Dog Events",
       "breed_group": "Group 5 (Working Dogs)",
       "breed": "bearded collie",
       "sources": [
         "Top Dog Events",
-        "Dogs Victoria (official calendar)"
+        "Dogs Victoria (official calendar)",
+        "Dogs Victoria (Vic Dog Trials)"
       ],
-      "status": "listed",
-      "status_label": "Listed (verified)",
+      "status": "closed",
+      "status_label": "Entries closed",
       "verified": true,
       "entry_url": "https://www.topdogevents.com.au/trials/1372",
+      "schedule_url": "https://vicdog.com/wp-content/uploads/2026/01/20260417-Bearded-Collie-Club-Scent-Work-Schedule.pdf",
+      "club": "Bearded Collie Club Victoria",
       "open_now": false,
       "is_past": true,
-      "schedule_url": "https://vicdog.com/wp-content/uploads/2026/01/20260417-Bearded-Collie-Club-Scent-Work-Schedule.pdf",
       "catalogue_url": "https://www.topdogevents.com.au/trials/1372/catalogue/get",
       "classes": [
         "Novice"
-      ],
-      "club": "Bearded Collie Club Victoria"
+      ]
     },
     {
       "title": "Burdekin Cc \u2013 Championship Show",
@@ -9049,7 +9305,8 @@
       "cancelled": false,
       "sources": [
         "Dogs Victoria (official calendar)",
-        "Show Manager"
+        "Show Manager",
+        "Dogs Victoria (Vic Dog Trials)"
       ],
       "status": "closed",
       "status_label": "Entries closed",
@@ -9057,9 +9314,9 @@
       "closes": "2026-04-05",
       "entry_url": "https://www.showmanager.com.au/events/PublicEvents/Details/46531",
       "club": "Tracking Club of Victoria Test 1 only",
+      "schedule_url": "https://vicdog.com/wp-content/uploads/2026/03/20260418-19-Tracking-CV-Schedule-Tracking-Test-1-Schedule.pdf",
       "open_now": false,
-      "is_past": true,
-      "schedule_url": "https://vicdog.com/wp-content/uploads/2026/03/20260418-19-Tracking-CV-Schedule-Tracking-Test-1-Schedule.pdf"
+      "is_past": true
     },
     {
       "title": "Ultimate A & Masters - Trial 1",
@@ -10361,6 +10618,50 @@
       "is_past": true
     },
     {
+      "title": "28/04/2026",
+      "start": "2026-04-28",
+      "end": "2026-04-28",
+      "location": "",
+      "url": "https://tasdogs.com/2026/04/28/dogs-australia-premise-of-the-proposed-champion-class/",
+      "category": "Conformation",
+      "region": "TAS",
+      "source": "Dogs Tasmania",
+      "color": "#c8632a",
+      "cancelled": false,
+      "sources": [
+        "Dogs Tasmania"
+      ],
+      "status": "approved_not_open",
+      "status_label": "Approved (unverified)",
+      "verified": false,
+      "entry_url": "https://tasdogs.com/2026/04/28/dogs-australia-premise-of-the-proposed-champion-class/",
+      "open_now": false,
+      "is_past": true,
+      "club": "28/04/2026"
+    },
+    {
+      "title": "30/04/2026",
+      "start": "2026-04-30",
+      "end": "2026-04-30",
+      "location": "",
+      "url": "https://tasdogs.com/2026/04/30/breed-numbers-working-dog-club-2-may-2026/",
+      "category": "Conformation",
+      "region": "TAS",
+      "source": "Dogs Tasmania",
+      "color": "#c8632a",
+      "cancelled": false,
+      "sources": [
+        "Dogs Tasmania"
+      ],
+      "status": "approved_not_open",
+      "status_label": "Approved (unverified)",
+      "verified": false,
+      "entry_url": "https://tasdogs.com/2026/04/30/breed-numbers-working-dog-club-2-may-2026/",
+      "open_now": false,
+      "is_past": true,
+      "club": "30/04/2026"
+    },
+    {
       "title": "BDTC Master 'Rescue' SW Trial",
       "start": "2026-04-30",
       "end": "2026-04-30",
@@ -10845,7 +11146,8 @@
       "cancelled": false,
       "sources": [
         "Dogs Victoria (official calendar)",
-        "Show Manager"
+        "Show Manager",
+        "Dogs Victoria (Vic Dog Trials)"
       ],
       "status": "closed",
       "status_label": "Entries closed",
@@ -10853,10 +11155,10 @@
       "closes": "2026-04-19",
       "entry_url": "https://www.showmanager.com.au/events/PublicEvents/Details/46818",
       "club": "Murray Valley Obedience Dog Club - Rally Saturday",
-      "open_now": false,
-      "is_past": true,
       "schedule_url": "https://vicdog.com/wp-content/uploads/2026/02/20260503-Ballaarat-DOC-Agility-Schedule.pdf",
-      "catalogue_url": "https://vicdog.com/wp-content/uploads/2026/05/20260503-Ballaarat-DOC-Agility-Catalogue.pdf"
+      "catalogue_url": "https://vicdog.com/wp-content/uploads/2026/05/20260503-Ballaarat-DOC-Agility-Catalogue.pdf",
+      "open_now": false,
+      "is_past": true
     },
     {
       "title": "Obedience & Rally O Trials & Trick Dog Tests Perth Training & ODC",
@@ -11821,16 +12123,17 @@
       "sources": [
         "Top Dog Events",
         "Dogs Victoria (official calendar)",
-        "Show Manager"
+        "Show Manager",
+        "Dogs Victoria (Vic Dog Trials)"
       ],
       "status": "closed",
       "status_label": "Entries closed",
       "verified": true,
       "entry_url": "https://www.topdogevents.com.au/trials/1277",
       "club": "Bendigo Obedience Dog Club",
+      "schedule_url": "https://vicdog.com/wp-content/uploads/2026/02/20260509-10-Bendigo-ODC-Scent-Work-Schedule.pdf",
       "open_now": false,
-      "is_past": true,
-      "schedule_url": "https://vicdog.com/wp-content/uploads/2026/02/20260509-10-Bendigo-ODC-Scent-Work-Schedule.pdf"
+      "is_past": true
     },
     {
       "title": "Borzoi Club of Vic Inc",
@@ -12084,7 +12387,8 @@
       "cancelled": false,
       "sources": [
         "Dogs Victoria (official calendar)",
-        "Show Manager"
+        "Show Manager",
+        "Dogs Victoria (Vic Dog Trials)"
       ],
       "status": "closed",
       "status_label": "Entries closed",
@@ -12092,9 +12396,9 @@
       "closes": "2026-04-17",
       "entry_url": "https://www.showmanager.com.au/events/PublicEvents/Details/46583",
       "club": "KNOX OBEDIENCE DOG CLUB INC",
+      "schedule_url": "https://vicdog.com/wp-content/uploads/2026/02/20260509-10-Knox-ODC-Tracking-Schedule.pdf",
       "open_now": false,
-      "is_past": true,
-      "schedule_url": "https://vicdog.com/wp-content/uploads/2026/02/20260509-10-Knox-ODC-Tracking-Schedule.pdf"
+      "is_past": true
     },
     {
       "title": "May 2026 Obedience Trials",
@@ -12361,7 +12665,8 @@
       "cancelled": false,
       "sources": [
         "Dogs Victoria (official calendar)",
-        "Show Manager"
+        "Show Manager",
+        "Dogs Victoria (Vic Dog Trials)"
       ],
       "status": "closed",
       "status_label": "Entries closed",
@@ -12369,9 +12674,9 @@
       "closes": "2026-05-03",
       "entry_url": "https://www.showmanager.com.au/events/PublicEvents/Details/46856",
       "club": "WANGARATTA KENNEL & OBEDIENCE CLUB INC (Ring 4)",
+      "schedule_url": "https://vicdog.com/wp-content/uploads/2026/02/20260509-Frankston-Agility-Schedule.pdf",
       "open_now": false,
-      "is_past": true,
-      "schedule_url": "https://vicdog.com/wp-content/uploads/2026/02/20260509-Frankston-Agility-Schedule.pdf"
+      "is_past": true
     },
     {
       "title": "& Sun Backpacking Trial German Shorthaired Pointer Club",
@@ -13630,7 +13935,8 @@
       "cancelled": false,
       "sources": [
         "Dogs Victoria (official calendar)",
-        "Show Manager"
+        "Show Manager",
+        "Dogs Victoria (Vic Dog Trials)"
       ],
       "status": "closed",
       "status_label": "Entries closed",
@@ -13638,9 +13944,9 @@
       "closes": "2026-05-14",
       "entry_url": "https://www.showmanager.com.au/events/PublicEvents/Details/46947",
       "club": "Berwick Obedience Dog Club",
+      "catalogue_url": "https://vicdog.com/wp-content/uploads/2026/05/20260516-17-Western-Agility-Group-Agility-Catalogue.pdf",
       "open_now": false,
-      "is_past": true,
-      "catalogue_url": "https://vicdog.com/wp-content/uploads/2026/05/20260516-17-Western-Agility-Group-Agility-Catalogue.pdf"
+      "is_past": true
     },
     {
       "title": "Championship Show (All Breeds) Geraldton & Dist. KC \u2013 Conformation",
@@ -15933,6 +16239,28 @@
       "is_past": true
     },
     {
+      "title": "05/06/2026",
+      "start": "2026-06-05",
+      "end": "2026-06-05",
+      "location": "",
+      "url": "https://tasdogs.com/2026/06/05/tas-kennel-club-change-of-judges-6-june-2026/",
+      "category": "Conformation",
+      "region": "TAS",
+      "source": "Dogs Tasmania",
+      "color": "#c8632a",
+      "cancelled": false,
+      "sources": [
+        "Dogs Tasmania"
+      ],
+      "status": "approved_not_open",
+      "status_label": "Approved (unverified)",
+      "verified": false,
+      "entry_url": "https://tasdogs.com/2026/06/05/tas-kennel-club-change-of-judges-6-june-2026/",
+      "open_now": false,
+      "is_past": true,
+      "club": "05/06/2026"
+    },
+    {
       "title": "Australian Shepherd Club \u2013 Championship Show",
       "club": "Australian Shepherd Club \u2013 Championship Show",
       "start": "2026-06-05",
@@ -15953,6 +16281,28 @@
       "entry_url": null,
       "open_now": false,
       "is_past": true
+    },
+    {
+      "title": "Breed Numbers \u2013 Tas Kennel Club...",
+      "start": "2026-06-05",
+      "end": "2026-06-05",
+      "location": "",
+      "url": "https://tasdogs.com/2026/06/05/breed-numbers-tas-kennel-club-6-june-2026/",
+      "category": "Conformation",
+      "region": "TAS",
+      "source": "Dogs Tasmania",
+      "color": "#c8632a",
+      "cancelled": false,
+      "sources": [
+        "Dogs Tasmania"
+      ],
+      "status": "approved_not_open",
+      "status_label": "Approved (unverified)",
+      "verified": false,
+      "entry_url": "https://tasdogs.com/2026/06/05/breed-numbers-tas-kennel-club-6-june-2026/",
+      "open_now": false,
+      "is_past": true,
+      "club": "Breed Numbers \u2013 Tas Kennel Club..."
     },
     {
       "title": "CCKC 5th 6th 7th June Tricks Obedience Rally and DWD Trial Dances With Dogs Obedience Rally",
@@ -16104,6 +16454,28 @@
         "Advanced"
       ],
       "club": "Noarlunga City Obedience Dog Club Inc"
+    },
+    {
+      "title": "Schedules for the 19th Dalmation Nati...",
+      "start": "2026-06-05",
+      "end": "2026-06-05",
+      "location": "",
+      "url": "https://tasdogs.com/2026/06/05/schedules-for-the-19th-dalmation-nationals-7-8-august-2026/",
+      "category": "Conformation",
+      "region": "TAS",
+      "source": "Dogs Tasmania",
+      "color": "#c8632a",
+      "cancelled": false,
+      "sources": [
+        "Dogs Tasmania"
+      ],
+      "status": "approved_not_open",
+      "status_label": "Approved (unverified)",
+      "verified": false,
+      "entry_url": "https://tasdogs.com/2026/06/05/schedules-for-the-19th-dalmation-nationals-7-8-august-2026/",
+      "open_now": false,
+      "is_past": true,
+      "club": "Schedules for the 19th Dalmation Nati..."
     },
     {
       "title": "ADC Pawlympics - Triple AT/JT & Single Opens",
@@ -16697,16 +17069,17 @@
       "sources": [
         "Top Dog Events",
         "Dogs Victoria (official calendar)",
-        "Show Manager"
+        "Show Manager",
+        "Dogs Victoria (Vic Dog Trials)"
       ],
       "status": "closed",
       "status_label": "Entries closed",
       "verified": true,
       "entry_url": "https://www.topdogevents.com.au/trials/1718",
-      "open_now": false,
-      "is_past": true,
       "schedule_url": "https://vicdog.com/wp-content/uploads/2026/04/20260606-07-Western-Agility-Group-Agility-Schedule.pdf",
       "catalogue_url": "https://vicdog.com/wp-content/uploads/2026/06/20260606-07-Western-Agility-Group-Agility-Catalogue.pdf",
+      "open_now": false,
+      "is_past": true,
       "club": "East Gippsland Dog Obedience Club"
     },
     {
@@ -17336,20 +17709,21 @@
       "cancelled": false,
       "region": "VIC",
       "color": "#3aa657",
-      "closes": null,
+      "closes": "2026-06-08",
       "topdog_open": true,
       "source": "Top Dog Events",
       "sources": [
         "Top Dog Events",
-        "Dogs Victoria (official calendar)"
+        "Dogs Victoria (official calendar)",
+        "Dogs Victoria (Vic Dog Trials)"
       ],
       "status": "closed",
       "status_label": "Entries closed",
       "verified": true,
       "entry_url": "https://www.topdogevents.com.au/trials/1696",
+      "club": "Bendigo Obedience Dog Club",
       "open_now": false,
-      "is_past": true,
-      "club": "Bendigo Obedience Dog Club"
+      "is_past": true
     },
     {
       "title": "Championship Shows x 2 (CFR - All Breeds) CAWA Events Ctee \u2013 Conformation",
@@ -18440,6 +18814,28 @@
       "is_past": true
     },
     {
+      "title": "19/06/2026",
+      "start": "2026-06-19",
+      "end": "2026-06-19",
+      "location": "",
+      "url": "https://tasdogs.com/2026/06/19/cocker-spaniel-national-championship-show-schedule-qld-10-11-aug/",
+      "category": "Conformation",
+      "region": "TAS",
+      "source": "Dogs Tasmania",
+      "color": "#c8632a",
+      "cancelled": false,
+      "sources": [
+        "Dogs Tasmania"
+      ],
+      "status": "approved_not_open",
+      "status_label": "Approved (unverified)",
+      "verified": false,
+      "entry_url": "https://tasdogs.com/2026/06/19/cocker-spaniel-national-championship-show-schedule-qld-10-11-aug/",
+      "open_now": false,
+      "is_past": true,
+      "club": "19/06/2026"
+    },
+    {
       "title": "Ballaarat Dog Obedience Club Inc",
       "start": "2026-06-19",
       "end": "2026-06-21",
@@ -18452,7 +18848,8 @@
       "cancelled": false,
       "sources": [
         "Dogs Victoria (official calendar)",
-        "Show Manager"
+        "Show Manager",
+        "Dogs Victoria (Vic Dog Trials)"
       ],
       "status": "closed",
       "status_label": "Entries closed",
@@ -18460,9 +18857,9 @@
       "closes": "2026-06-10",
       "entry_url": "https://www.showmanager.com.au/events/PublicEvents/Details/47485",
       "club": "Ballaarat Dog Obedience Club",
+      "schedule_url": "https://vicdog.com/wp-content/uploads/2026/03/20260619-21-Ballaarat-DOC-Track-Search-Schedule.pdf",
       "open_now": false,
-      "is_past": true,
-      "schedule_url": "https://vicdog.com/wp-content/uploads/2026/03/20260619-21-Ballaarat-DOC-Track-Search-Schedule.pdf"
+      "is_past": true
     },
     {
       "title": "Caboolture Sports \u2013 Tracking",
@@ -18554,6 +18951,28 @@
       "open_now": false,
       "is_past": true,
       "club": "Red Cliffs & District Kennel Club Inc AM"
+    },
+    {
+      "title": "Utility & Non Sporting Dog Club ...",
+      "start": "2026-06-19",
+      "end": "2026-06-19",
+      "location": "",
+      "url": "https://tasdogs.com/2026/06/19/utility-non-sporting-dog-club-of-tas-20-jun/",
+      "category": "Conformation",
+      "region": "TAS",
+      "source": "Dogs Tasmania",
+      "color": "#c8632a",
+      "cancelled": false,
+      "sources": [
+        "Dogs Tasmania"
+      ],
+      "status": "approved_not_open",
+      "status_label": "Approved (unverified)",
+      "verified": false,
+      "entry_url": "https://tasdogs.com/2026/06/19/utility-non-sporting-dog-club-of-tas-20-jun/",
+      "open_now": false,
+      "is_past": true,
+      "club": "Utility & Non Sporting Dog Club ..."
     },
     {
       "title": "BDTC's Pre-Nationals Party",
@@ -19542,6 +19961,28 @@
       "club": "Wollongong Dog Sports Club Inc."
     },
     {
+      "title": "26/06/2026",
+      "start": "2026-06-26",
+      "end": "2026-06-26",
+      "location": "",
+      "url": "https://tasdogs.com/2026/06/26/breed-numbers-southern-midlands-27-june-2926/",
+      "category": "Conformation",
+      "region": "TAS",
+      "source": "Dogs Tasmania",
+      "color": "#c8632a",
+      "cancelled": false,
+      "sources": [
+        "Dogs Tasmania"
+      ],
+      "status": "approved_not_open",
+      "status_label": "Approved (unverified)",
+      "verified": false,
+      "entry_url": "https://tasdogs.com/2026/06/26/breed-numbers-southern-midlands-27-june-2926/",
+      "open_now": false,
+      "is_past": true,
+      "club": "26/06/2026"
+    },
+    {
       "title": "Agility S\u2019Cttee \u2013 Agility",
       "club": "Agility S\u2019Cttee",
       "start": "2026-06-26",
@@ -19914,7 +20355,8 @@
       "cancelled": false,
       "sources": [
         "Dogs Victoria (official calendar)",
-        "Show Manager"
+        "Show Manager",
+        "Dogs Victoria (Vic Dog Trials)"
       ],
       "status": "closed",
       "status_label": "Entries closed",
@@ -19922,10 +20364,10 @@
       "closes": "2026-06-12",
       "entry_url": "https://www.showmanager.com.au/events/PublicEvents/Details/46545",
       "club": "Tracking Club of Victoria",
-      "open_now": false,
-      "is_past": true,
       "schedule_url": "https://vicdog.com/wp-content/uploads/2026/03/20260627-29-Tracking-CV-Tracking-Schedule.pdf",
-      "catalogue_url": "https://vicdog.com/wp-content/uploads/2026/06/20260627-29-Tracking-Club-Tracking-Catalogue.pdf"
+      "catalogue_url": "https://vicdog.com/wp-content/uploads/2026/06/20260627-29-Tracking-Club-Tracking-Catalogue.pdf",
+      "open_now": false,
+      "is_past": true
     },
     {
       "title": "Tracking Trial Trackwest",
@@ -20791,20 +21233,21 @@
       "cancelled": false,
       "region": "VIC",
       "color": "#3aa657",
-      "closes": null,
+      "closes": "2026-06-24",
       "topdog_open": false,
       "source": "Top Dog Events",
       "sources": [
-        "Top Dog Events"
+        "Top Dog Events",
+        "Dogs Victoria (Vic Dog Trials)"
       ],
-      "status": "listed",
-      "status_label": "Listed (verified)",
+      "status": "closed",
+      "status_label": "Entries closed",
       "verified": true,
       "entry_url": "https://www.topdogevents.com.au/trials/1591",
-      "open_now": false,
-      "is_past": true,
       "schedule_url": "https://vicdog.com/wp-content/uploads/2026/03/20260704-Geelong-ODC-Rally-Schedule.pdf",
-      "club": "Geelong Obedience Dog Club"
+      "club": "Geelong Obedience Dog Club",
+      "open_now": false,
+      "is_past": true
     },
     {
       "title": "German Shepherd \u2013 Rally Obedience",
@@ -21774,7 +22217,8 @@
       "cancelled": false,
       "sources": [
         "Dogs Victoria (official calendar)",
-        "Show Manager"
+        "Show Manager",
+        "Dogs Victoria (Vic Dog Trials)"
       ],
       "status": "closed",
       "status_label": "Entries closed",
@@ -21782,9 +22226,9 @@
       "closes": "2026-06-30",
       "entry_url": "https://www.showmanager.com.au/events/PublicEvents/Details/46846",
       "club": "Gippsland Obedience Dog Club Inc",
+      "schedule_url": "https://vicdog.com/wp-content/uploads/2026/02/20260711-13-Gippsland-Tracking-Schedule.pdf",
       "open_now": false,
-      "is_past": true,
-      "schedule_url": "https://vicdog.com/wp-content/uploads/2026/02/20260711-13-Gippsland-Tracking-Schedule.pdf"
+      "is_past": true
     },
     {
       "title": "HDTC Obedience Trials",
@@ -22611,7 +23055,8 @@
       "cancelled": false,
       "sources": [
         "Dogs Victoria (official calendar)",
-        "Show Manager"
+        "Show Manager",
+        "Dogs Victoria (Vic Dog Trials)"
       ],
       "status": "closed",
       "status_label": "Entries closed",
@@ -22619,10 +23064,10 @@
       "closes": "2026-07-06",
       "entry_url": "https://www.showmanager.com.au/events/PublicEvents/Details/47486",
       "club": "Ballaarat Dog Obedience Club",
-      "open_now": false,
-      "is_past": true,
       "schedule_url": "https://vicdog.com/wp-content/uploads/2026/03/20260718-20-Ballaarat-DOC-Tracking-Schedule.pdf",
-      "catalogue_url": "https://vicdog.com/wp-content/uploads/2026/07/20260718-20-Ballaarat-Tracking-Catalogue.pdf"
+      "catalogue_url": "https://vicdog.com/wp-content/uploads/2026/07/20260718-20-Ballaarat-Tracking-Catalogue.pdf",
+      "open_now": false,
+      "is_past": true
     },
     {
       "title": "Bundaberg \u2013 Rally Obedience",
@@ -23610,6 +24055,28 @@
       "club": "Dogs SA Lure Coursing Advisory"
     },
     {
+      "title": "23/07/2026",
+      "start": "2026-07-23",
+      "end": "2026-07-23",
+      "location": "",
+      "url": "https://tasdogs.com/2026/07/23/breed-numbers-derwent-kennel-club-25-july-2026/",
+      "category": "Conformation",
+      "region": "TAS",
+      "source": "Dogs Tasmania",
+      "color": "#c8632a",
+      "cancelled": false,
+      "sources": [
+        "Dogs Tasmania"
+      ],
+      "status": "approved_not_open",
+      "status_label": "Approved (unverified)",
+      "verified": false,
+      "entry_url": "https://tasdogs.com/2026/07/23/breed-numbers-derwent-kennel-club-25-july-2026/",
+      "open_now": false,
+      "is_past": true,
+      "club": "23/07/2026"
+    },
+    {
       "title": "Bendigo Obedience Dog Club Inc T&S TRIAL",
       "start": "2026-07-24",
       "end": "2026-07-26",
@@ -23622,17 +24089,19 @@
       "cancelled": false,
       "sources": [
         "Dogs Victoria (official calendar)",
-        "Top Dog Events"
+        "Top Dog Events",
+        "Dogs Victoria (Vic Dog Trials)"
       ],
-      "status": "listed",
-      "status_label": "Listed (verified)",
+      "status": "closed",
+      "status_label": "Entries closed",
       "verified": true,
+      "closes": "2026-07-10",
       "entry_url": "https://www.topdogevents.com.au/trials/1468",
-      "open_now": false,
-      "is_past": true,
       "schedule_url": "https://vicdog.com/wp-content/uploads/2026/02/20260724-26-Bendigo-ODC-Track-Search-Schedule.pdf",
       "catalogue_url": "https://vicdog.com/wp-content/uploads/2026/07/20260724-25-Bendigo-Track-Search-Catalogue.pdf",
-      "club": "Bendigo Obedience Dog Club"
+      "club": "Bendigo Obedience Dog Club",
+      "open_now": false,
+      "is_past": true
     },
     {
       "title": "Bundaberg \u2013 Track & Search",
@@ -26126,6 +26595,50 @@
       "is_past": true
     },
     {
+      "title": "05/08/2026",
+      "start": "2026-08-05",
+      "end": "2026-08-05",
+      "location": "",
+      "url": "https://tasdogs.com/2026/08/05/breed-numbers-tas-toy-dog-club-8-aug-2026/",
+      "category": "Conformation",
+      "region": "TAS",
+      "source": "Dogs Tasmania",
+      "color": "#c8632a",
+      "cancelled": false,
+      "sources": [
+        "Dogs Tasmania"
+      ],
+      "status": "approved_not_open",
+      "status_label": "Approved (unverified)",
+      "verified": false,
+      "entry_url": "https://tasdogs.com/2026/08/05/breed-numbers-tas-toy-dog-club-8-aug-2026/",
+      "open_now": false,
+      "is_past": true,
+      "club": "05/08/2026"
+    },
+    {
+      "title": "Breed Numbers \u2013 Southern Classi...",
+      "start": "2026-08-05",
+      "end": "2026-08-05",
+      "location": "",
+      "url": "https://tasdogs.com/2026/08/05/breed-numbers-southern-classic-dog-show-8-aug-2026/",
+      "category": "Conformation",
+      "region": "TAS",
+      "source": "Dogs Tasmania",
+      "color": "#c8632a",
+      "cancelled": false,
+      "sources": [
+        "Dogs Tasmania"
+      ],
+      "status": "approved_not_open",
+      "status_label": "Approved (unverified)",
+      "verified": false,
+      "entry_url": "https://tasdogs.com/2026/08/05/breed-numbers-southern-classic-dog-show-8-aug-2026/",
+      "open_now": false,
+      "is_past": true,
+      "club": "Breed Numbers \u2013 Southern Classi..."
+    },
+    {
       "title": "Gladstone Ag \u2013 Championship Show",
       "club": "Gladstone Ag \u2013 Championship Show",
       "start": "2026-08-05",
@@ -26946,7 +27459,8 @@
       "cancelled": false,
       "sources": [
         "Dogs Victoria (official calendar)",
-        "Show Manager"
+        "Show Manager",
+        "Dogs Victoria (Vic Dog Trials)"
       ],
       "status": "closed",
       "status_label": "Entries closed",
@@ -26954,9 +27468,9 @@
       "closes": "2026-07-27",
       "entry_url": "https://www.showmanager.com.au/events/PublicEvents/Details/48855",
       "club": "Tracking Club of Victoria",
+      "schedule_url": "https://vicdog.com/wp-content/uploads/2026/03/20260808-10-Tracking-CV-Tracking-Schedule.pdf",
       "open_now": false,
-      "is_past": true,
-      "schedule_url": "https://vicdog.com/wp-content/uploads/2026/03/20260808-10-Tracking-CV-Tracking-Schedule.pdf"
+      "is_past": true
     },
     {
       "title": "Tracking Trial Trackwest",
@@ -27242,16 +27756,18 @@
       "color": "#3aa657",
       "cancelled": false,
       "sources": [
-        "Dogs Victoria (official calendar)"
+        "Dogs Victoria (official calendar)",
+        "Dogs Victoria (Vic Dog Trials)"
       ],
-      "status": "approved_not_open",
-      "status_label": "Approved (unverified)",
-      "verified": false,
+      "status": "closed",
+      "status_label": "Entries closed",
+      "verified": true,
       "entry_url": null,
-      "open_now": false,
-      "is_past": true,
       "schedule_url": "https://vicdog.com/wp-content/uploads/2026/05/20260808-09-Wangaratta-Agility-Schedule.pdf",
       "catalogue_url": "https://vicdog.com/wp-content/uploads/2026/10/20260808-09-Wangaratta-Agility-Catalogue.pdf",
+      "closes": "2026-08-02",
+      "open_now": false,
+      "is_past": true,
       "club": "East Gippsland Dog Obedience Club Inc. RALLY TRIAL"
     },
     {
@@ -28296,17 +28812,19 @@
       "color": "#3aa657",
       "cancelled": false,
       "sources": [
-        "Dogs Victoria (official calendar)"
+        "Dogs Victoria (official calendar)",
+        "Dogs Victoria (Vic Dog Trials)"
       ],
-      "status": "approved_not_open",
-      "status_label": "Approved (unverified)",
-      "verified": false,
+      "status": "closed",
+      "status_label": "Entries closed",
+      "verified": true,
+      "closes": "2026-08-09",
       "entry_url": null,
-      "open_now": false,
-      "is_past": true,
       "schedule_url": "https://vicdog.com/wp-content/uploads/2026/06/20260816-Bendigo-Obedience-Rally-Schedule.pdf",
+      "club": "Bendigo Obedience Dog Club \u2013 Obedience & Rally Trial",
       "catalogue_url": "https://vicdog.com/wp-content/uploads/2026/10/20260815-Bulla-Agility-Catalogue.pdf",
-      "club": "Bendigo Obedience Dog Club Inc RALLY TRIAL x 2"
+      "open_now": false,
+      "is_past": true
     },
     {
       "title": "Brisbane Royal \u2013 Dances with Dogs",
@@ -29816,6 +30334,28 @@
       "entry_url": null,
       "open_now": false,
       "is_past": true
+    },
+    {
+      "title": "25/08/2026",
+      "start": "2026-08-25",
+      "end": "2026-08-25",
+      "location": "",
+      "url": "https://tasdogs.com/2026/08/25/breed-numbers-ulverstone-kennel-club-29-aug-2026/",
+      "category": "Conformation",
+      "region": "TAS",
+      "source": "Dogs Tasmania",
+      "color": "#c8632a",
+      "cancelled": false,
+      "sources": [
+        "Dogs Tasmania"
+      ],
+      "status": "approved_not_open",
+      "status_label": "Approved (unverified)",
+      "verified": false,
+      "entry_url": "https://tasdogs.com/2026/08/25/breed-numbers-ulverstone-kennel-club-29-aug-2026/",
+      "open_now": false,
+      "is_past": true,
+      "club": "25/08/2026"
     },
     {
       "title": "Yuggera \u2013 Sprint",
@@ -31873,6 +32413,28 @@
       "entry_url": "https://www.showmanager.com.au/events/PublicEvents/Details/49200",
       "open_now": false,
       "is_past": true
+    },
+    {
+      "title": "11/09/2026",
+      "start": "2026-09-11",
+      "end": "2026-09-11",
+      "location": "",
+      "url": "https://tasdogs.com/2026/09/11/breed-numbers-tas-toy-dog-club-12-sep-2026/",
+      "category": "Conformation",
+      "region": "TAS",
+      "source": "Dogs Tasmania",
+      "color": "#c8632a",
+      "cancelled": false,
+      "sources": [
+        "Dogs Tasmania"
+      ],
+      "status": "approved_not_open",
+      "status_label": "Approved (unverified)",
+      "verified": false,
+      "entry_url": "https://tasdogs.com/2026/09/11/breed-numbers-tas-toy-dog-club-12-sep-2026/",
+      "open_now": false,
+      "is_past": true,
+      "club": "11/09/2026"
     },
     {
       "title": "Allora Kc \u2013 Championship Show",
@@ -33942,17 +34504,19 @@
       "cancelled": false,
       "sources": [
         "Dogs Victoria (official calendar)",
-        "Top Dog Events"
+        "Top Dog Events",
+        "Dogs Victoria (Vic Dog Trials)"
       ],
-      "status": "listed",
-      "status_label": "Listed (verified)",
+      "status": "closed",
+      "status_label": "Entries closed",
       "verified": true,
+      "closes": "2026-09-14",
       "entry_url": "https://www.topdogevents.com.au/trials/1765",
-      "open_now": false,
-      "is_past": true,
       "schedule_url": "https://vicdog.com/wp-content/uploads/2026/07/20260921-Australian-Shepherd-Club-Scent-Work-Schedule.pdf",
       "catalogue_url": "https://vicdog.com/wp-content/uploads/2026/09/20260921-Australian-Shepherd-Club-Scent-Work-Catalogue.pdf",
-      "club": "Australian Shepherd Club of Victoria"
+      "club": "Australian Shepherd Club of Victoria",
+      "open_now": false,
+      "is_past": true
     },
     {
       "title": "CCKC 21st September SW Vehicle Trial",
@@ -34800,11 +35364,12 @@
       "color": "#3aa657",
       "cancelled": false,
       "sources": [
-        "Dogs Victoria (official calendar)"
+        "Dogs Victoria (official calendar)",
+        "Dogs Victoria (Vic Dog Trials)"
       ],
       "status": "approved_not_open",
       "status_label": "Approved (unverified)",
-      "verified": false,
+      "verified": true,
       "entry_url": null,
       "open_now": false,
       "is_past": true,
@@ -36224,15 +36789,18 @@
       "cancelled": false,
       "sources": [
         "Dogs Victoria (official calendar)",
-        "Top Dog Events"
+        "Top Dog Events",
+        "Dogs Victoria (Vic Dog Trials)"
       ],
-      "status": "listed",
-      "status_label": "Listed (verified)",
+      "status": "closed",
+      "status_label": "Entries closed",
       "verified": true,
+      "closes": "2026-09-26",
       "entry_url": "https://www.topdogevents.com.au/trials/2060",
+      "schedule_url": "https://vicdog.com/wp-content/uploads/2026/08/20261009-11-Dogs-Victoria-State-Scent-Work-Schedule.pdf",
+      "club": "Dogs Victoria Scent Work Committee",
       "open_now": false,
       "is_past": true,
-      "schedule_url": "https://vicdog.com/wp-content/uploads/2026/08/20261009-11-Dogs-Victoria-State-Scent-Work-Schedule.pdf",
       "catalogue_url": "https://www.topdogevents.com.au/trials/2060/event_files/501/get",
       "classes": [
         "Novice",
@@ -36240,8 +36808,7 @@
         "Excellent",
         "Masters",
         "Ultimate"
-      ],
-      "club": "Dogs Victoria Scent Work Committee"
+      ]
     },
     {
       "title": "Hervey Bay \u2013 Trick Dog",
@@ -38027,6 +38594,28 @@
       "is_past": true
     },
     {
+      "title": "24/10/2026",
+      "start": "2026-10-24",
+      "end": "2026-10-24",
+      "location": "",
+      "url": "https://tasdogs.com/2026/10/24/breed-numbers-hound-club-of-tas-25-oct/",
+      "category": "Conformation",
+      "region": "TAS",
+      "source": "Dogs Tasmania",
+      "color": "#c8632a",
+      "cancelled": false,
+      "sources": [
+        "Dogs Tasmania"
+      ],
+      "status": "approved_not_open",
+      "status_label": "Approved (unverified)",
+      "verified": false,
+      "entry_url": "https://tasdogs.com/2026/10/24/breed-numbers-hound-club-of-tas-25-oct/",
+      "open_now": false,
+      "is_past": true,
+      "club": "24/10/2026"
+    },
+    {
       "title": "ACTCDC Agility, Jumping & Snooker Trial",
       "start": "2026-10-24",
       "end": "2026-10-24",
@@ -38744,6 +39333,28 @@
       "open_now": false,
       "is_past": true,
       "schedule_url": "https://cdn.showmanager.com.au/public-files/events/50069/SCVLURECOURSINGSighthoundsOnlyTHURS_29-Oct-2026_LURE_50069_Schedule_20260915_M6C182YRQE-Oa8BOXxaN1A.pdf"
+    },
+    {
+      "title": "30/10/2026",
+      "start": "2026-10-30",
+      "end": "2026-10-30",
+      "location": "",
+      "url": "https://tasdogs.com/2026/10/30/breed-numbers-ulverstone-kennel-club-31-oct-2026/",
+      "category": "Conformation",
+      "region": "TAS",
+      "source": "Dogs Tasmania",
+      "color": "#c8632a",
+      "cancelled": false,
+      "sources": [
+        "Dogs Tasmania"
+      ],
+      "status": "approved_not_open",
+      "status_label": "Approved (unverified)",
+      "verified": false,
+      "entry_url": "https://tasdogs.com/2026/10/30/breed-numbers-ulverstone-kennel-club-31-oct-2026/",
+      "open_now": false,
+      "is_past": true,
+      "club": "30/10/2026"
     },
     {
       "title": "CCKC Oct/Nov SW Interior Exterior Ultimate Trial",
@@ -40124,6 +40735,28 @@
       ]
     },
     {
+      "title": "08/11/2026",
+      "start": "2026-11-08",
+      "end": "2026-11-08",
+      "location": "",
+      "url": "https://tasdogs.com/2026/11/08/dogs-australia-press-release-breed-standard-update/",
+      "category": "Conformation",
+      "region": "TAS",
+      "source": "Dogs Tasmania",
+      "color": "#c8632a",
+      "cancelled": false,
+      "sources": [
+        "Dogs Tasmania"
+      ],
+      "status": "approved_not_open",
+      "status_label": "Approved (unverified)",
+      "verified": false,
+      "entry_url": "https://tasdogs.com/2026/11/08/dogs-australia-press-release-breed-standard-update/",
+      "open_now": false,
+      "is_past": true,
+      "club": "08/11/2026"
+    },
+    {
       "title": "Championship & Open Show Cocker Spaniel Club \u2013 Conformation",
       "club": "Championship & Open Show Cocker Spaniel Club \u2013 Conformation",
       "start": "2026-11-08",
@@ -40292,6 +40925,28 @@
       "entry_url": "https://www.showmanager.com.au/events/PublicEvents/Details/49955",
       "open_now": false,
       "is_past": true
+    },
+    {
+      "title": "13/11/2026",
+      "start": "2026-11-13",
+      "end": "2026-11-13",
+      "location": "",
+      "url": "https://tasdogs.com/2026/11/13/breed-numbers-huon-agricultural-society-14-nov-2026/",
+      "category": "Conformation",
+      "region": "TAS",
+      "source": "Dogs Tasmania",
+      "color": "#c8632a",
+      "cancelled": false,
+      "sources": [
+        "Dogs Tasmania"
+      ],
+      "status": "approved_not_open",
+      "status_label": "Approved (unverified)",
+      "verified": false,
+      "entry_url": "https://tasdogs.com/2026/11/13/breed-numbers-huon-agricultural-society-14-nov-2026/",
+      "open_now": false,
+      "is_past": true,
+      "club": "13/11/2026"
     },
     {
       "title": "Agility Subcommittee \u2013 Agility",
@@ -41049,16 +41704,18 @@
       "color": "#3aa657",
       "cancelled": false,
       "sources": [
-        "Dogs Victoria (official calendar)"
+        "Dogs Victoria (official calendar)",
+        "Dogs Victoria (Vic Dog Trials)"
       ],
-      "status": "approved_not_open",
-      "status_label": "Approved (unverified)",
-      "verified": false,
+      "status": "closed",
+      "status_label": "Entries closed",
+      "verified": true,
       "entry_url": null,
+      "schedule_url": "https://vicdog.com/wp-content/uploads/2026/10/20261121-22-Western-Agility-Group-Agility-Schedule.pdf",
+      "closes": "2026-11-16",
+      "catalogue_url": "https://vicdog.com/wp-content/uploads/2026/11/20261121-Dances-with-Dogs-CV-DWD-Catalogue.pdf",
       "open_now": false,
       "is_past": true,
-      "schedule_url": "https://vicdog.com/wp-content/uploads/2026/10/20261121-22-Western-Agility-Group-Agility-Schedule.pdf",
-      "catalogue_url": "https://vicdog.com/wp-content/uploads/2026/11/20261121-Dances-with-Dogs-CV-DWD-Catalogue.pdf",
       "club": "Knox Obedience Dog Club OB &"
     },
     {
@@ -41726,6 +42383,28 @@
       "catalogue_url": "https://cdn.showmanager.com.au/public-files/events/49964/SunshineCoastDogObedienceClubIncTrial1_28-Nov-2026_TRICK_49964_Catalogue_SLSjlfpE70iz2prnyBieZA.pdf"
     },
     {
+      "title": "29/11/2026",
+      "start": "2026-11-29",
+      "end": "2026-11-29",
+      "location": "",
+      "url": "https://tasdogs.com/2026/11/29/dogs-australia-herding-proposed-rule-amendments/",
+      "category": "Herding",
+      "region": "TAS",
+      "source": "Dogs Tasmania",
+      "color": "#c8632a",
+      "cancelled": false,
+      "sources": [
+        "Dogs Tasmania"
+      ],
+      "status": "approved_not_open",
+      "status_label": "Approved (unverified)",
+      "verified": false,
+      "entry_url": "https://tasdogs.com/2026/11/29/dogs-australia-herding-proposed-rule-amendments/",
+      "open_now": false,
+      "is_past": true,
+      "club": "29/11/2026"
+    },
+    {
       "title": "Chihuahua Club Of Qld \u2013 Sprint",
       "club": "Chihuahua Club Of Qld",
       "start": "2026-11-29",
@@ -41748,6 +42427,29 @@
       "entry_url": null,
       "open_now": false,
       "is_past": true
+    },
+    {
+      "title": "Dogs Australia \u2013 Retrieving \ufffd...",
+      "start": "2026-11-29",
+      "end": "2026-11-29",
+      "location": "",
+      "url": "https://tasdogs.com/2026/11/29/dogs-australia-retrieving-field-trial-hall-of-fame-2026/",
+      "category": "Retrieving",
+      "region": "TAS",
+      "source": "Dogs Tasmania",
+      "color": "#c8632a",
+      "cancelled": false,
+      "breed_group": "Group 3 (Gundogs)",
+      "sources": [
+        "Dogs Tasmania"
+      ],
+      "status": "approved_not_open",
+      "status_label": "Approved (unverified)",
+      "verified": false,
+      "entry_url": "https://tasdogs.com/2026/11/29/dogs-australia-retrieving-field-trial-hall-of-fame-2026/",
+      "open_now": false,
+      "is_past": true,
+      "club": "Dogs Australia \u2013 Retrieving \ufffd..."
     },
     {
       "title": "Oxley Dog Training Club SW 1st December 2026",
@@ -41779,6 +42481,28 @@
         "Masters"
       ],
       "club": "Oxley Dog Training Club Inc"
+    },
+    {
+      "title": "04/12/2026",
+      "start": "2026-12-04",
+      "end": "2026-12-04",
+      "location": "",
+      "url": "https://tasdogs.com/2026/12/04/breed-numbers-ulverstone-kennel-club-5-dec-2026/",
+      "category": "Conformation",
+      "region": "TAS",
+      "source": "Dogs Tasmania",
+      "color": "#c8632a",
+      "cancelled": false,
+      "sources": [
+        "Dogs Tasmania"
+      ],
+      "status": "approved_not_open",
+      "status_label": "Approved (unverified)",
+      "verified": false,
+      "entry_url": "https://tasdogs.com/2026/12/04/breed-numbers-ulverstone-kennel-club-5-dec-2026/",
+      "open_now": false,
+      "is_past": true,
+      "club": "04/12/2026"
     },
     {
       "title": "Championship Show (All Breeds) Labrador Retriever Club \u2013 Conformation",
@@ -41922,6 +42646,28 @@
       "entry_url": null,
       "open_now": false,
       "is_past": true
+    },
+    {
+      "title": "Championship Shows - ACT Ladies & Canberra All Breeds Kennel Clubs",
+      "start": "2026-12-05",
+      "end": "2026-12-06",
+      "location": "Dogs ACT Canine Complex, Exhibition Park, Cnr Stirling Ave & Federal Highway, Mitchell, ACT., Canberra, ACT, Australia",
+      "url": "https://dogsact.org.au/event/championship-shows-act-ladies-canberra-all-breeds-kennel-clubs-2/",
+      "category": "Conformation",
+      "source": "Dogs ACT",
+      "cancelled": false,
+      "region": "ACT",
+      "color": "#1d6fb8",
+      "sources": [
+        "Dogs ACT"
+      ],
+      "status": "approved_not_open",
+      "status_label": "Approved (unverified)",
+      "verified": false,
+      "entry_url": null,
+      "open_now": false,
+      "is_past": true,
+      "club": "Dogs ACT Canine Complex, Exhibition Park, Cnr Stirling Ave & Federal Highway, Mitchell, ACT., Canberra, ACT, Australia"
     },
     {
       "title": "Dobermann Club of Vic",
@@ -42230,36 +42976,10 @@
       "closes": "2026-11-30",
       "entry_url": "https://www.showmanager.com.au/events/PublicEvents/Details/50193",
       "schedule_url": "https://cdn.showmanager.com.au/public-files/events/50193/SprintdogClubofQLDInc_11-Dec-2026_SPRINT_50193_Schedule_20261021_CakjPrlxhU6r5b7O23JgGQ.pdf",
+      "catalogue_url": "https://cdn.showmanager.com.au/public-files/events/50193/SprintdogClubofQLDInc_11-Dec-2026_SPRINT_50193_Catalogue_NcPzOmCzlkWFXET5ANpyog.pdf",
       "address": "Dogs QLD Showgrounds, 247 King Avenue, Durack, 4077, QLD",
       "open_now": false,
       "is_past": false
-    },
-    {
-      "title": "The Pointer Club of South Australia - Twilight Lure Trials",
-      "start": "2026-12-11",
-      "end": "2026-12-12",
-      "location": "The Pointer Club of South Australia Inc",
-      "url": "https://www.topdogevents.com.au/trials/2301",
-      "category": "Lure Coursing",
-      "cancelled": false,
-      "region": "SA",
-      "color": "#c9a227",
-      "closes": "2026-12-04",
-      "topdog_open": false,
-      "source": "Top Dog Events",
-      "breed_group": "Group 3 (Gundogs)",
-      "breed": "pointer",
-      "sources": [
-        "Top Dog Events"
-      ],
-      "status": "closed",
-      "status_label": "Entries closed",
-      "verified": true,
-      "entry_url": "https://www.topdogevents.com.au/trials/2301",
-      "open_now": false,
-      "is_past": false,
-      "catalogue_url": "https://www.topdogevents.com.au/trials/2301/catalogue/get",
-      "club": "The Pointer Club of South Australia Inc"
     },
     {
       "title": "ACWA BBQ Fundraiser",
@@ -42308,6 +43028,7 @@
       "entry_url": "https://www.topdogevents.com.au/trials/2262",
       "open_now": false,
       "is_past": false,
+      "catalogue_url": "https://www.topdogevents.com.au/trials/2262/catalogue/get",
       "club": "Agility Club of WA"
     },
     {
@@ -42348,8 +43069,8 @@
       "sources": [
         "Top Dog Events"
       ],
-      "status": "closing_today",
-      "status_label": "Closing today",
+      "status": "closed",
+      "status_label": "Entries closed",
       "verified": true,
       "entry_url": "https://www.topdogevents.com.au/trials/2358",
       "open_now": false,
@@ -42400,6 +43121,7 @@
       "entry_url": "https://www.topdogevents.com.au/trials/2354",
       "open_now": false,
       "is_past": false,
+      "catalogue_url": "https://www.topdogevents.com.au/trials/2354/catalogue/get",
       "classes": [
         "Novice",
         "Advanced",
@@ -42433,7 +43155,30 @@
       "open_now": false,
       "is_past": false,
       "schedule_url": "https://www.topdogevents.com.au/trials/2307/schedule/get",
+      "catalogue_url": "https://www.topdogevents.com.au/trials/2307/catalogue/get",
       "club": "Setter Club of SA Inc"
+    },
+    {
+      "title": "Scent Work Trial - CSSC",
+      "start": "2026-12-17",
+      "end": "2026-12-17",
+      "location": "ACT",
+      "url": "https://dogsact.org.au/event/scent-work-trial-cssc-7/",
+      "category": "Scent Work",
+      "source": "Dogs ACT",
+      "cancelled": false,
+      "region": "ACT",
+      "color": "#1d6fb8",
+      "sources": [
+        "Dogs ACT"
+      ],
+      "status": "approved_not_open",
+      "status_label": "Approved (unverified)",
+      "verified": false,
+      "entry_url": null,
+      "open_now": false,
+      "is_past": false,
+      "club": "Scent Work Trial - CSSC"
     },
     {
       "title": "CSSC Scent Work Trial",
@@ -42458,6 +43203,28 @@
       "open_now": true,
       "is_past": false,
       "club": "CSSC Scent Work Trial"
+    },
+    {
+      "title": "Scent Work Trial - Canberra Scent Sport Club",
+      "start": "2026-12-18",
+      "end": "2026-12-18",
+      "location": "ACT",
+      "url": "https://dogsact.org.au/event/scent-work-trial-canberra-scent-sport-club-19/",
+      "category": "Scent Work",
+      "source": "Dogs ACT",
+      "cancelled": false,
+      "region": "ACT",
+      "color": "#1d6fb8",
+      "sources": [
+        "Dogs ACT"
+      ],
+      "status": "approved_not_open",
+      "status_label": "Approved (unverified)",
+      "verified": false,
+      "entry_url": null,
+      "open_now": false,
+      "is_past": false,
+      "club": "Scent Work Trial - Canberra Scent Sport Club"
     },
     {
       "title": "K9 Scent Club Inc",
@@ -45090,7 +45857,8 @@
       "region": "VIC",
       "source": "Show Manager",
       "sources": [
-        "Show Manager"
+        "Show Manager",
+        "Dogs Victoria (Vic Dog Trials)"
       ],
       "color": "#3aa657",
       "cancelled": false,
@@ -48168,7 +48936,8 @@
       "region": "VIC",
       "source": "Show Manager",
       "sources": [
-        "Show Manager"
+        "Show Manager",
+        "Dogs Victoria (Vic Dog Trials)"
       ],
       "color": "#3aa657",
       "cancelled": false,
@@ -52839,7 +53608,8 @@
       "region": "VIC",
       "source": "Show Manager",
       "sources": [
-        "Show Manager"
+        "Show Manager",
+        "Dogs Victoria (Vic Dog Trials)"
       ],
       "color": "#3aa657",
       "cancelled": false,
@@ -55836,7 +56606,8 @@
       "region": "VIC",
       "source": "Show Manager",
       "sources": [
-        "Show Manager"
+        "Show Manager",
+        "Dogs Victoria (Vic Dog Trials)"
       ],
       "color": "#3aa657",
       "cancelled": false,
@@ -56349,7 +57120,8 @@
       "region": "VIC",
       "source": "Show Manager",
       "sources": [
-        "Show Manager"
+        "Show Manager",
+        "Dogs Victoria (Vic Dog Trials)"
       ],
       "color": "#3aa657",
       "cancelled": false,
@@ -56973,7 +57745,8 @@
       "region": "VIC",
       "source": "Show Manager",
       "sources": [
-        "Show Manager"
+        "Show Manager",
+        "Dogs Victoria (Vic Dog Trials)"
       ],
       "color": "#3aa657",
       "cancelled": false,
@@ -57164,7 +57937,8 @@
       "region": "VIC",
       "source": "Show Manager",
       "sources": [
-        "Show Manager"
+        "Show Manager",
+        "Dogs Victoria (Vic Dog Trials)"
       ],
       "color": "#3aa657",
       "cancelled": false,
@@ -57461,7 +58235,8 @@
       "region": "VIC",
       "source": "Show Manager",
       "sources": [
-        "Show Manager"
+        "Show Manager",
+        "Dogs Victoria (Vic Dog Trials)"
       ],
       "color": "#3aa657",
       "cancelled": false,
@@ -58621,755 +59396,6 @@
       "address": "KCC Park, 655 Dandenong-Hastings Rd, Skye, 3977, VIC",
       "open_now": true,
       "is_past": false
-    },
-    {
-      "title": "14/01/2026",
-      "start": "2026-01-14",
-      "end": "2026-01-14",
-      "location": "",
-      "url": "https://tasdogs.com/2026/01/14/breed-numbers-hobart-dog-club-17-jan-2026/",
-      "category": "Conformation",
-      "region": "TAS",
-      "source": "Dogs Tasmania",
-      "color": "#c8632a",
-      "cancelled": false,
-      "sources": [
-        "Dogs Tasmania"
-      ],
-      "status": "approved_not_open",
-      "status_label": "Approved (unverified)",
-      "verified": false,
-      "entry_url": "https://tasdogs.com/2026/01/14/breed-numbers-hobart-dog-club-17-jan-2026/",
-      "open_now": false,
-      "is_past": true,
-      "club": "14/01/2026"
-    },
-    {
-      "title": "22/01/2026",
-      "start": "2026-01-22",
-      "end": "2026-01-22",
-      "location": "",
-      "url": "https://tasdogs.com/2026/01/22/breed-numbers-tas-toy-dog-club-26-jan-2026/",
-      "category": "Conformation",
-      "region": "TAS",
-      "source": "Dogs Tasmania",
-      "color": "#c8632a",
-      "cancelled": false,
-      "sources": [
-        "Dogs Tasmania"
-      ],
-      "status": "approved_not_open",
-      "status_label": "Approved (unverified)",
-      "verified": false,
-      "entry_url": "https://tasdogs.com/2026/01/22/breed-numbers-tas-toy-dog-club-26-jan-2026/",
-      "open_now": false,
-      "is_past": true,
-      "club": "22/01/2026"
-    },
-    {
-      "title": "23/01/2026",
-      "start": "2026-01-23",
-      "end": "2026-01-23",
-      "location": "",
-      "url": "https://tasdogs.com/2026/01/23/breed-numbers-ulverstone-30-jan-to-1-feb-2026/",
-      "category": "Conformation",
-      "region": "TAS",
-      "source": "Dogs Tasmania",
-      "color": "#c8632a",
-      "cancelled": false,
-      "sources": [
-        "Dogs Tasmania"
-      ],
-      "status": "approved_not_open",
-      "status_label": "Approved (unverified)",
-      "verified": false,
-      "entry_url": "https://tasdogs.com/2026/01/23/breed-numbers-ulverstone-30-jan-to-1-feb-2026/",
-      "open_now": false,
-      "is_past": true,
-      "club": "23/01/2026"
-    },
-    {
-      "title": "04/02/2026",
-      "start": "2026-02-04",
-      "end": "2026-02-04",
-      "location": "",
-      "url": "https://tasdogs.com/2026/02/04/breed-numbers-kennel-club-of-tas-sth-6-7-feb-2026/",
-      "category": "Conformation",
-      "region": "TAS",
-      "source": "Dogs Tasmania",
-      "color": "#c8632a",
-      "cancelled": false,
-      "sources": [
-        "Dogs Tasmania"
-      ],
-      "status": "approved_not_open",
-      "status_label": "Approved (unverified)",
-      "verified": false,
-      "entry_url": "https://tasdogs.com/2026/02/04/breed-numbers-kennel-club-of-tas-sth-6-7-feb-2026/",
-      "open_now": false,
-      "is_past": true,
-      "club": "04/02/2026"
-    },
-    {
-      "title": "21/02/2026",
-      "start": "2026-02-21",
-      "end": "2026-02-21",
-      "location": "",
-      "url": "https://tasdogs.com/2026/02/21/breed-numbers-tkc-breed-numbers-21-feb-2026/",
-      "category": "Conformation",
-      "region": "TAS",
-      "source": "Dogs Tasmania",
-      "color": "#c8632a",
-      "cancelled": false,
-      "sources": [
-        "Dogs Tasmania"
-      ],
-      "status": "approved_not_open",
-      "status_label": "Approved (unverified)",
-      "verified": false,
-      "entry_url": "https://tasdogs.com/2026/02/21/breed-numbers-tkc-breed-numbers-21-feb-2026/",
-      "open_now": false,
-      "is_past": true,
-      "club": "21/02/2026"
-    },
-    {
-      "title": "24/02/2026",
-      "start": "2026-02-24",
-      "end": "2026-02-24",
-      "location": "",
-      "url": "https://tasdogs.com/2026/02/24/breed-numbers-cradle-coast-kennel-club-28-feb-01-mar/",
-      "category": "Conformation",
-      "region": "TAS",
-      "source": "Dogs Tasmania",
-      "color": "#c8632a",
-      "cancelled": false,
-      "sources": [
-        "Dogs Tasmania"
-      ],
-      "status": "approved_not_open",
-      "status_label": "Approved (unverified)",
-      "verified": false,
-      "entry_url": "https://tasdogs.com/2026/02/24/breed-numbers-cradle-coast-kennel-club-28-feb-01-mar/",
-      "open_now": false,
-      "is_past": true,
-      "club": "24/02/2026"
-    },
-    {
-      "title": "11/03/2026",
-      "start": "2026-03-11",
-      "end": "2026-03-11",
-      "location": "",
-      "url": "https://tasdogs.com/2026/03/11/breed-numbers-tas-ladies-kennel-club-14-mar-2026/",
-      "category": "Conformation",
-      "region": "TAS",
-      "source": "Dogs Tasmania",
-      "color": "#c8632a",
-      "cancelled": false,
-      "sources": [
-        "Dogs Tasmania"
-      ],
-      "status": "approved_not_open",
-      "status_label": "Approved (unverified)",
-      "verified": false,
-      "entry_url": "https://tasdogs.com/2026/03/11/breed-numbers-tas-ladies-kennel-club-14-mar-2026/",
-      "open_now": false,
-      "is_past": true,
-      "club": "11/03/2026"
-    },
-    {
-      "title": "17/03/2026",
-      "start": "2026-03-17",
-      "end": "2026-03-17",
-      "location": "",
-      "url": "https://tasdogs.com/2026/03/17/breed-numbers-brighton-kennel-club-21-mar-2026/",
-      "category": "Conformation",
-      "region": "TAS",
-      "source": "Dogs Tasmania",
-      "color": "#c8632a",
-      "cancelled": false,
-      "sources": [
-        "Dogs Tasmania"
-      ],
-      "status": "approved_not_open",
-      "status_label": "Approved (unverified)",
-      "verified": false,
-      "entry_url": "https://tasdogs.com/2026/03/17/breed-numbers-brighton-kennel-club-21-mar-2026/",
-      "open_now": false,
-      "is_past": true,
-      "club": "17/03/2026"
-    },
-    {
-      "title": "26/03/2026",
-      "start": "2026-03-26",
-      "end": "2026-03-26",
-      "location": "",
-      "url": "https://tasdogs.com/2026/03/26/breed-numbers-western-tiers-28-mar-2026/",
-      "category": "Conformation",
-      "region": "TAS",
-      "source": "Dogs Tasmania",
-      "color": "#c8632a",
-      "cancelled": false,
-      "sources": [
-        "Dogs Tasmania"
-      ],
-      "status": "approved_not_open",
-      "status_label": "Approved (unverified)",
-      "verified": false,
-      "entry_url": "https://tasdogs.com/2026/03/26/breed-numbers-western-tiers-28-mar-2026/",
-      "open_now": false,
-      "is_past": true,
-      "club": "26/03/2026"
-    },
-    {
-      "title": "10/04/2026",
-      "start": "2026-04-10",
-      "end": "2026-04-10",
-      "location": "",
-      "url": "https://tasdogs.com/2026/04/10/survey-to-members-from-dogs-australia-via-vero-voting/",
-      "category": "Conformation",
-      "region": "TAS",
-      "source": "Dogs Tasmania",
-      "color": "#c8632a",
-      "cancelled": false,
-      "sources": [
-        "Dogs Tasmania"
-      ],
-      "status": "approved_not_open",
-      "status_label": "Approved (unverified)",
-      "verified": false,
-      "entry_url": "https://tasdogs.com/2026/04/10/survey-to-members-from-dogs-australia-via-vero-voting/",
-      "open_now": false,
-      "is_past": true,
-      "club": "10/04/2026"
-    },
-    {
-      "title": "17/04/2026",
-      "start": "2026-04-17",
-      "end": "2026-04-17",
-      "location": "",
-      "url": "https://tasdogs.com/2026/04/17/breed-numbers-huon-channel-kennel-club-18-apr-2026/",
-      "category": "Conformation",
-      "region": "TAS",
-      "source": "Dogs Tasmania",
-      "color": "#c8632a",
-      "cancelled": false,
-      "sources": [
-        "Dogs Tasmania"
-      ],
-      "status": "approved_not_open",
-      "status_label": "Approved (unverified)",
-      "verified": false,
-      "entry_url": "https://tasdogs.com/2026/04/17/breed-numbers-huon-channel-kennel-club-18-apr-2026/",
-      "open_now": false,
-      "is_past": true,
-      "club": "17/04/2026"
-    },
-    {
-      "title": "28/04/2026",
-      "start": "2026-04-28",
-      "end": "2026-04-28",
-      "location": "",
-      "url": "https://tasdogs.com/2026/04/28/dogs-australia-premise-of-the-proposed-champion-class/",
-      "category": "Conformation",
-      "region": "TAS",
-      "source": "Dogs Tasmania",
-      "color": "#c8632a",
-      "cancelled": false,
-      "sources": [
-        "Dogs Tasmania"
-      ],
-      "status": "approved_not_open",
-      "status_label": "Approved (unverified)",
-      "verified": false,
-      "entry_url": "https://tasdogs.com/2026/04/28/dogs-australia-premise-of-the-proposed-champion-class/",
-      "open_now": false,
-      "is_past": true,
-      "club": "28/04/2026"
-    },
-    {
-      "title": "30/04/2026",
-      "start": "2026-04-30",
-      "end": "2026-04-30",
-      "location": "",
-      "url": "https://tasdogs.com/2026/04/30/breed-numbers-working-dog-club-2-may-2026/",
-      "category": "Conformation",
-      "region": "TAS",
-      "source": "Dogs Tasmania",
-      "color": "#c8632a",
-      "cancelled": false,
-      "sources": [
-        "Dogs Tasmania"
-      ],
-      "status": "approved_not_open",
-      "status_label": "Approved (unverified)",
-      "verified": false,
-      "entry_url": "https://tasdogs.com/2026/04/30/breed-numbers-working-dog-club-2-may-2026/",
-      "open_now": false,
-      "is_past": true,
-      "club": "30/04/2026"
-    },
-    {
-      "title": "05/06/2026",
-      "start": "2026-06-05",
-      "end": "2026-06-05",
-      "location": "",
-      "url": "https://tasdogs.com/2026/06/05/tas-kennel-club-change-of-judges-6-june-2026/",
-      "category": "Conformation",
-      "region": "TAS",
-      "source": "Dogs Tasmania",
-      "color": "#c8632a",
-      "cancelled": false,
-      "sources": [
-        "Dogs Tasmania"
-      ],
-      "status": "approved_not_open",
-      "status_label": "Approved (unverified)",
-      "verified": false,
-      "entry_url": "https://tasdogs.com/2026/06/05/tas-kennel-club-change-of-judges-6-june-2026/",
-      "open_now": false,
-      "is_past": true,
-      "club": "05/06/2026"
-    },
-    {
-      "title": "Breed Numbers \u2013 Tas Kennel Club...",
-      "start": "2026-06-05",
-      "end": "2026-06-05",
-      "location": "",
-      "url": "https://tasdogs.com/2026/06/05/breed-numbers-tas-kennel-club-6-june-2026/",
-      "category": "Conformation",
-      "region": "TAS",
-      "source": "Dogs Tasmania",
-      "color": "#c8632a",
-      "cancelled": false,
-      "sources": [
-        "Dogs Tasmania"
-      ],
-      "status": "approved_not_open",
-      "status_label": "Approved (unverified)",
-      "verified": false,
-      "entry_url": "https://tasdogs.com/2026/06/05/breed-numbers-tas-kennel-club-6-june-2026/",
-      "open_now": false,
-      "is_past": true,
-      "club": "Breed Numbers \u2013 Tas Kennel Club..."
-    },
-    {
-      "title": "Schedules for the 19th Dalmation Nati...",
-      "start": "2026-06-05",
-      "end": "2026-06-05",
-      "location": "",
-      "url": "https://tasdogs.com/2026/06/05/schedules-for-the-19th-dalmation-nationals-7-8-august-2026/",
-      "category": "Conformation",
-      "region": "TAS",
-      "source": "Dogs Tasmania",
-      "color": "#c8632a",
-      "cancelled": false,
-      "sources": [
-        "Dogs Tasmania"
-      ],
-      "status": "approved_not_open",
-      "status_label": "Approved (unverified)",
-      "verified": false,
-      "entry_url": "https://tasdogs.com/2026/06/05/schedules-for-the-19th-dalmation-nationals-7-8-august-2026/",
-      "open_now": false,
-      "is_past": true,
-      "club": "Schedules for the 19th Dalmation Nati..."
-    },
-    {
-      "title": "19/06/2026",
-      "start": "2026-06-19",
-      "end": "2026-06-19",
-      "location": "",
-      "url": "https://tasdogs.com/2026/06/19/cocker-spaniel-national-championship-show-schedule-qld-10-11-aug/",
-      "category": "Conformation",
-      "region": "TAS",
-      "source": "Dogs Tasmania",
-      "color": "#c8632a",
-      "cancelled": false,
-      "sources": [
-        "Dogs Tasmania"
-      ],
-      "status": "approved_not_open",
-      "status_label": "Approved (unverified)",
-      "verified": false,
-      "entry_url": "https://tasdogs.com/2026/06/19/cocker-spaniel-national-championship-show-schedule-qld-10-11-aug/",
-      "open_now": false,
-      "is_past": true,
-      "club": "19/06/2026"
-    },
-    {
-      "title": "Utility & Non Sporting Dog Club ...",
-      "start": "2026-06-19",
-      "end": "2026-06-19",
-      "location": "",
-      "url": "https://tasdogs.com/2026/06/19/utility-non-sporting-dog-club-of-tas-20-jun/",
-      "category": "Conformation",
-      "region": "TAS",
-      "source": "Dogs Tasmania",
-      "color": "#c8632a",
-      "cancelled": false,
-      "sources": [
-        "Dogs Tasmania"
-      ],
-      "status": "approved_not_open",
-      "status_label": "Approved (unverified)",
-      "verified": false,
-      "entry_url": "https://tasdogs.com/2026/06/19/utility-non-sporting-dog-club-of-tas-20-jun/",
-      "open_now": false,
-      "is_past": true,
-      "club": "Utility & Non Sporting Dog Club ..."
-    },
-    {
-      "title": "26/06/2026",
-      "start": "2026-06-26",
-      "end": "2026-06-26",
-      "location": "",
-      "url": "https://tasdogs.com/2026/06/26/breed-numbers-southern-midlands-27-june-2926/",
-      "category": "Conformation",
-      "region": "TAS",
-      "source": "Dogs Tasmania",
-      "color": "#c8632a",
-      "cancelled": false,
-      "sources": [
-        "Dogs Tasmania"
-      ],
-      "status": "approved_not_open",
-      "status_label": "Approved (unverified)",
-      "verified": false,
-      "entry_url": "https://tasdogs.com/2026/06/26/breed-numbers-southern-midlands-27-june-2926/",
-      "open_now": false,
-      "is_past": true,
-      "club": "26/06/2026"
-    },
-    {
-      "title": "23/07/2026",
-      "start": "2026-07-23",
-      "end": "2026-07-23",
-      "location": "",
-      "url": "https://tasdogs.com/2026/07/23/breed-numbers-derwent-kennel-club-25-july-2026/",
-      "category": "Conformation",
-      "region": "TAS",
-      "source": "Dogs Tasmania",
-      "color": "#c8632a",
-      "cancelled": false,
-      "sources": [
-        "Dogs Tasmania"
-      ],
-      "status": "approved_not_open",
-      "status_label": "Approved (unverified)",
-      "verified": false,
-      "entry_url": "https://tasdogs.com/2026/07/23/breed-numbers-derwent-kennel-club-25-july-2026/",
-      "open_now": false,
-      "is_past": true,
-      "club": "23/07/2026"
-    },
-    {
-      "title": "05/08/2026",
-      "start": "2026-08-05",
-      "end": "2026-08-05",
-      "location": "",
-      "url": "https://tasdogs.com/2026/08/05/breed-numbers-tas-toy-dog-club-8-aug-2026/",
-      "category": "Conformation",
-      "region": "TAS",
-      "source": "Dogs Tasmania",
-      "color": "#c8632a",
-      "cancelled": false,
-      "sources": [
-        "Dogs Tasmania"
-      ],
-      "status": "approved_not_open",
-      "status_label": "Approved (unverified)",
-      "verified": false,
-      "entry_url": "https://tasdogs.com/2026/08/05/breed-numbers-tas-toy-dog-club-8-aug-2026/",
-      "open_now": false,
-      "is_past": true,
-      "club": "05/08/2026"
-    },
-    {
-      "title": "Breed Numbers \u2013 Southern Classi...",
-      "start": "2026-08-05",
-      "end": "2026-08-05",
-      "location": "",
-      "url": "https://tasdogs.com/2026/08/05/breed-numbers-southern-classic-dog-show-8-aug-2026/",
-      "category": "Conformation",
-      "region": "TAS",
-      "source": "Dogs Tasmania",
-      "color": "#c8632a",
-      "cancelled": false,
-      "sources": [
-        "Dogs Tasmania"
-      ],
-      "status": "approved_not_open",
-      "status_label": "Approved (unverified)",
-      "verified": false,
-      "entry_url": "https://tasdogs.com/2026/08/05/breed-numbers-southern-classic-dog-show-8-aug-2026/",
-      "open_now": false,
-      "is_past": true,
-      "club": "Breed Numbers \u2013 Southern Classi..."
-    },
-    {
-      "title": "25/08/2026",
-      "start": "2026-08-25",
-      "end": "2026-08-25",
-      "location": "",
-      "url": "https://tasdogs.com/2026/08/25/breed-numbers-ulverstone-kennel-club-29-aug-2026/",
-      "category": "Conformation",
-      "region": "TAS",
-      "source": "Dogs Tasmania",
-      "color": "#c8632a",
-      "cancelled": false,
-      "sources": [
-        "Dogs Tasmania"
-      ],
-      "status": "approved_not_open",
-      "status_label": "Approved (unverified)",
-      "verified": false,
-      "entry_url": "https://tasdogs.com/2026/08/25/breed-numbers-ulverstone-kennel-club-29-aug-2026/",
-      "open_now": false,
-      "is_past": true,
-      "club": "25/08/2026"
-    },
-    {
-      "title": "11/09/2026",
-      "start": "2026-09-11",
-      "end": "2026-09-11",
-      "location": "",
-      "url": "https://tasdogs.com/2026/09/11/breed-numbers-tas-toy-dog-club-12-sep-2026/",
-      "category": "Conformation",
-      "region": "TAS",
-      "source": "Dogs Tasmania",
-      "color": "#c8632a",
-      "cancelled": false,
-      "sources": [
-        "Dogs Tasmania"
-      ],
-      "status": "approved_not_open",
-      "status_label": "Approved (unverified)",
-      "verified": false,
-      "entry_url": "https://tasdogs.com/2026/09/11/breed-numbers-tas-toy-dog-club-12-sep-2026/",
-      "open_now": false,
-      "is_past": true,
-      "club": "11/09/2026"
-    },
-    {
-      "title": "24/10/2026",
-      "start": "2026-10-24",
-      "end": "2026-10-24",
-      "location": "",
-      "url": "https://tasdogs.com/2026/10/24/breed-numbers-hound-club-of-tas-25-oct/",
-      "category": "Conformation",
-      "region": "TAS",
-      "source": "Dogs Tasmania",
-      "color": "#c8632a",
-      "cancelled": false,
-      "sources": [
-        "Dogs Tasmania"
-      ],
-      "status": "approved_not_open",
-      "status_label": "Approved (unverified)",
-      "verified": false,
-      "entry_url": "https://tasdogs.com/2026/10/24/breed-numbers-hound-club-of-tas-25-oct/",
-      "open_now": false,
-      "is_past": true,
-      "club": "24/10/2026"
-    },
-    {
-      "title": "30/10/2026",
-      "start": "2026-10-30",
-      "end": "2026-10-30",
-      "location": "",
-      "url": "https://tasdogs.com/2026/10/30/breed-numbers-ulverstone-kennel-club-31-oct-2026/",
-      "category": "Conformation",
-      "region": "TAS",
-      "source": "Dogs Tasmania",
-      "color": "#c8632a",
-      "cancelled": false,
-      "sources": [
-        "Dogs Tasmania"
-      ],
-      "status": "approved_not_open",
-      "status_label": "Approved (unverified)",
-      "verified": false,
-      "entry_url": "https://tasdogs.com/2026/10/30/breed-numbers-ulverstone-kennel-club-31-oct-2026/",
-      "open_now": false,
-      "is_past": true,
-      "club": "30/10/2026"
-    },
-    {
-      "title": "08/11/2026",
-      "start": "2026-11-08",
-      "end": "2026-11-08",
-      "location": "",
-      "url": "https://tasdogs.com/2026/11/08/dogs-australia-press-release-breed-standard-update/",
-      "category": "Conformation",
-      "region": "TAS",
-      "source": "Dogs Tasmania",
-      "color": "#c8632a",
-      "cancelled": false,
-      "sources": [
-        "Dogs Tasmania"
-      ],
-      "status": "approved_not_open",
-      "status_label": "Approved (unverified)",
-      "verified": false,
-      "entry_url": "https://tasdogs.com/2026/11/08/dogs-australia-press-release-breed-standard-update/",
-      "open_now": false,
-      "is_past": true,
-      "club": "08/11/2026"
-    },
-    {
-      "title": "13/11/2026",
-      "start": "2026-11-13",
-      "end": "2026-11-13",
-      "location": "",
-      "url": "https://tasdogs.com/2026/11/13/breed-numbers-huon-agricultural-society-14-nov-2026/",
-      "category": "Conformation",
-      "region": "TAS",
-      "source": "Dogs Tasmania",
-      "color": "#c8632a",
-      "cancelled": false,
-      "sources": [
-        "Dogs Tasmania"
-      ],
-      "status": "approved_not_open",
-      "status_label": "Approved (unverified)",
-      "verified": false,
-      "entry_url": "https://tasdogs.com/2026/11/13/breed-numbers-huon-agricultural-society-14-nov-2026/",
-      "open_now": false,
-      "is_past": true,
-      "club": "13/11/2026"
-    },
-    {
-      "title": "29/11/2026",
-      "start": "2026-11-29",
-      "end": "2026-11-29",
-      "location": "",
-      "url": "https://tasdogs.com/2026/11/29/dogs-australia-herding-proposed-rule-amendments/",
-      "category": "Herding",
-      "region": "TAS",
-      "source": "Dogs Tasmania",
-      "color": "#c8632a",
-      "cancelled": false,
-      "sources": [
-        "Dogs Tasmania"
-      ],
-      "status": "approved_not_open",
-      "status_label": "Approved (unverified)",
-      "verified": false,
-      "entry_url": "https://tasdogs.com/2026/11/29/dogs-australia-herding-proposed-rule-amendments/",
-      "open_now": false,
-      "is_past": true,
-      "club": "29/11/2026"
-    },
-    {
-      "title": "Dogs Australia \u2013 Retrieving \ufffd...",
-      "start": "2026-11-29",
-      "end": "2026-11-29",
-      "location": "",
-      "url": "https://tasdogs.com/2026/11/29/dogs-australia-retrieving-field-trial-hall-of-fame-2026/",
-      "category": "Retrieving",
-      "region": "TAS",
-      "source": "Dogs Tasmania",
-      "color": "#c8632a",
-      "cancelled": false,
-      "breed_group": "Group 3 (Gundogs)",
-      "sources": [
-        "Dogs Tasmania"
-      ],
-      "status": "approved_not_open",
-      "status_label": "Approved (unverified)",
-      "verified": false,
-      "entry_url": "https://tasdogs.com/2026/11/29/dogs-australia-retrieving-field-trial-hall-of-fame-2026/",
-      "open_now": false,
-      "is_past": true,
-      "club": "Dogs Australia \u2013 Retrieving \ufffd..."
-    },
-    {
-      "title": "04/12/2026",
-      "start": "2026-12-04",
-      "end": "2026-12-04",
-      "location": "",
-      "url": "https://tasdogs.com/2026/12/04/breed-numbers-ulverstone-kennel-club-5-dec-2026/",
-      "category": "Conformation",
-      "region": "TAS",
-      "source": "Dogs Tasmania",
-      "color": "#c8632a",
-      "cancelled": false,
-      "sources": [
-        "Dogs Tasmania"
-      ],
-      "status": "approved_not_open",
-      "status_label": "Approved (unverified)",
-      "verified": false,
-      "entry_url": "https://tasdogs.com/2026/12/04/breed-numbers-ulverstone-kennel-club-5-dec-2026/",
-      "open_now": false,
-      "is_past": true,
-      "club": "04/12/2026"
-    },
-    {
-      "title": "Championship Shows - ACT Ladies & Canberra All Breeds Kennel Clubs",
-      "start": "2026-12-05",
-      "end": "2026-12-06",
-      "location": "Dogs ACT Canine Complex, Exhibition Park, Cnr Stirling Ave & Federal Highway, Mitchell, ACT., Canberra, ACT, Australia",
-      "url": "https://dogsact.org.au/event/championship-shows-act-ladies-canberra-all-breeds-kennel-clubs-2/",
-      "category": "Conformation",
-      "source": "Dogs ACT",
-      "cancelled": false,
-      "region": "ACT",
-      "color": "#1d6fb8",
-      "sources": [
-        "Dogs ACT"
-      ],
-      "status": "approved_not_open",
-      "status_label": "Approved (unverified)",
-      "verified": false,
-      "entry_url": null,
-      "open_now": false,
-      "is_past": true,
-      "club": "Dogs ACT Canine Complex, Exhibition Park, Cnr Stirling Ave & Federal Highway, Mitchell, ACT., Canberra, ACT, Australia"
-    },
-    {
-      "title": "Scent Work Trial - CSSC",
-      "start": "2026-12-17",
-      "end": "2026-12-17",
-      "location": "",
-      "url": "https://dogsact.org.au/event/scent-work-trial-cssc-7/",
-      "category": "Scent Work",
-      "source": "Dogs ACT",
-      "cancelled": false,
-      "region": "ACT",
-      "color": "#1d6fb8",
-      "sources": [
-        "Dogs ACT"
-      ],
-      "status": "approved_not_open",
-      "status_label": "Approved (unverified)",
-      "verified": false,
-      "entry_url": null,
-      "open_now": false,
-      "is_past": false,
-      "club": "Scent Work Trial - CSSC"
-    },
-    {
-      "title": "Scent Work Trial - Canberra Scent Sport Club",
-      "start": "2026-12-18",
-      "end": "2026-12-18",
-      "location": "",
-      "url": "https://dogsact.org.au/event/scent-work-trial-canberra-scent-sport-club-19/",
-      "category": "Scent Work",
-      "source": "Dogs ACT",
-      "cancelled": false,
-      "region": "ACT",
-      "color": "#1d6fb8",
-      "sources": [
-        "Dogs ACT"
-      ],
-      "status": "approved_not_open",
-      "status_label": "Approved (unverified)",
-      "verified": false,
-      "entry_url": null,
-      "open_now": false,
-      "is_past": false,
-      "club": "Scent Work Trial - Canberra Scent Sport Club"
     },
     {
       "title": "Precision Agility Academy \u2013 Agility Trial (Twilight) \u2013 Rally Obedience",
