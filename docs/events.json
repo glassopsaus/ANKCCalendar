@@ -1,7 +1,7 @@
 {
-  "generated": "2026-12-11T08:00:52+00:00",
+  "generated": "2026-12-12T08:05:45+00:00",
   "year": 2026,
-  "count": 2798,
+  "count": 2796,
   "sources": [
     {
       "name": "Dogs ACT",
@@ -42952,11 +42952,11 @@
       "verified": false,
       "entry_url": null,
       "open_now": false,
-      "is_past": false
+      "is_past": true
     },
     {
       "title": "Sprintdog Club \u2013 Sprint",
-      "club": "SprintDog Club of QLD Inc.",
+      "club": "Sprintdog Club of QLD Inc",
       "start": "2026-12-11",
       "end": "2026-12-12",
       "location": "Dogs QLD Showgrounds, 247 King Avenue, Durack, 4077, QLD",
@@ -42975,61 +42975,33 @@
       "verified": true,
       "closes": "2026-11-30",
       "entry_url": "https://www.showmanager.com.au/events/PublicEvents/Details/50193",
-      "schedule_url": "https://cdn.showmanager.com.au/public-files/events/50193/SprintdogClubofQLDInc_11-Dec-2026_SPRINT_50193_Schedule_20261021_CakjPrlxhU6r5b7O23JgGQ.pdf",
-      "catalogue_url": "https://cdn.showmanager.com.au/public-files/events/50193/SprintdogClubofQLDInc_11-Dec-2026_SPRINT_50193_Catalogue_NcPzOmCzlkWFXET5ANpyog.pdf",
+      "schedule_url": "https://cdn.showmanager.com.au/public-files/events/50194/SprintdogClubofQLDInc_12-Dec-2026_SPRINT_50194_Schedule_20261021_OURuKVdC1UetnZJqUkUukg.pdf",
       "address": "Dogs QLD Showgrounds, 247 King Avenue, Durack, 4077, QLD",
       "open_now": false,
-      "is_past": false
-    },
-    {
-      "title": "ACWA BBQ Fundraiser",
-      "start": "2026-12-12",
-      "end": "2026-12-12",
-      "location": "602 Warton Road, Southern River, WA, 6110",
-      "url": "https://www.topdogevents.com.au/trials/2360",
-      "category": "Admin",
-      "cancelled": false,
-      "region": "WA",
-      "color": "#16887a",
-      "closes": "2026-12-10",
-      "topdog_open": false,
-      "source": "Top Dog Events",
-      "sources": [
-        "Top Dog Events"
-      ],
-      "status": "closed",
-      "status_label": "Entries closed",
-      "verified": true,
-      "entry_url": "https://www.topdogevents.com.au/trials/2360",
-      "open_now": false,
       "is_past": false,
-      "club": "Agility Club of WA"
+      "catalogue_url": "https://cdn.showmanager.com.au/public-files/events/50193/SprintdogClubofQLDInc_11-Dec-2026_SPRINT_50193_Catalogue_NcPzOmCzlkWFXET5ANpyog.pdf"
     },
     {
-      "title": "ACWA Jumping Games Trial",
+      "title": "Agility Trial ACWA",
+      "club": "Agility Trial ACWA",
       "start": "2026-12-12",
       "end": "2026-12-12",
-      "location": "602 Warton Road, Southern River, WA, 6110",
-      "url": "https://www.topdogevents.com.au/trials/2262",
+      "location": "Western Australia",
+      "url": "https://dogswest.com/dogswest/Members-Yearly_Show_Date_Calendars.htm",
       "category": "Agility",
-      "cancelled": false,
       "region": "WA",
+      "source": "Dogs West (WA calendar)",
       "color": "#16887a",
-      "closes": "2026-12-09",
-      "topdog_open": false,
-      "source": "Top Dog Events",
+      "cancelled": false,
       "sources": [
-        "Top Dog Events",
         "Dogs West (WA calendar)"
       ],
-      "status": "closed",
-      "status_label": "Entries closed",
-      "verified": true,
-      "entry_url": "https://www.topdogevents.com.au/trials/2262",
+      "status": "approved_not_open",
+      "status_label": "Approved (unverified)",
+      "verified": false,
+      "entry_url": null,
       "open_now": false,
-      "is_past": false,
-      "catalogue_url": "https://www.topdogevents.com.au/trials/2262/catalogue/get",
-      "club": "Agility Club of WA"
+      "is_past": false
     },
     {
       "title": "Championship Show (All Breeds ) NSDC \u2013 Conformation",
@@ -43052,30 +43024,6 @@
       "entry_url": null,
       "open_now": false,
       "is_past": false
-    },
-    {
-      "title": "Hoopers Australia - Zen Dog Training",
-      "start": "2026-12-12",
-      "end": "2026-12-12",
-      "location": "15 Woollcott Ave, WEST SWAN 6055",
-      "url": "https://www.topdogevents.com.au/trials/2358",
-      "category": "Agility",
-      "cancelled": false,
-      "region": "WA",
-      "color": "#16887a",
-      "closes": "2026-12-10",
-      "topdog_open": false,
-      "source": "Top Dog Events",
-      "sources": [
-        "Top Dog Events"
-      ],
-      "status": "closed",
-      "status_label": "Entries closed",
-      "verified": true,
-      "entry_url": "https://www.topdogevents.com.au/trials/2358",
-      "open_now": false,
-      "is_past": false,
-      "club": "Zen Dog Training"
     },
     {
       "title": "Championship Show (All Breeds ) NSDC \u2013 Conformation",
@@ -43241,13 +43189,12 @@
         "Dogs Victoria (official calendar)",
         "Top Dog Events"
       ],
-      "topdog_open": true,
       "closes": "2026-12-12",
-      "status": "open",
-      "status_label": "Open (verified)",
+      "status": "closing_today",
+      "status_label": "Closing today",
       "verified": true,
       "entry_url": "https://www.topdogevents.com.au/trials/2367",
-      "open_now": true,
+      "open_now": false,
       "is_past": false,
       "schedule_url": "https://www.topdogevents.com.au/trials/2367/event_files/559/get",
       "classes": [
@@ -59315,8 +59262,8 @@
       "is_past": true
     },
     {
-      "title": "Northern Suburbs Dog Training Club Inc \u2013 Scent Work",
-      "club": "Northern Suburbs Dog Training Club Inc",
+      "title": "December Double Ultimate Evening Trial \u2013 Scent Work",
+      "club": "December Double Ultimate Evening Trial",
       "start": "2026-12-11",
       "end": "2026-12-11",
       "location": "",
@@ -59334,14 +59281,12 @@
       "verified": true,
       "closes": "2026-12-04",
       "entry_url": "https://www.showmanager.com.au/events/PublicEvents/Details/50340",
-      "schedule_url": "https://cdn.showmanager.com.au/public-files/events/50340/DecemberDoubleUltimateEveningTrial_11-Dec-2026_SW_50340_Schedule_20261031_LakTk4IreE-aTgk4ZuJamQ.pdf",
-      "catalogue_url": "https://cdn.showmanager.com.au/public-files/events/50340/DecemberDoubleUltimateEveningTrial_11-Dec-2026_SW_50340_Catalogue_zJey18t0s0qU14VPwZJVjg.pdf",
-      "classes": [
-        "Ultimate"
-      ],
+      "schedule_url": null,
+      "catalogue_url": null,
+      "classes": null,
       "address": null,
       "open_now": false,
-      "is_past": false
+      "is_past": true
     },
     {
       "title": "Collie Club of Victoria Inc. \u2013 Obedience",
@@ -59358,8 +59303,8 @@
       ],
       "color": "#3aa657",
       "cancelled": false,
-      "status": "open",
-      "status_label": "Open (verified)",
+      "status": "closing_today",
+      "status_label": "Closing today",
       "verified": true,
       "closes": "2026-12-12",
       "entry_url": "https://www.showmanager.com.au/events/PublicEvents/Details/50274",
@@ -59385,8 +59330,8 @@
       ],
       "color": "#3aa657",
       "cancelled": false,
-      "status": "open",
-      "status_label": "Open (verified)",
+      "status": "closing_today",
+      "status_label": "Closing today",
       "verified": true,
       "closes": "2026-12-12",
       "entry_url": "https://www.showmanager.com.au/events/PublicEvents/Details/50275",

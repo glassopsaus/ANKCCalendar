@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-11T08:08:50+00:00",
+  "generated": "2026-12-12T08:13:49+00:00",
   "year": 2027,
   "count": 1844,
   "sources": [
@@ -2700,6 +2700,30 @@
       "is_past": false
     },
     {
+      "title": "Dances with Dogs Advisory committee - Tricks and DWD National 2027 fundraiser",
+      "start": "2027-02-14",
+      "end": "2027-04-19",
+      "location": "920 Old Port Wakefield Road, Virginia, SA, Australia, South Australia",
+      "url": "https://www.topdogevents.com.au/trials/2399",
+      "category": "Admin",
+      "cancelled": false,
+      "region": "SA",
+      "color": "#c9a227",
+      "closes": "2027-02-14",
+      "topdog_open": true,
+      "source": "Top Dog Events",
+      "sources": [
+        "Top Dog Events"
+      ],
+      "status": "open",
+      "status_label": "Open (verified)",
+      "verified": true,
+      "entry_url": "https://www.topdogevents.com.au/trials/2399",
+      "open_now": true,
+      "is_past": false,
+      "club": "Dances with Dogs Advisory Committee - South Australia"
+    },
+    {
       "title": "Lyndhurst Canine Country Club Inc",
       "start": "2027-02-14",
       "end": "2027-02-14",
@@ -2720,30 +2744,6 @@
       "open_now": false,
       "is_past": false,
       "club": "Lyndhurst Canine Country Club Inc"
-    },
-    {
-      "title": "The Bobby Dances with dogs & tricks scholarship raffle",
-      "start": "2027-02-14",
-      "end": "2027-02-14",
-      "location": "920 Old Port Wakefield Road, Virginia, SA, Australia, South Australia",
-      "url": "https://www.topdogevents.com.au/trials/2374",
-      "category": "Admin",
-      "cancelled": false,
-      "region": "SA",
-      "color": "#c9a227",
-      "closes": "2027-02-14",
-      "topdog_open": true,
-      "source": "Top Dog Events",
-      "sources": [
-        "Top Dog Events"
-      ],
-      "status": "open",
-      "status_label": "Open (verified)",
-      "verified": true,
-      "entry_url": "https://www.topdogevents.com.au/trials/2374",
-      "open_now": true,
-      "is_past": false,
-      "club": "Dances with Dogs Advisory Committee - South Australia"
     },
     {
       "title": "Trick Dog Tests Albany All Breeds DC",
@@ -3291,25 +3291,27 @@
       "club": "Ballaarat Dog Obedience Club Vic Inc"
     },
     {
-      "title": "Cessnock Dog Club \u2013 Obedience",
+      "title": "Cessnock Dog Club Obedience & Rally Trial",
       "start": "2027-02-27",
       "end": "2027-02-27",
-      "location": "",
-      "url": "https://www.dogsnsw.org.au/events/show-and-trials-guide/",
+      "location": "Cessnock Dog Club",
+      "url": "https://www.topdogevents.com.au/trials/2396",
       "category": "Obedience",
-      "region": "NSW",
-      "source": "Dogs NSW",
-      "color": "#7a3ea6",
       "cancelled": false,
-      "provider": null,
+      "region": "NSW",
+      "color": "#7a3ea6",
+      "closes": "2027-02-22",
+      "topdog_open": true,
+      "source": "Top Dog Events",
       "sources": [
+        "Top Dog Events",
         "Dogs NSW"
       ],
-      "status": "approved_not_open",
-      "status_label": "Approved (unverified)",
-      "verified": false,
-      "entry_url": null,
-      "open_now": false,
+      "status": "open",
+      "status_label": "Open (verified)",
+      "verified": true,
+      "entry_url": "https://www.topdogevents.com.au/trials/2396",
+      "open_now": true,
       "is_past": false,
       "club": "Cessnock Dog Club"
     },
@@ -3848,7 +3850,7 @@
       "title": "Geelong Obedience Dog Club",
       "start": "2027-03-06",
       "end": "2027-03-07",
-      "location": "Victoria",
+      "location": "Belmont Common.  47 - 57 Gundog Lane, Breakwater.  3219",
       "url": "https://dogsvictoria.org.au/events/shows-and-trials-calendar/",
       "category": "Obedience",
       "region": "VIC",
@@ -3856,14 +3858,18 @@
       "color": "#3aa657",
       "cancelled": false,
       "sources": [
-        "Dogs Victoria (official calendar)"
+        "Dogs Victoria (official calendar)",
+        "Top Dog Events"
       ],
-      "status": "approved_not_open",
-      "status_label": "Approved (unverified)",
-      "verified": false,
-      "entry_url": null,
-      "open_now": false,
+      "topdog_open": true,
+      "closes": "2027-02-26",
+      "status": "open",
+      "status_label": "Open (verified)",
+      "verified": true,
+      "entry_url": "https://www.topdogevents.com.au/trials/2397",
+      "open_now": true,
       "is_past": false,
+      "schedule_url": "https://www.topdogevents.com.au/trials/2397/schedule/get",
       "club": "Geelong Obedience Dog Club"
     },
     {
