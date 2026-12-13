@@ -1,7 +1,7 @@
 {
-  "generated": "2026-12-12T08:13:49+00:00",
+  "generated": "2026-12-13T06:29:26+00:00",
   "year": 2027,
-  "count": 1844,
+  "count": 1845,
   "sources": [
     {
       "name": "Dogs ACT",
@@ -40548,6 +40548,33 @@
       "classes": null,
       "address": "Bill Spilstead Complex, Luddenham Rd, Orchard Hills, 2748, NSW",
       "open_now": true,
+      "is_past": false
+    },
+    {
+      "title": "Gordon Setter Club of NSW Inc \u2013 Sprint",
+      "club": "Gordon Setter Club of NSW Inc",
+      "start": "2027-03-29",
+      "end": "2027-03-29",
+      "location": "Orchard Hills, 44 Luddenham Rd, Orchard Hills, 2759, NSW",
+      "url": "https://www.showmanager.com.au/events/PublicEvents/Details/50551",
+      "category": "Sprint",
+      "region": "NSW",
+      "source": "Show Manager",
+      "sources": [
+        "Show Manager"
+      ],
+      "color": "#7a3ea6",
+      "cancelled": false,
+      "status": "closed",
+      "status_label": "Entries closed",
+      "verified": true,
+      "closes": "2027-02-28",
+      "entry_url": "https://www.showmanager.com.au/events/PublicEvents/Details/50551",
+      "schedule_url": "https://cdn.showmanager.com.au/public-files/events/50551/GordonSetterClubofNSWSprintDogTMTrial_29-Mar-2027_SPRINT_50551_Schedule_20261213_Wsw80YNW4E6RkpmT0jbhNw.pdf",
+      "catalogue_url": null,
+      "classes": null,
+      "address": "Orchard Hills, 44 Luddenham Rd, Orchard Hills, 2759, NSW",
+      "open_now": false,
       "is_past": false
     },
     {
