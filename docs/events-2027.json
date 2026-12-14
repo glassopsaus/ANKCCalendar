@@ -1,7 +1,7 @@
 {
-  "generated": "2026-12-13T06:29:26+00:00",
+  "generated": "2026-12-14T06:15:33+00:00",
   "year": 2027,
-  "count": 1845,
+  "count": 1851,
   "sources": [
     {
       "name": "Dogs ACT",
@@ -336,7 +336,7 @@
     },
     {
       "title": "Sprintdog Club \u2013 Sprint",
-      "club": "SprintDog Club of QLD Inc.",
+      "club": "SprintDog\u2122 Title Sashes (DogsQLD SprintDog\u2122 Subcommittee)",
       "start": "2027-01-06",
       "end": "2027-01-07",
       "location": "Dogs QLD Showgrounds, 247 King Avenue, Durack, 4077, QLD",
@@ -353,7 +353,7 @@
       "status": "open",
       "status_label": "Open (verified)",
       "verified": true,
-      "closes": "2027-12-20",
+      "closes": "2027-01-02",
       "entry_url": "https://www.showmanager.com.au/events/PublicEvents/Details/50386",
       "schedule_url": "https://cdn.showmanager.com.au/public-files/events/50386/SprintDogClubofQLDInc_06-Jan-2027_SPRINT_50386_Schedule_20261105_DHmZj1XELEGwGMRT02H0Xg.pdf",
       "address": "Dogs QLD Showgrounds, 247 King Avenue, Durack, 4077, QLD",
@@ -1945,10 +1945,10 @@
     },
     {
       "title": "Logan \u2013 Agility",
-      "club": "Logan",
+      "club": "LOGAN ALL BREEDS DOG OBEDIENCE CLUB INC.",
       "start": "2027-02-06",
       "end": "2027-02-06",
-      "location": "Queensland",
+      "location": "Gould Adams Park, Kingston Road, Kingston, Kingston Road, Kingston, 4114, QLD",
       "url": "https://dogsqueensland.org.au/events/showtrial-dates/",
       "category": "Agility",
       "region": "QLD",
@@ -1956,21 +1956,25 @@
       "color": "#c0392b",
       "cancelled": false,
       "sources": [
-        "Dogs Queensland (trial calendar)"
+        "Dogs Queensland (trial calendar)",
+        "Show Manager"
       ],
-      "status": "approved_not_open",
-      "status_label": "Approved (unverified)",
-      "verified": false,
-      "entry_url": null,
-      "open_now": false,
+      "status": "open",
+      "status_label": "Open (verified)",
+      "verified": true,
+      "closes": "2027-02-01",
+      "entry_url": "https://www.showmanager.com.au/events/PublicEvents/Details/50596",
+      "schedule_url": "https://cdn.showmanager.com.au/public-files/events/50596/LOGANALLBREEDSDOGOBEDIENCECLUBINC_06-Feb-2027_AG_50596_Schedule_20261211_xs2CPkU18UGHPtgLC3HpHQ.pdf",
+      "address": "Gould Adams Park, Kingston Road, Kingston, Kingston Road, Kingston, 4114, QLD",
+      "open_now": true,
       "is_past": false
     },
     {
       "title": "Logan \u2013 Obedience",
-      "club": "Logan",
+      "club": "LOGAN ALL BREEDS DOG OBEDIENCE CLUB INC.",
       "start": "2027-02-06",
       "end": "2027-02-06",
-      "location": "Queensland",
+      "location": "Gould Adams Park, Kingston Road, Kingston, Kingston Road, Kingston, 4114, QLD",
       "url": "https://dogsqueensland.org.au/events/showtrial-dates/",
       "category": "Obedience",
       "region": "QLD",
@@ -1978,13 +1982,17 @@
       "color": "#c0392b",
       "cancelled": false,
       "sources": [
-        "Dogs Queensland (trial calendar)"
+        "Dogs Queensland (trial calendar)",
+        "Show Manager"
       ],
-      "status": "approved_not_open",
-      "status_label": "Approved (unverified)",
-      "verified": false,
-      "entry_url": null,
-      "open_now": false,
+      "status": "open",
+      "status_label": "Open (verified)",
+      "verified": true,
+      "closes": "2027-02-01",
+      "entry_url": "https://www.showmanager.com.au/events/PublicEvents/Details/50597",
+      "schedule_url": "https://cdn.showmanager.com.au/public-files/events/50597/LOGANALLBREEDSDOGOBEDIENCECLUBINC_06-Feb-2027_OB_50597_Schedule_20261211_FT1Lx6SmMU-3OhnKgTEoSQ.pdf",
+      "address": "Gould Adams Park, Kingston Road, Kingston, Kingston Road, Kingston, 4114, QLD",
+      "open_now": true,
       "is_past": false
     },
     {
@@ -3087,6 +3095,30 @@
       "is_past": false
     },
     {
+      "title": "TFPDC Sprint Dog Trial",
+      "start": "2027-02-20",
+      "end": "2027-02-20",
+      "location": "Tassie Flying Paws Dog Club Inc",
+      "url": "https://www.topdogevents.com.au/trials/2384",
+      "category": "Sprint",
+      "cancelled": false,
+      "region": "TAS",
+      "color": "#c8632a",
+      "closes": "2027-02-06",
+      "topdog_open": true,
+      "source": "Top Dog Events",
+      "sources": [
+        "Top Dog Events"
+      ],
+      "status": "open",
+      "status_label": "Open (verified)",
+      "verified": true,
+      "entry_url": "https://www.topdogevents.com.au/trials/2384",
+      "open_now": true,
+      "is_past": false,
+      "club": "Tassie Flying Paws Dog Club Inc"
+    },
+    {
       "title": "Canine Amenities",
       "start": "2027-02-21",
       "end": "2027-02-21",
@@ -3154,6 +3186,30 @@
       "open_now": false,
       "is_past": false,
       "club": "Northern Suburbs Dog Training Club Inc"
+    },
+    {
+      "title": "TFPDC Sprint Dog Trial",
+      "start": "2027-02-21",
+      "end": "2027-02-21",
+      "location": "Tassie Flying Paws Dog Club Inc",
+      "url": "https://www.topdogevents.com.au/trials/2385",
+      "category": "Sprint",
+      "cancelled": false,
+      "region": "TAS",
+      "color": "#c8632a",
+      "closes": "2027-02-06",
+      "topdog_open": true,
+      "source": "Top Dog Events",
+      "sources": [
+        "Top Dog Events"
+      ],
+      "status": "open",
+      "status_label": "Open (verified)",
+      "verified": true,
+      "entry_url": "https://www.topdogevents.com.au/trials/2385",
+      "open_now": true,
+      "is_past": false,
+      "club": "Tassie Flying Paws Dog Club Inc"
     },
     {
       "title": "Caboolture \u2013 Scent Work",
@@ -3546,26 +3602,29 @@
       "club": "Berwick Agrictlural"
     },
     {
-      "title": "Dwd Subcommittee \u2013 Trick Dog",
-      "club": "Dwd Subcommittee",
+      "title": "Double Trick Dog Test",
       "start": "2027-02-28",
       "end": "2027-02-28",
-      "location": "Queensland",
-      "url": "https://dogsqueensland.org.au/events/showtrial-dates/",
+      "location": "Caboolture Sports Dog Club, 36 Devine Court, Morayfield",
+      "url": "https://readyentries.com/view-event-group/1797210556342x554855989919350800",
       "category": "Trick Dog",
       "region": "QLD",
-      "source": "Dogs Queensland (trial calendar)",
-      "color": "#c0392b",
       "cancelled": false,
+      "color": "#c0392b",
+      "entry_url": "https://readyentries.com/view-event-group/1797210556342x554855989919350800",
+      "closes": "2027-02-14",
+      "status": "open",
+      "ep_status": "open",
+      "source": "Ready Entries",
       "sources": [
+        "Ready Entries",
         "Dogs Queensland (trial calendar)"
       ],
-      "status": "approved_not_open",
-      "status_label": "Approved (unverified)",
-      "verified": false,
-      "entry_url": null,
-      "open_now": false,
-      "is_past": false
+      "status_label": "Open (verified)",
+      "verified": true,
+      "open_now": true,
+      "is_past": false,
+      "club": "Double Trick Dog Test"
     },
     {
       "title": "Samoyed Club of Vic Inc",
@@ -4622,6 +4681,55 @@
       "open_now": false,
       "is_past": false,
       "club": "Liverpool & District All Breeds Kennel Club \u2013 Conformation"
+    },
+    {
+      "title": "March DWD Competition + Rookies",
+      "start": "2027-03-13",
+      "end": "2027-03-13",
+      "location": "247 King Avenue, Durack",
+      "url": "https://readyentries.com/view-event-group/1797215838945x217843675790049300",
+      "category": "Dances with Dogs",
+      "region": "QLD",
+      "cancelled": false,
+      "color": "#c0392b",
+      "entry_url": "https://readyentries.com/view-event-group/1797215838945x217843675790049300",
+      "closes": "2027-02-27",
+      "status": "open",
+      "ep_status": "open",
+      "source": "Ready Entries",
+      "sources": [
+        "Ready Entries"
+      ],
+      "status_label": "Open (verified)",
+      "verified": true,
+      "open_now": true,
+      "is_past": false,
+      "club": "March DWD Competition + Rookies"
+    },
+    {
+      "title": "March Double Rally Trial",
+      "start": "2027-03-13",
+      "end": "2027-03-13",
+      "location": "ACT CDC Grounds, Narrabundah Lane, Symonston",
+      "url": "https://readyentries.com/view-event-group/1797207818788x660914843023048700",
+      "category": "Rally Obedience",
+      "region": "ACT",
+      "cancelled": false,
+      "color": "#1d6fb8",
+      "entry_url": "https://readyentries.com/view-event-group/1797207818788x660914843023048700",
+      "closes": "2027-03-07",
+      "status": "open",
+      "ep_status": "open",
+      "source": "Ready Entries",
+      "sources": [
+        "Ready Entries",
+        "Dogs ACT"
+      ],
+      "status_label": "Open (verified)",
+      "verified": true,
+      "open_now": true,
+      "is_past": false,
+      "club": "ACT CDC Grounds, Narrabundah Lane, Symonston"
     },
     {
       "title": "Northern Suburbs Dog Training Club Inc \u2013 Retrieving",
@@ -20805,6 +20913,31 @@
       "club": "Hills Dog Club Inc"
     },
     {
+      "title": "July Double Rally Trial",
+      "start": "2027-07-03",
+      "end": "2027-07-03",
+      "location": "ACT CDC Grounds, Narrabundah Lane, Symonston",
+      "url": "https://readyentries.com/view-event-group/1797208044483x883983789010714600",
+      "category": "Rally Obedience",
+      "region": "ACT",
+      "cancelled": false,
+      "color": "#1d6fb8",
+      "entry_url": "https://readyentries.com/view-event-group/1797208044483x883983789010714600",
+      "closes": "2027-06-27",
+      "status": "open",
+      "ep_status": "open",
+      "source": "Ready Entries",
+      "sources": [
+        "Ready Entries",
+        "Dogs ACT"
+      ],
+      "status_label": "Open (verified)",
+      "verified": true,
+      "open_now": true,
+      "is_past": false,
+      "club": "ACT CDC Grounds, Narrabundah Lane, Symonston"
+    },
+    {
       "title": "Kempsey & Macleay Valley Kennel Club \u2013 Conformation",
       "start": "2027-07-03",
       "end": "2027-07-04",
@@ -35234,6 +35367,31 @@
       "is_past": false
     },
     {
+      "title": "Oct Double Rally Trial",
+      "start": "2027-10-09",
+      "end": "2027-10-09",
+      "location": "ACT CDC Grounds, Narrabundah Lane, Symonston",
+      "url": "https://readyentries.com/view-event-group/1797208617843x173424346066583550",
+      "category": "Rally Obedience",
+      "region": "ACT",
+      "cancelled": false,
+      "color": "#1d6fb8",
+      "entry_url": "https://readyentries.com/view-event-group/1797208617843x173424346066583550",
+      "closes": "2027-10-03",
+      "status": "open",
+      "ep_status": "open",
+      "source": "Ready Entries",
+      "sources": [
+        "Ready Entries",
+        "Dogs ACT"
+      ],
+      "status_label": "Open (verified)",
+      "verified": true,
+      "open_now": true,
+      "is_past": false,
+      "club": "ACT CDC Grounds, Narrabundah Lane, Symonston"
+    },
+    {
       "title": "Saluki Club of Vic LURE COURSE",
       "start": "2027-10-09",
       "end": "2027-10-10",
@@ -40308,6 +40466,60 @@
       "is_past": false
     },
     {
+      "title": "German Shorthaired Pointer Club Vic Inc \u2013 Retrieving",
+      "club": "German Shorthaired Pointer Club Vic Inc",
+      "start": "2027-01-23",
+      "end": "2027-01-23",
+      "location": "",
+      "url": "https://www.showmanager.com.au/events/PublicEvents/Details/50628",
+      "category": "Retrieving",
+      "region": "VIC",
+      "source": "Show Manager",
+      "sources": [
+        "Show Manager"
+      ],
+      "color": "#3aa657",
+      "cancelled": false,
+      "status": "open",
+      "status_label": "Open (verified)",
+      "verified": true,
+      "closes": "2027-01-18",
+      "entry_url": "https://www.showmanager.com.au/events/PublicEvents/Details/50628",
+      "schedule_url": "https://cdn.showmanager.com.au/public-files/events/50628/GermanShorthairedPointerClubVicIncJanuaryretrievingtrial_23-Jan-2027_RETRIEVE_50628_Schedule_20261213_uHXuep17FUG4Pl1eY662eQ.pdf",
+      "catalogue_url": null,
+      "classes": null,
+      "address": null,
+      "open_now": true,
+      "is_past": false
+    },
+    {
+      "title": "German Shorthaired Pointer Club Vic Inc \u2013 Retrieving",
+      "club": "German Shorthaired Pointer Club Vic Inc",
+      "start": "2027-01-24",
+      "end": "2027-01-24",
+      "location": "",
+      "url": "https://www.showmanager.com.au/events/PublicEvents/Details/50629",
+      "category": "Retrieving",
+      "region": "VIC",
+      "source": "Show Manager",
+      "sources": [
+        "Show Manager"
+      ],
+      "color": "#3aa657",
+      "cancelled": false,
+      "status": "open",
+      "status_label": "Open (verified)",
+      "verified": true,
+      "closes": "2027-01-18",
+      "entry_url": "https://www.showmanager.com.au/events/PublicEvents/Details/50629",
+      "schedule_url": "https://cdn.showmanager.com.au/public-files/events/50628/GermanShorthairedPointerClubVicIncJanuaryretrievingtrial_23-Jan-2027_RETRIEVE_50628_Schedule_20261213_uHXuep17FUG4Pl1eY662eQ.pdf",
+      "catalogue_url": null,
+      "classes": null,
+      "address": null,
+      "open_now": true,
+      "is_past": false
+    },
+    {
       "title": "Field Spaniel Club of NSW \u2013 Sprint",
       "club": "Field Spaniel Club of NSW",
       "start": "2027-01-29",
@@ -40385,6 +40597,33 @@
       "catalogue_url": null,
       "classes": null,
       "address": "Bill Spilstead Complex, Luddenham Rd, Orchard Hills, 2748, NSW",
+      "open_now": true,
+      "is_past": false
+    },
+    {
+      "title": "German Shorthaired Pointer Club Vic Inc \u2013 Retrieving",
+      "club": "German Shorthaired Pointer Club Vic Inc",
+      "start": "2027-02-13",
+      "end": "2027-02-13",
+      "location": "",
+      "url": "https://www.showmanager.com.au/events/PublicEvents/Details/50630",
+      "category": "Retrieving",
+      "region": "VIC",
+      "source": "Show Manager",
+      "sources": [
+        "Show Manager"
+      ],
+      "color": "#3aa657",
+      "cancelled": false,
+      "status": "open",
+      "status_label": "Open (verified)",
+      "verified": true,
+      "closes": "2027-02-08",
+      "entry_url": "https://www.showmanager.com.au/events/PublicEvents/Details/50630",
+      "schedule_url": "https://cdn.showmanager.com.au/public-files/events/50630/GermanShorthairedPointerClubVicIncFebruaryretrievingtrial_13-Feb-2027_RETRIEVE_50630_Schedule_20261213_Scqs8hMlskGzjHUvbNI5Cw.pdf",
+      "catalogue_url": null,
+      "classes": null,
+      "address": null,
       "open_now": true,
       "is_past": false
     },
@@ -40565,8 +40804,8 @@
       ],
       "color": "#7a3ea6",
       "cancelled": false,
-      "status": "closed",
-      "status_label": "Entries closed",
+      "status": "open",
+      "status_label": "Open (verified)",
       "verified": true,
       "closes": "2027-02-28",
       "entry_url": "https://www.showmanager.com.au/events/PublicEvents/Details/50551",
@@ -40574,7 +40813,7 @@
       "catalogue_url": null,
       "classes": null,
       "address": "Orchard Hills, 44 Luddenham Rd, Orchard Hills, 2759, NSW",
-      "open_now": false,
+      "open_now": true,
       "is_past": false
     },
     {
@@ -40752,28 +40991,6 @@
       "open_now": false,
       "is_past": false,
       "club": "Championship Shows \u2013 Dogs ACT"
-    },
-    {
-      "title": "Rally Trial (Double Evening) \u2013 ACTCDC",
-      "start": "2027-03-13",
-      "end": "2027-03-13",
-      "location": "",
-      "url": "https://dogsact.org.au/event/rally-trial-double-evening-actcdc-4/",
-      "category": "Rally Obedience",
-      "source": "Dogs ACT",
-      "cancelled": false,
-      "region": "ACT",
-      "color": "#1d6fb8",
-      "sources": [
-        "Dogs ACT"
-      ],
-      "status": "approved_not_open",
-      "status_label": "Approved (unverified)",
-      "verified": false,
-      "entry_url": null,
-      "open_now": false,
-      "is_past": false,
-      "club": "Rally Trial (Double Evening) \u2013 ACTCDC"
     },
     {
       "title": "Rally Trial (Double) \u2013 BDOC",
@@ -41236,28 +41453,6 @@
       "open_now": false,
       "is_past": false,
       "club": "2027 National Obedience and National Rally Trials"
-    },
-    {
-      "title": "Rally Trial (Double Day Trial) \u2013 ACTCDC",
-      "start": "2027-07-03",
-      "end": "2027-07-03",
-      "location": "",
-      "url": "https://dogsact.org.au/event/rally-trial-double-day-trial-actcdc-2/",
-      "category": "Rally Obedience",
-      "source": "Dogs ACT",
-      "cancelled": false,
-      "region": "ACT",
-      "color": "#1d6fb8",
-      "sources": [
-        "Dogs ACT"
-      ],
-      "status": "approved_not_open",
-      "status_label": "Approved (unverified)",
-      "verified": false,
-      "entry_url": null,
-      "open_now": false,
-      "is_past": false,
-      "club": "Rally Trial (Double Day Trial) \u2013 ACTCDC"
     },
     {
       "title": "Scent Work Trial \u2013 BDOC",
@@ -41764,28 +41959,6 @@
       "open_now": false,
       "is_past": false,
       "club": "Scent Work Trial (Evening) \u2013 ACTCDC"
-    },
-    {
-      "title": "Rally Trial (Double Day Trial) \u2013 ACTCDC",
-      "start": "2027-10-09",
-      "end": "2027-10-09",
-      "location": "",
-      "url": "https://dogsact.org.au/event/rally-trial-double-day-trial-actcdc-3/",
-      "category": "Rally Obedience",
-      "source": "Dogs ACT",
-      "cancelled": false,
-      "region": "ACT",
-      "color": "#1d6fb8",
-      "sources": [
-        "Dogs ACT"
-      ],
-      "status": "approved_not_open",
-      "status_label": "Approved (unverified)",
-      "verified": false,
-      "entry_url": null,
-      "open_now": false,
-      "is_past": false,
-      "club": "Rally Trial (Double Day Trial) \u2013 ACTCDC"
     },
     {
       "title": "Rally Trial (Double) \u2013 BDOC",
