@@ -1,7 +1,7 @@
 {
-  "generated": "2026-12-15T12:29:23+00:00",
+  "generated": "2026-12-16T07:42:01+00:00",
   "year": 2026,
-  "count": 2812,
+  "count": 2810,
   "sources": [
     {
       "name": "Dogs ACT",
@@ -41224,7 +41224,7 @@
       "is_past": true
     },
     {
-      "title": "Western Districts Kennel Club",
+      "title": "Western Districts Kennel Club AM",
       "start": "2026-11-22",
       "end": "2026-11-22",
       "location": "Victoria",
@@ -41243,7 +41243,7 @@
       "entry_url": null,
       "open_now": false,
       "is_past": true,
-      "club": "Western Districts Kennel Club"
+      "club": "Western Districts Kennel Club AM"
     },
     {
       "title": "Stellar Dogs Training & Education - Summer Scentwork Courses (Nov-Dec)",
@@ -41956,30 +41956,6 @@
       "club": "Dogs ACT Canine Complex, Exhibition Park, Cnr Stirling Ave & Federal Highway, Mitchell, ACT., Canberra, ACT, Australia"
     },
     {
-      "title": "Dobermann Club of Vic",
-      "start": "2026-12-05",
-      "end": "2026-12-05",
-      "location": "Victoria",
-      "url": "https://dogsvictoria.org.au/events/shows-and-trials-calendar/",
-      "category": "Conformation",
-      "region": "VIC",
-      "source": "Dogs Victoria (official calendar)",
-      "color": "#3aa657",
-      "cancelled": false,
-      "breed_group": "Group 6 (Utility)",
-      "breed": "dobermann",
-      "sources": [
-        "Dogs Victoria (official calendar)"
-      ],
-      "status": "approved_not_open",
-      "status_label": "Approved (unverified)",
-      "verified": false,
-      "entry_url": null,
-      "open_now": false,
-      "is_past": true,
-      "club": "Dobermann Club of Vic"
-    },
-    {
       "title": "Hawkesbury Dog Agility Club December Trial 2026",
       "start": "2026-12-05",
       "end": "2026-12-05",
@@ -42508,21 +42484,25 @@
       "club": "Scent Work Trial - Canberra Scent Sport Club"
     },
     {
-      "title": "K9 Scent Club Inc",
+      "title": "Mock Trial Excellent and Masters Mock",
       "start": "2026-12-19",
       "end": "2026-12-19",
       "location": "122 Westernport Hwy, Lang Lang",
-      "url": "https://dogsvictoria.org.au/events/shows-and-trials-calendar/",
+      "url": "https://www.topdogevents.com.au/trials/2367",
       "category": "Scent Work",
-      "region": "VIC",
-      "source": "Dogs Victoria (official calendar)",
-      "color": "#3aa657",
       "cancelled": false,
+      "region": "VIC",
+      "color": "#3aa657",
+      "closes": "2026-12-12",
+      "topdog_open": false,
+      "source": "Top Dog Events",
       "sources": [
-        "Dogs Victoria (official calendar)",
         "Top Dog Events"
       ],
-      "closes": "2026-12-12",
+      "classes": [
+        "Excellent",
+        "Masters"
+      ],
       "status": "closed",
       "status_label": "Entries closed",
       "verified": true,
@@ -42531,10 +42511,6 @@
       "is_past": false,
       "schedule_url": "https://www.topdogevents.com.au/trials/2367/event_files/559/get",
       "catalogue_url": "https://www.topdogevents.com.au/trials/2367/catalogue/get",
-      "classes": [
-        "Excellent",
-        "Masters"
-      ],
       "club": "K9 Scent Club Inc"
     },
     {
@@ -42560,28 +42536,6 @@
       "open_now": true,
       "is_past": false,
       "club": "Wigglebutts Boarding Training and Agility"
-    },
-    {
-      "title": "Sovereign City Kennel Club Inc",
-      "start": "2026-12-20",
-      "end": "2026-12-20",
-      "location": "Victoria",
-      "url": "https://dogsvictoria.org.au/events/shows-and-trials-calendar/",
-      "category": "Conformation",
-      "region": "VIC",
-      "source": "Dogs Victoria (official calendar)",
-      "color": "#3aa657",
-      "cancelled": false,
-      "sources": [
-        "Dogs Victoria (official calendar)"
-      ],
-      "status": "approved_not_open",
-      "status_label": "Approved (unverified)",
-      "verified": false,
-      "entry_url": null,
-      "open_now": false,
-      "is_past": false,
-      "club": "Sovereign City Kennel Club Inc"
     },
     {
       "title": "The Pointer Club of South Australia Inc - Twilight SprintDog Trials - DECEMBER 2026",
@@ -43410,16 +43364,15 @@
       "region": "VIC",
       "source": "Dogs Victoria (Vic Dog Trials)",
       "sources": [
-        "Dogs Victoria (Vic Dog Trials)",
-        "Show Manager"
+        "Dogs Victoria (Vic Dog Trials)"
       ],
       "color": "#3aa657",
       "cancelled": false,
       "status": "closed",
       "status_label": "Entries closed",
-      "verified": true,
+      "verified": false,
       "closes": "2026-10-30",
-      "entry_url": "https://www.showmanager.com.au/events/PublicEvents/Details/49769",
+      "entry_url": null,
       "schedule_url": "https://vicdog.com/wp-content/uploads/2026/10/20261107-Bairnsdale-Obedience-Rally-Schedule.pdf",
       "catalogue_url": "https://vicdog.com/wp-content/uploads/2026/11/20261107-Bairnsdale-Obedience-Rally-Catalogue.pdf",
       "classes": null,
@@ -43492,16 +43445,15 @@
       "region": "VIC",
       "source": "Dogs Victoria (Vic Dog Trials)",
       "sources": [
-        "Dogs Victoria (Vic Dog Trials)",
-        "Show Manager"
+        "Dogs Victoria (Vic Dog Trials)"
       ],
       "color": "#3aa657",
       "cancelled": false,
       "status": "closed",
       "status_label": "Entries closed",
-      "verified": true,
+      "verified": false,
       "closes": "2026-10-03",
-      "entry_url": "https://www.showmanager.com.au/events/PublicEvents/Details/49268",
+      "entry_url": null,
       "schedule_url": "https://vicdog.com/wp-content/uploads/2026/08/20261010-Golden-Retriever-RTG3-Obedience-Rally-Schedule.pdf",
       "catalogue_url": "https://vicdog.com/wp-content/uploads/2026/10/20261010-East-Gippsland-Agility-Catalogue.pdf",
       "classes": null,

@@ -1,7 +1,7 @@
 {
-  "generated": "2026-12-15T12:36:36+00:00",
+  "generated": "2026-12-16T07:48:46+00:00",
   "year": 2027,
-  "count": 1851,
+  "count": 1852,
   "sources": [
     {
       "name": "Dogs ACT",
@@ -2229,6 +2229,30 @@
       "club": "Sapphire Coast Kennel & Obedience Club"
     },
     {
+      "title": "Australian Kelpie Club of Victoria",
+      "start": "2027-02-12",
+      "end": "2027-02-12",
+      "location": "Victoria",
+      "url": "https://dogsvictoria.org.au/events/shows-and-trials-calendar/",
+      "category": "Conformation",
+      "region": "VIC",
+      "source": "Dogs Victoria (official calendar)",
+      "color": "#3aa657",
+      "cancelled": false,
+      "breed_group": "Group 5 (Working Dogs)",
+      "breed": "kelpie",
+      "sources": [
+        "Dogs Victoria (official calendar)"
+      ],
+      "status": "approved_not_open",
+      "status_label": "Approved (unverified)",
+      "verified": false,
+      "entry_url": null,
+      "open_now": false,
+      "is_past": false,
+      "club": "Australian Kelpie Club of Victoria"
+    },
+    {
       "title": "DOGS NSW Scent Work Working Party \u2013 Scent Work",
       "start": "2027-02-12",
       "end": "2027-02-12",
@@ -2364,7 +2388,7 @@
       "is_past": false
     },
     {
-      "title": "American Cocker Spaniel Club of Victoria Inc - 10am",
+      "title": "American Cocker Spaniel Club of Victoria Inc - 9am",
       "start": "2027-02-13",
       "end": "2027-02-13",
       "location": "Victoria",
@@ -2385,7 +2409,7 @@
       "entry_url": null,
       "open_now": false,
       "is_past": false,
-      "club": "American Cocker Spaniel Club of Victoria Inc - 10am"
+      "club": "American Cocker Spaniel Club of Victoria Inc - 9am"
     },
     {
       "title": "Blacktown Kennel & Training Club Inc \u2013 Trick Dog",
@@ -2410,30 +2434,6 @@
       "is_past": false,
       "schedule_url": "https://cdn.showmanager.com.au/public-files/events/50422/BlacktownKennelTrainingClubInc_13-Feb-2027_TRICK_50422_Schedule_20261111_jLBStLfVGkS20zCxLQqxow.pdf",
       "club": "Blacktown Kennel & Training Club Inc"
-    },
-    {
-      "title": "Boston Terrier Club of Victoria Inc - 9am",
-      "start": "2027-02-13",
-      "end": "2027-02-13",
-      "location": "Victoria",
-      "url": "https://dogsvictoria.org.au/events/shows-and-trials-calendar/",
-      "category": "Conformation",
-      "region": "VIC",
-      "source": "Dogs Victoria (official calendar)",
-      "color": "#3aa657",
-      "cancelled": false,
-      "breed_group": "Group 2 (Terriers)",
-      "breed": "boston terrier",
-      "sources": [
-        "Dogs Victoria (official calendar)"
-      ],
-      "status": "approved_not_open",
-      "status_label": "Approved (unverified)",
-      "verified": false,
-      "entry_url": null,
-      "open_now": false,
-      "is_past": false,
-      "club": "Boston Terrier Club of Victoria Inc - 9am"
     },
     {
       "title": "Caboolture \u2013 Agility",
@@ -2998,6 +2998,36 @@
       "open_now": false,
       "is_past": false,
       "club": "Inner Sydney Dog Sports Club Inc"
+    },
+    {
+      "title": "NCODC EE/NI & AC/AE",
+      "start": "2027-02-20",
+      "end": "2027-02-20",
+      "location": "Vanstone Avenue, Morphett Vale SA 5162",
+      "url": "https://www.topdogevents.com.au/trials/2401",
+      "category": "Scent Work",
+      "cancelled": false,
+      "region": "SA",
+      "color": "#c9a227",
+      "closes": "2027-02-12",
+      "topdog_open": true,
+      "source": "Top Dog Events",
+      "sources": [
+        "Top Dog Events"
+      ],
+      "status": "open",
+      "status_label": "Open (verified)",
+      "verified": true,
+      "entry_url": "https://www.topdogevents.com.au/trials/2401",
+      "open_now": true,
+      "is_past": false,
+      "schedule_url": "https://www.topdogevents.com.au/trials/2401/schedule/get",
+      "classes": [
+        "Novice",
+        "Advanced",
+        "Excellent"
+      ],
+      "club": "Noarlunga City Obedience Dog Club Inc"
     },
     {
       "title": "Obedience & Rally O Trials German Shepherd DC \u2013 Rally Obedience",
@@ -3575,29 +3605,26 @@
       "club": "Berwick Agrictlural"
     },
     {
-      "title": "Double Trick Dog Test",
+      "title": "Dwd Subcommittee \u2013 Trick Dog",
+      "club": "Dwd Subcommittee",
       "start": "2027-02-28",
       "end": "2027-02-28",
-      "location": "Caboolture Sports Dog Club, 36 Devine Court, Morayfield",
-      "url": "https://readyentries.com/view-event-group/1797210556342x554855989919350800",
+      "location": "Queensland",
+      "url": "https://dogsqueensland.org.au/events/showtrial-dates/",
       "category": "Trick Dog",
       "region": "QLD",
-      "cancelled": false,
+      "source": "Dogs Queensland (trial calendar)",
       "color": "#c0392b",
-      "entry_url": "https://readyentries.com/view-event-group/1797210556342x554855989919350800",
-      "closes": "2027-02-14",
-      "status": "open",
-      "ep_status": "open",
-      "source": "Ready Entries",
+      "cancelled": false,
       "sources": [
-        "Ready Entries",
         "Dogs Queensland (trial calendar)"
       ],
-      "status_label": "Open (verified)",
-      "verified": true,
-      "open_now": true,
-      "is_past": false,
-      "club": "Double Trick Dog Test"
+      "status": "approved_not_open",
+      "status_label": "Approved (unverified)",
+      "verified": false,
+      "entry_url": null,
+      "open_now": false,
+      "is_past": false
     },
     {
       "title": "Samoyed Club of Vic Inc",
@@ -5153,26 +5180,29 @@
       "club": "Albury & Border Kennel Club Inc"
     },
     {
-      "title": "Bendigo Obedience Dog Club Inc",
+      "title": "Bendigo Obedience Dog Club 7th Trick Test",
       "start": "2027-03-20",
       "end": "2027-03-20",
-      "location": "Victoria",
-      "url": "https://dogsvictoria.org.au/events/shows-and-trials-calendar/",
+      "location": "Bendigo Obedience Dog Club",
+      "url": "https://www.topdogevents.com.au/trials/2406",
       "category": "Trick Dog",
-      "region": "VIC",
-      "source": "Dogs Victoria (official calendar)",
-      "color": "#3aa657",
       "cancelled": false,
+      "region": "VIC",
+      "color": "#3aa657",
+      "closes": "2027-03-05",
+      "topdog_open": true,
+      "source": "Top Dog Events",
       "sources": [
+        "Top Dog Events",
         "Dogs Victoria (official calendar)"
       ],
-      "status": "approved_not_open",
-      "status_label": "Approved (unverified)",
-      "verified": false,
-      "entry_url": null,
-      "open_now": false,
+      "status": "open",
+      "status_label": "Open (verified)",
+      "verified": true,
+      "entry_url": "https://www.topdogevents.com.au/trials/2406",
+      "open_now": true,
       "is_past": false,
-      "club": "Bendigo Obedience Dog Club Inc"
+      "club": "Bendigo Obedience Dog Club"
     },
     {
       "title": "Boston Terrier Club of NSW \u2013 Conformation",
@@ -6272,8 +6302,8 @@
       "club": "Newcastle All Breeds Dog Training Club Inc"
     },
     {
-      "title": "Retrieving Trial - All Age Stakes Labrador Retriever Club",
-      "club": "Retrieving Trial - All Age Stakes Labrador Retriever Club",
+      "title": "Retrieving Trial - All Age Stakes Retrieving Club of WA",
+      "club": "Retrieving Trial - All Age Stakes Retrieving Club of WA",
       "start": "2027-03-27",
       "end": "2027-03-27",
       "location": "Western Australia",
@@ -6411,8 +6441,8 @@
       "club": "Australian Terrier Club of NSW Inc"
     },
     {
-      "title": "Backpackinf Trial German S/haired Pointer Club \u2013 Backpacking",
-      "club": "Backpackinf Trial German S/haired Pointer Club \u2013 Backpacking",
+      "title": "Backpacking Trial German S/haired Pointer Club",
+      "club": "Backpacking Trial German S/haired Pointer Club",
       "start": "2027-03-28",
       "end": "2027-03-28",
       "location": "Western Australia",
@@ -6435,8 +6465,8 @@
       "is_past": false
     },
     {
-      "title": "Retrieving Trial - All Age Stakes Retrieving Club of WA",
-      "club": "Retrieving Trial - All Age Stakes Retrieving Club of WA",
+      "title": "Retrieving Trial - All Age Stakes Labrador Retriever Club",
+      "club": "Retrieving Trial - All Age Stakes Labrador Retriever Club",
       "start": "2027-03-28",
       "end": "2027-03-28",
       "location": "Western Australia",
@@ -23902,8 +23932,8 @@
       "club": "Caufield & District Kennel Club Inc AM"
     },
     {
-      "title": "Championship Show (All Breeds) x 2 All Breeds Dog Club \u2013 Conformation",
-      "club": "Championship Show (All Breeds) x 2 All Breeds Dog Club \u2013 Conformation",
+      "title": "Championship Show (All Breeds) All Breeds Dog Club \u2013 Conformation",
+      "club": "Championship Show (All Breeds) All Breeds Dog Club \u2013 Conformation",
       "start": "2027-07-24",
       "end": "2027-07-24",
       "location": "Western Australia",
@@ -24327,6 +24357,28 @@
       "is_past": false
     },
     {
+      "title": "Championship Show & Open Show (All Breeds) All Breeds Dog Club \u2013 Conformation",
+      "club": "Championship Show & Open Show (All Breeds) All Breeds Dog Club \u2013 Conformation",
+      "start": "2027-07-25",
+      "end": "2027-07-25",
+      "location": "Western Australia",
+      "url": "https://dogswest.com/dogswest/Members-Yearly_Show_Date_Calendars.htm",
+      "category": "Conformation",
+      "region": "WA",
+      "source": "Dogs West (WA calendar)",
+      "color": "#16887a",
+      "cancelled": false,
+      "sources": [
+        "Dogs West (WA calendar)"
+      ],
+      "status": "approved_not_open",
+      "status_label": "Approved (unverified)",
+      "verified": false,
+      "entry_url": null,
+      "open_now": false,
+      "is_past": false
+    },
+    {
       "title": "Charters Towers Ag \u2013 Championship Show",
       "club": "Charters Towers Ag \u2013 Championship Show",
       "start": "2027-07-25",
@@ -24478,28 +24530,6 @@
       "cancelled": false,
       "sources": [
         "Dogs Queensland (trial calendar)"
-      ],
-      "status": "approved_not_open",
-      "status_label": "Approved (unverified)",
-      "verified": false,
-      "entry_url": null,
-      "open_now": false,
-      "is_past": false
-    },
-    {
-      "title": "Open Show (All Breeds) All Breeds Dog Club \u2013 Conformation",
-      "club": "Open Show (All Breeds) All Breeds Dog Club \u2013 Conformation",
-      "start": "2027-07-25",
-      "end": "2027-07-25",
-      "location": "Western Australia",
-      "url": "https://dogswest.com/dogswest/Members-Yearly_Show_Date_Calendars.htm",
-      "category": "Conformation",
-      "region": "WA",
-      "source": "Dogs West (WA calendar)",
-      "color": "#16887a",
-      "cancelled": false,
-      "sources": [
-        "Dogs West (WA calendar)"
       ],
       "status": "approved_not_open",
       "status_label": "Approved (unverified)",
@@ -31848,8 +31878,8 @@
       "club": "White Swiss Shepherd Dogs Association of \u2013 Conformation"
     },
     {
-      "title": "& Sun National Retrieving Trials CAWA Events Ctee",
-      "club": "& Sun National Retrieving Trials CAWA Events Ctee",
+      "title": ",Sat&Sun National Retrieving Trials CAWA Events Ctee",
+      "club": ",Sat&Sun National Retrieving Trials CAWA Events Ctee",
       "start": "2027-09-12",
       "end": "2027-09-12",
       "location": "Western Australia",
