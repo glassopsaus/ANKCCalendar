@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-16T07:48:46+00:00",
+  "generated": "2026-12-16T23:05:19+00:00",
   "year": 2027,
   "count": 1852,
   "sources": [
@@ -3052,26 +3052,29 @@
       "is_past": false
     },
     {
-      "title": "Precision Agility Acadamey (Twilight)",
+      "title": "Open Agility and Jumping Twilight Trial",
       "start": "2027-02-20",
       "end": "2027-02-20",
-      "location": "Victoria",
-      "url": "https://dogsvictoria.org.au/events/shows-and-trials-calendar/",
+      "location": "Precision Agility Academy",
+      "url": "https://www.topdogevents.com.au/trials/2410",
       "category": "Agility",
-      "region": "VIC",
-      "source": "Dogs Victoria (official calendar)",
-      "color": "#3aa657",
       "cancelled": false,
+      "region": "VIC",
+      "color": "#3aa657",
+      "closes": "2027-02-14",
+      "topdog_open": true,
+      "source": "Top Dog Events",
       "sources": [
+        "Top Dog Events",
         "Dogs Victoria (official calendar)"
       ],
-      "status": "approved_not_open",
-      "status_label": "Approved (unverified)",
-      "verified": false,
-      "entry_url": null,
-      "open_now": false,
+      "status": "open",
+      "status_label": "Open (verified)",
+      "verified": true,
+      "entry_url": "https://www.topdogevents.com.au/trials/2410",
+      "open_now": true,
       "is_past": false,
-      "club": "Precision Agility Acadamey (Twilight)"
+      "club": "Precision Agility Academy"
     },
     {
       "title": "Sprintdog\u2122 Trial Whippet Club",
@@ -7194,26 +7197,33 @@
       "is_past": false
     },
     {
-      "title": "Australian Shepherd Club Vic",
+      "title": "ASCV",
       "start": "2027-04-08",
       "end": "2027-04-08",
-      "location": "Victoria",
-      "url": "https://dogsvictoria.org.au/events/shows-and-trials-calendar/",
+      "location": "3 Scott Street, Cranbourne",
+      "url": "https://www.topdogevents.com.au/trials/2408",
       "category": "Scent Work",
-      "region": "VIC",
-      "source": "Dogs Victoria (official calendar)",
-      "color": "#3aa657",
       "cancelled": false,
+      "region": "VIC",
+      "color": "#3aa657",
+      "closes": "2027-03-29",
+      "topdog_open": true,
+      "source": "Top Dog Events",
       "sources": [
+        "Top Dog Events",
         "Dogs Victoria (official calendar)"
       ],
-      "status": "approved_not_open",
-      "status_label": "Approved (unverified)",
-      "verified": false,
-      "entry_url": null,
-      "open_now": false,
+      "status": "open",
+      "status_label": "Open (verified)",
+      "verified": true,
+      "entry_url": "https://www.topdogevents.com.au/trials/2408",
+      "open_now": true,
       "is_past": false,
-      "club": "Australian Shepherd Club Vic"
+      "schedule_url": "https://www.topdogevents.com.au/trials/2408/schedule/get",
+      "classes": [
+        "Novice"
+      ],
+      "club": "Australian Shepherd Club of Victoria"
     },
     {
       "title": "All Breeds Tracking \u2013 Scent Work",
@@ -7260,28 +7270,35 @@
       "is_past": false
     },
     {
-      "title": "Bearded Collie Club of Vic",
+      "title": "Bearded Collie Club Victoria",
       "start": "2027-04-09",
       "end": "2027-04-09",
-      "location": "Victoria",
-      "url": "https://dogsvictoria.org.au/events/shows-and-trials-calendar/",
+      "location": "3 Scott Street, Cranbourne",
+      "url": "https://www.topdogevents.com.au/trials/2409",
       "category": "Scent Work",
-      "region": "VIC",
-      "source": "Dogs Victoria (official calendar)",
-      "color": "#3aa657",
       "cancelled": false,
+      "region": "VIC",
+      "color": "#3aa657",
+      "closes": "2027-03-29",
+      "topdog_open": true,
+      "source": "Top Dog Events",
       "breed_group": "Group 5 (Working Dogs)",
       "breed": "bearded collie",
       "sources": [
+        "Top Dog Events",
         "Dogs Victoria (official calendar)"
       ],
-      "status": "approved_not_open",
-      "status_label": "Approved (unverified)",
-      "verified": false,
-      "entry_url": null,
-      "open_now": false,
+      "status": "open",
+      "status_label": "Open (verified)",
+      "verified": true,
+      "entry_url": "https://www.topdogevents.com.au/trials/2409",
+      "open_now": true,
       "is_past": false,
-      "club": "Bearded Collie Club of Vic"
+      "schedule_url": "https://www.topdogevents.com.au/trials/2409/schedule/get",
+      "classes": [
+        "Advanced"
+      ],
+      "club": "Bearded Collie Club Victoria"
     },
     {
       "title": "Cairns \u2013 Scent Work",

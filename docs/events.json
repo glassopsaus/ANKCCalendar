@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-16T07:42:01+00:00",
+  "generated": "2026-12-16T22:57:54+00:00",
   "year": 2026,
   "count": 2810,
   "sources": [
@@ -42524,16 +42524,16 @@
       "region": "WA",
       "color": "#16887a",
       "closes": "2026-12-17",
-      "topdog_open": true,
+      "topdog_open": false,
       "source": "Top Dog Events",
       "sources": [
         "Top Dog Events"
       ],
-      "status": "open",
-      "status_label": "Open (verified)",
+      "status": "closing_today",
+      "status_label": "Closing today",
       "verified": true,
       "entry_url": "https://www.topdogevents.com.au/trials/2383",
-      "open_now": true,
+      "open_now": false,
       "is_past": false,
       "club": "Wigglebutts Boarding Training and Agility"
     },
@@ -42669,16 +42669,16 @@
       "region": "SA",
       "color": "#c9a227",
       "closes": "2026-12-17",
-      "topdog_open": true,
+      "topdog_open": false,
       "source": "Top Dog Events",
       "sources": [
         "Top Dog Events"
       ],
-      "status": "open",
-      "status_label": "Open (verified)",
+      "status": "closing_today",
+      "status_label": "Closing today",
       "verified": true,
       "entry_url": "https://www.topdogevents.com.au/trials/2257",
-      "open_now": true,
+      "open_now": false,
       "is_past": false,
       "schedule_url": "https://www.topdogevents.com.au/trials/2257/schedule/get",
       "club": "Gawler Dog Training Club Inc."
@@ -42694,16 +42694,16 @@
       "region": "SA",
       "color": "#c9a227",
       "closes": "2026-12-17",
-      "topdog_open": true,
+      "topdog_open": false,
       "source": "Top Dog Events",
       "sources": [
         "Top Dog Events"
       ],
-      "status": "open",
-      "status_label": "Open (verified)",
+      "status": "closing_today",
+      "status_label": "Closing today",
       "verified": true,
       "entry_url": "https://www.topdogevents.com.au/trials/2256",
-      "open_now": true,
+      "open_now": false,
       "is_past": false,
       "schedule_url": "https://www.topdogevents.com.au/trials/2256/schedule/get",
       "club": "Gawler Dog Training Club Inc."
