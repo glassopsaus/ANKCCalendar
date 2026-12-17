@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-16T22:57:54+00:00",
+  "generated": "2026-12-17T20:19:37+00:00",
   "year": 2026,
   "count": 2810,
   "sources": [
@@ -42434,7 +42434,7 @@
       "verified": false,
       "entry_url": null,
       "open_now": false,
-      "is_past": false,
+      "is_past": true,
       "club": "Scent Work Trial - CSSC"
     },
     {
@@ -42529,8 +42529,8 @@
       "sources": [
         "Top Dog Events"
       ],
-      "status": "closing_today",
-      "status_label": "Closing today",
+      "status": "closed",
+      "status_label": "Entries closed",
       "verified": true,
       "entry_url": "https://www.topdogevents.com.au/trials/2383",
       "open_now": false,
@@ -42548,18 +42548,18 @@
       "region": "SA",
       "color": "#c9a227",
       "closes": "2026-12-18",
-      "topdog_open": true,
+      "topdog_open": false,
       "source": "Top Dog Events",
       "breed_group": "Group 3 (Gundogs)",
       "breed": "pointer",
       "sources": [
         "Top Dog Events"
       ],
-      "status": "open",
-      "status_label": "Open (verified)",
+      "status": "closing_today",
+      "status_label": "Closing today",
       "verified": true,
       "entry_url": "https://www.topdogevents.com.au/trials/2342",
-      "open_now": true,
+      "open_now": false,
       "is_past": false,
       "schedule_url": "https://www.topdogevents.com.au/trials/2342/schedule/get",
       "club": "The Pointer Club of South Australia Inc"
@@ -42674,8 +42674,8 @@
       "sources": [
         "Top Dog Events"
       ],
-      "status": "closing_today",
-      "status_label": "Closing today",
+      "status": "closed",
+      "status_label": "Entries closed",
       "verified": true,
       "entry_url": "https://www.topdogevents.com.au/trials/2257",
       "open_now": false,
@@ -42699,8 +42699,8 @@
       "sources": [
         "Top Dog Events"
       ],
-      "status": "closing_today",
-      "status_label": "Closing today",
+      "status": "closed",
+      "status_label": "Entries closed",
       "verified": true,
       "entry_url": "https://www.topdogevents.com.au/trials/2256",
       "open_now": false,

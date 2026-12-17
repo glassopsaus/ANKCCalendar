@@ -1,7 +1,7 @@
 {
-  "generated": "2026-12-16T23:05:19+00:00",
+  "generated": "2026-12-17T20:26:57+00:00",
   "year": 2027,
-  "count": 1852,
+  "count": 1853,
   "sources": [
     {
       "name": "Dogs ACT",
@@ -598,6 +598,30 @@
       "open_now": false,
       "is_past": false,
       "club": "Combined Northern Canine Committee - \u2013 Conformation"
+    },
+    {
+      "title": "Stellar Dogs Training & Education - Rally Obedience (Level 1)",
+      "start": "2027-01-11",
+      "end": "2027-01-11",
+      "location": "Stellar Dogs Training and Education",
+      "url": "https://www.topdogevents.com.au/trials/2402",
+      "category": "Rally Obedience",
+      "cancelled": false,
+      "region": "WA",
+      "color": "#16887a",
+      "closes": "2027-01-11",
+      "topdog_open": true,
+      "source": "Top Dog Events",
+      "sources": [
+        "Top Dog Events"
+      ],
+      "status": "open",
+      "status_label": "Open (verified)",
+      "verified": true,
+      "entry_url": "https://www.topdogevents.com.au/trials/2402",
+      "open_now": true,
+      "is_past": false,
+      "club": "Stellar Dogs Training and Education"
     },
     {
       "title": "Lady Bay Kennel Club Inc",
@@ -5461,10 +5485,10 @@
     },
     {
       "title": "Rockhampton \u2013 Scent Work",
-      "club": "Rockhampton",
+      "club": "Rockhampton Dog Obedience Club",
       "start": "2027-03-20",
       "end": "2027-03-21",
-      "location": "Queensland",
+      "location": "Rockhampton Dog Obedience Club",
       "url": "https://dogsqueensland.org.au/events/showtrial-dates/",
       "category": "Scent Work",
       "region": "QLD",
@@ -5472,14 +5496,23 @@
       "color": "#c0392b",
       "cancelled": false,
       "sources": [
-        "Dogs Queensland (trial calendar)"
+        "Dogs Queensland (trial calendar)",
+        "Top Dog Events"
       ],
-      "status": "approved_not_open",
-      "status_label": "Approved (unverified)",
-      "verified": false,
-      "entry_url": null,
-      "open_now": false,
-      "is_past": false
+      "topdog_open": true,
+      "closes": "2027-03-07",
+      "status": "open",
+      "status_label": "Open (verified)",
+      "verified": true,
+      "entry_url": "https://www.topdogevents.com.au/trials/2414",
+      "open_now": true,
+      "is_past": false,
+      "classes": [
+        "Novice",
+        "Advanced",
+        "Excellent",
+        "Masters"
+      ]
     },
     {
       "title": "Sprintdog\u2122 Trial Whippet Club",
