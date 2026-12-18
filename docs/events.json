@@ -1,7 +1,7 @@
 {
-  "generated": "2026-12-17T20:19:37+00:00",
+  "generated": "2026-12-18T20:22:57+00:00",
   "year": 2026,
-  "count": 2810,
+  "count": 2808,
   "sources": [
     {
       "name": "Dogs ACT",
@@ -42458,7 +42458,7 @@
       "status_label": "Entries closed",
       "verified": true,
       "open_now": false,
-      "is_past": false,
+      "is_past": true,
       "club": "CSSC Scent Work Trial"
     },
     {
@@ -42480,62 +42480,8 @@
       "verified": false,
       "entry_url": null,
       "open_now": false,
-      "is_past": false,
+      "is_past": true,
       "club": "Scent Work Trial - Canberra Scent Sport Club"
-    },
-    {
-      "title": "Mock Trial Excellent and Masters Mock",
-      "start": "2026-12-19",
-      "end": "2026-12-19",
-      "location": "122 Westernport Hwy, Lang Lang",
-      "url": "https://www.topdogevents.com.au/trials/2367",
-      "category": "Scent Work",
-      "cancelled": false,
-      "region": "VIC",
-      "color": "#3aa657",
-      "closes": "2026-12-12",
-      "topdog_open": false,
-      "source": "Top Dog Events",
-      "sources": [
-        "Top Dog Events"
-      ],
-      "classes": [
-        "Excellent",
-        "Masters"
-      ],
-      "status": "closed",
-      "status_label": "Entries closed",
-      "verified": true,
-      "entry_url": "https://www.topdogevents.com.au/trials/2367",
-      "open_now": false,
-      "is_past": false,
-      "schedule_url": "https://www.topdogevents.com.au/trials/2367/event_files/559/get",
-      "catalogue_url": "https://www.topdogevents.com.au/trials/2367/catalogue/get",
-      "club": "K9 Scent Club Inc"
-    },
-    {
-      "title": "Wigglebutts Mock Jumping Trial Mock",
-      "start": "2026-12-19",
-      "end": "2026-12-19",
-      "location": "Wigglebutts Boarding Training and Agility",
-      "url": "https://www.topdogevents.com.au/trials/2383",
-      "category": "Agility",
-      "cancelled": false,
-      "region": "WA",
-      "color": "#16887a",
-      "closes": "2026-12-17",
-      "topdog_open": false,
-      "source": "Top Dog Events",
-      "sources": [
-        "Top Dog Events"
-      ],
-      "status": "closed",
-      "status_label": "Entries closed",
-      "verified": true,
-      "entry_url": "https://www.topdogevents.com.au/trials/2383",
-      "open_now": false,
-      "is_past": false,
-      "club": "Wigglebutts Boarding Training and Agility"
     },
     {
       "title": "The Pointer Club of South Australia Inc - Twilight SprintDog Trials - DECEMBER 2026",
@@ -42555,8 +42501,8 @@
       "sources": [
         "Top Dog Events"
       ],
-      "status": "closing_today",
-      "status_label": "Closing today",
+      "status": "closed",
+      "status_label": "Entries closed",
       "verified": true,
       "entry_url": "https://www.topdogevents.com.au/trials/2342",
       "open_now": false,

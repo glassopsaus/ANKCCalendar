@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-17T20:26:57+00:00",
+  "generated": "2026-12-18T20:29:51+00:00",
   "year": 2027,
   "count": 1853,
   "sources": [
@@ -122,16 +122,16 @@
       "region": "SA",
       "color": "#c9a227",
       "closes": "2026-12-19",
-      "topdog_open": true,
+      "topdog_open": false,
       "source": "Top Dog Events",
       "sources": [
         "Top Dog Events"
       ],
-      "status": "open",
-      "status_label": "Open (verified)",
+      "status": "closing_today",
+      "status_label": "Closing today",
       "verified": true,
       "entry_url": "https://www.topdogevents.com.au/trials/2266",
-      "open_now": true,
+      "open_now": false,
       "is_past": false,
       "schedule_url": "https://www.topdogevents.com.au/trials/2266/schedule/get",
       "classes": [
@@ -9512,27 +9512,30 @@
       "club": "Hills Dog Club Inc"
     },
     {
-      "title": "Kyeamba Kennel & Training Club Inc \u2013 Agility",
+      "title": "KKTC April Agility Trial",
       "start": "2027-04-24",
       "end": "2027-04-25",
-      "location": "",
-      "url": "https://www.dogsnsw.org.au/events/show-and-trials-guide/",
+      "location": "2 Benedict Avenue, San Isidore, NSW 2650",
+      "url": "https://www.topdogevents.com.au/trials/2319",
       "category": "Agility",
-      "region": "NSW",
-      "source": "Dogs NSW",
-      "color": "#7a3ea6",
       "cancelled": false,
-      "provider": null,
+      "region": "NSW",
+      "color": "#7a3ea6",
+      "closes": "2027-04-11",
+      "topdog_open": true,
+      "source": "Top Dog Events",
       "sources": [
+        "Top Dog Events",
         "Dogs NSW"
       ],
-      "status": "approved_not_open",
-      "status_label": "Approved (unverified)",
-      "verified": false,
-      "entry_url": null,
-      "open_now": false,
+      "status": "open",
+      "status_label": "Open (verified)",
+      "verified": true,
+      "entry_url": "https://www.topdogevents.com.au/trials/2319",
+      "open_now": true,
       "is_past": false,
-      "club": "Kyeamba Kennel & Training Club Inc"
+      "schedule_url": "https://www.topdogevents.com.au/trials/2319/schedule/get",
+      "club": "Kyeamba Kennel and Training Club Inc"
     },
     {
       "title": "Labrador Retriever Club of NSW Inc \u2013 Retrieving",
