@@ -1,7 +1,7 @@
 {
-  "generated": "2026-12-18T20:29:51+00:00",
+  "generated": "2026-12-19T19:50:55+00:00",
   "year": 2027,
-  "count": 1853,
+  "count": 1852,
   "sources": [
     {
       "name": "Dogs ACT",
@@ -127,8 +127,8 @@
       "sources": [
         "Top Dog Events"
       ],
-      "status": "closing_today",
-      "status_label": "Closing today",
+      "status": "closed",
+      "status_label": "Entries closed",
       "verified": true,
       "entry_url": "https://www.topdogevents.com.au/trials/2266",
       "open_now": false,
@@ -174,16 +174,19 @@
       "color": "#3aa657",
       "cancelled": false,
       "sources": [
-        "Dogs Victoria (official calendar)"
+        "Dogs Victoria (official calendar)",
+        "Show Manager"
       ],
-      "status": "approved_not_open",
-      "status_label": "Approved (unverified)",
-      "verified": false,
-      "entry_url": null,
-      "open_now": false,
-      "is_past": false,
+      "status": "open",
+      "status_label": "Open (verified)",
+      "verified": true,
+      "closes": "2027-12-21",
+      "entry_url": "https://www.showmanager.com.au/events/PublicEvents/Details/50421",
       "schedule_url": "https://cdn.showmanager.com.au/public-files/events/50421/SprintdogCommitteeofDVSprintdogTrial_02-Jan-2027_SPRINT_50421_Schedule_20261111_SaBu5w5lU0mMTCJ__yMlGA.pdf",
-      "club": "Sprint Dog Committee of DV"
+      "address": "KCC Park, 655 Dandenong-Hastings Rd, Skye, 3977, VIC",
+      "club": "Sprint Dog Committee of DV",
+      "open_now": true,
+      "is_past": false
     },
     {
       "title": "Wide Bay Kc \u2013 Championship Show",
@@ -333,7 +336,7 @@
     },
     {
       "title": "Sprintdog Club \u2013 Sprint",
-      "club": "Sprintdog Club",
+      "club": "SprintDog Club of QLD Inc.",
       "start": "2027-01-06",
       "end": "2027-01-07",
       "location": "Dogs QLD Showgrounds, 247 King Avenue, Durack, 4077, QLD",
@@ -344,15 +347,18 @@
       "color": "#c0392b",
       "cancelled": false,
       "sources": [
-        "Dogs Queensland (trial calendar)"
+        "Dogs Queensland (trial calendar)",
+        "Show Manager"
       ],
-      "status": "approved_not_open",
-      "status_label": "Approved (unverified)",
-      "verified": false,
-      "entry_url": null,
-      "open_now": false,
-      "is_past": false,
-      "schedule_url": "https://cdn.showmanager.com.au/public-files/events/50386/SprintDogClubofQLDInc_06-Jan-2027_SPRINT_50386_Schedule_20261105_DHmZj1XELEGwGMRT02H0Xg.pdf"
+      "status": "open",
+      "status_label": "Open (verified)",
+      "verified": true,
+      "closes": "2027-11-30",
+      "entry_url": "https://www.showmanager.com.au/events/PublicEvents/Details/50194",
+      "schedule_url": "https://cdn.showmanager.com.au/public-files/events/50194/SprintdogClubofQLDInc_12-Dec-2026_SPRINT_50194_Schedule_20261021_OURuKVdC1UetnZJqUkUukg.pdf",
+      "address": "Dogs QLD Showgrounds, 247 King Avenue, Durack, 4077, QLD",
+      "open_now": true,
+      "is_past": false
     },
     {
       "title": "Combined Northern Canine Committee \u2013 Conformation",
@@ -467,16 +473,19 @@
       "cancelled": false,
       "provider": null,
       "sources": [
-        "Dogs NSW"
+        "Dogs NSW",
+        "Show Manager"
       ],
-      "status": "approved_not_open",
-      "status_label": "Approved (unverified)",
-      "verified": false,
-      "entry_url": null,
-      "open_now": false,
-      "is_past": false,
+      "status": "open",
+      "status_label": "Open (verified)",
+      "verified": true,
+      "closes": "2027-12-23",
+      "entry_url": "https://www.showmanager.com.au/events/PublicEvents/Details/50287",
       "schedule_url": "https://cdn.showmanager.com.au/public-files/events/50286/NorthernSuburbsDTCRallyandRATGTrial_09-Jan-2027_RATG_50286_Schedule_20261020_8zZwxxtstkyN2creshOuIQ.pdf",
-      "club": "Northern Suburbs Dog Training Club Inc"
+      "address": "St Ives Showground, Mona Vale Rd, ST IVES, 2474, NSW",
+      "club": "Northern Suburbs Dog Training Club Inc",
+      "open_now": true,
+      "is_past": false
     },
     {
       "title": "Northern Suburbs Dog Training Club Inc \u2013 Retrieving",
@@ -492,16 +501,19 @@
       "provider": null,
       "breed_group": "Group 3 (Gundogs)",
       "sources": [
-        "Dogs NSW"
+        "Dogs NSW",
+        "Show Manager"
       ],
-      "status": "approved_not_open",
-      "status_label": "Approved (unverified)",
-      "verified": false,
-      "entry_url": null,
-      "open_now": false,
-      "is_past": false,
+      "status": "open",
+      "status_label": "Open (verified)",
+      "verified": true,
+      "closes": "2027-12-23",
+      "entry_url": "https://www.showmanager.com.au/events/PublicEvents/Details/50286",
       "schedule_url": "https://cdn.showmanager.com.au/public-files/events/50286/NorthernSuburbsDTCRallyandRATGTrial_09-Jan-2027_RATG_50286_Schedule_20261020_8zZwxxtstkyN2creshOuIQ.pdf",
-      "club": "Northern Suburbs Dog Training Club Inc"
+      "address": "St Ives Showground, Mona Vale Rd, ST IVES, 2474, NSW",
+      "club": "Northern Suburbs Dog Training Club Inc",
+      "open_now": true,
+      "is_past": false
     },
     {
       "title": "Paws On The Dance Floor Tasmania\u2019s Inaugural Dances with Dogs Trials",
@@ -962,7 +974,7 @@
       "title": "All Star Dog Sports \u2013 Scent Work",
       "start": "2027-01-17",
       "end": "2027-01-17",
-      "location": "",
+      "location": "Bill Spilstead Complex, Luddenham Rd, Orchard Hills, 2748, NSW",
       "url": "https://www.dogsnsw.org.au/events/show-and-trials-guide/",
       "category": "Scent Work",
       "region": "NSW",
@@ -971,15 +983,24 @@
       "cancelled": false,
       "provider": null,
       "sources": [
-        "Dogs NSW"
+        "Dogs NSW",
+        "Show Manager"
       ],
-      "status": "approved_not_open",
-      "status_label": "Approved (unverified)",
-      "verified": false,
-      "entry_url": null,
-      "open_now": false,
-      "is_past": false,
-      "club": "All Star Dog Sports"
+      "status": "open",
+      "status_label": "Open (verified)",
+      "verified": true,
+      "closes": "2027-01-11",
+      "entry_url": "https://www.showmanager.com.au/events/PublicEvents/Details/50624",
+      "schedule_url": "https://cdn.showmanager.com.au/public-files/events/50624/AllStarSniffingIntoTheNewYearSCENT_17-Jan-2027_SW_50624_Schedule_20261212_MvbGYOgD206svdLhuSRFdQ.pdf",
+      "classes": [
+        "Novice",
+        "Advanced",
+        "Excellent"
+      ],
+      "address": "Bill Spilstead Complex, Luddenham Rd, Orchard Hills, 2748, NSW",
+      "club": "All Star Dog Sports",
+      "open_now": true,
+      "is_past": false
     },
     {
       "title": "Oxley Dog Training Club Inc \u2013 Scent Work",
@@ -1017,15 +1038,18 @@
       "color": "#c0392b",
       "cancelled": false,
       "sources": [
-        "Dogs Queensland (trial calendar)"
+        "Dogs Queensland (trial calendar)",
+        "Show Manager"
       ],
-      "status": "approved_not_open",
-      "status_label": "Approved (unverified)",
-      "verified": false,
-      "entry_url": null,
-      "open_now": false,
-      "is_past": false,
-      "schedule_url": "https://cdn.showmanager.com.au/public-files/events/50389/DogsQueenslandSprintDogCommittee_22-Jan-2027_SPRINT_50389_Schedule_20261105_OG7BpFSbYkmD0FqYmoLvCw.pdf"
+      "status": "open",
+      "status_label": "Open (verified)",
+      "verified": true,
+      "closes": "2027-01-12",
+      "entry_url": "https://www.showmanager.com.au/events/PublicEvents/Details/50389",
+      "schedule_url": "https://cdn.showmanager.com.au/public-files/events/50389/DogsQueenslandSprintDogCommittee_22-Jan-2027_SPRINT_50389_Schedule_20261105_OG7BpFSbYkmD0FqYmoLvCw.pdf",
+      "address": "Dogs QLD Showgrounds, 247 King Avenue, Durack, 4077, QLD",
+      "open_now": true,
+      "is_past": false
     },
     {
       "title": "Gold Coast Cc / Dogs Queensland (A2O Show) \u2013 Championship Show",
@@ -1237,16 +1261,19 @@
       "color": "#3aa657",
       "cancelled": false,
       "sources": [
-        "Dogs Victoria (official calendar)"
+        "Dogs Victoria (official calendar)",
+        "Show Manager"
       ],
-      "status": "approved_not_open",
-      "status_label": "Approved (unverified)",
-      "verified": false,
-      "entry_url": null,
-      "open_now": false,
-      "is_past": false,
+      "status": "open",
+      "status_label": "Open (verified)",
+      "verified": true,
+      "closes": "2027-01-17",
+      "entry_url": "https://www.showmanager.com.au/events/PublicEvents/Details/50081",
       "schedule_url": "https://cdn.showmanager.com.au/public-files/events/50081/SouthernObedienceDogTrainingClub_23-Jan-2027_OB_50081_Schedule_20260916_NYxXYK0jlEmWd_dWseBatA.pdf",
-      "club": "Southern Obedience Dog Training Club"
+      "address": "Southern Obedience Dog Training Club, 56 Soden Rd, BANGHOLME, 3521, VIC",
+      "club": "Southern Obedience Dog Training Club",
+      "open_now": true,
+      "is_past": false
     },
     {
       "title": "Sprint Dog Trial",
@@ -1725,10 +1752,10 @@
     },
     {
       "title": "Yuggera \u2013 Trick Dog",
-      "club": "Yuggera",
+      "club": "Yuggera Canine Club",
       "start": "2027-02-03",
       "end": "2027-02-03",
-      "location": "Queensland",
+      "location": "Dogs QLD Showgrounds, 247 King Avenue, Durack, 4077, QLD",
       "url": "https://dogsqueensland.org.au/events/showtrial-dates/",
       "category": "Trick Dog",
       "region": "QLD",
@@ -1736,13 +1763,17 @@
       "color": "#c0392b",
       "cancelled": false,
       "sources": [
-        "Dogs Queensland (trial calendar)"
+        "Dogs Queensland (trial calendar)",
+        "Show Manager"
       ],
-      "status": "approved_not_open",
-      "status_label": "Approved (unverified)",
-      "verified": false,
-      "entry_url": null,
-      "open_now": false,
+      "status": "open",
+      "status_label": "Open (verified)",
+      "verified": true,
+      "closes": "2027-01-29",
+      "entry_url": "https://www.showmanager.com.au/events/PublicEvents/Details/50675",
+      "schedule_url": "https://dkw0th85j7rqd.cloudfront.net/documents/ap-southeast-2:2e9f1b04-6a9e-c255-37e0-804c485967a9/51707-SCHEDULE-Yuggera-Canine-Club-(QLD)-V1.pdf",
+      "address": "Dogs QLD Showgrounds, 247 King Avenue, Durack, 4077, QLD",
+      "open_now": true,
       "is_past": false
     },
     {
@@ -1750,7 +1781,7 @@
       "club": "Amstaff Club",
       "start": "2027-02-05",
       "end": "2027-02-06",
-      "location": "Queensland",
+      "location": "Dogs QLD Showgrounds, 247 King Avenue, Durack, 4077, QLD",
       "url": "https://dogsqueensland.org.au/events/showtrial-dates/",
       "category": "Sprint",
       "region": "QLD",
@@ -1758,13 +1789,17 @@
       "color": "#c0392b",
       "cancelled": false,
       "sources": [
-        "Dogs Queensland (trial calendar)"
+        "Dogs Queensland (trial calendar)",
+        "Show Manager"
       ],
-      "status": "approved_not_open",
-      "status_label": "Approved (unverified)",
-      "verified": false,
-      "entry_url": null,
-      "open_now": false,
+      "status": "open",
+      "status_label": "Open (verified)",
+      "verified": true,
+      "entry_url": "https://www.showmanager.com.au/events/PublicEvents/Details/50676",
+      "schedule_url": "https://cdn.showmanager.com.au/public-files/events/50676/SprintDogClubofQLDInc_05-Feb-2027_SPRINT_50676_Schedule_20261216_8Y3FS7qXDkuExoDCu2a-YQ.pdf",
+      "closes": "2027-01-22",
+      "address": "Dogs QLD Showgrounds, 247 King Avenue, Durack, 4077, QLD",
+      "open_now": true,
       "is_past": false
     },
     {
@@ -1962,15 +1997,18 @@
       "color": "#c0392b",
       "cancelled": false,
       "sources": [
-        "Dogs Queensland (trial calendar)"
+        "Dogs Queensland (trial calendar)",
+        "Show Manager"
       ],
-      "status": "approved_not_open",
-      "status_label": "Approved (unverified)",
-      "verified": false,
-      "entry_url": null,
-      "open_now": false,
-      "is_past": false,
-      "schedule_url": "https://cdn.showmanager.com.au/public-files/events/50596/LOGANALLBREEDSDOGOBEDIENCECLUBINC_06-Feb-2027_AG_50596_Schedule_20261211_xs2CPkU18UGHPtgLC3HpHQ.pdf"
+      "status": "open",
+      "status_label": "Open (verified)",
+      "verified": true,
+      "closes": "2027-02-01",
+      "entry_url": "https://www.showmanager.com.au/events/PublicEvents/Details/50596",
+      "schedule_url": "https://cdn.showmanager.com.au/public-files/events/50596/LOGANALLBREEDSDOGOBEDIENCECLUBINC_06-Feb-2027_AG_50596_Schedule_20261211_xs2CPkU18UGHPtgLC3HpHQ.pdf",
+      "address": "Gould Adams Park, Kingston Road, Kingston, Kingston Road, Kingston, 4114, QLD",
+      "open_now": true,
+      "is_past": false
     },
     {
       "title": "Logan \u2013 Obedience",
@@ -1985,15 +2023,18 @@
       "color": "#c0392b",
       "cancelled": false,
       "sources": [
-        "Dogs Queensland (trial calendar)"
+        "Dogs Queensland (trial calendar)",
+        "Show Manager"
       ],
-      "status": "approved_not_open",
-      "status_label": "Approved (unverified)",
-      "verified": false,
-      "entry_url": null,
-      "open_now": false,
-      "is_past": false,
-      "schedule_url": "https://cdn.showmanager.com.au/public-files/events/50597/LOGANALLBREEDSDOGOBEDIENCECLUBINC_06-Feb-2027_OB_50597_Schedule_20261211_FT1Lx6SmMU-3OhnKgTEoSQ.pdf"
+      "status": "open",
+      "status_label": "Open (verified)",
+      "verified": true,
+      "closes": "2027-02-01",
+      "entry_url": "https://www.showmanager.com.au/events/PublicEvents/Details/50597",
+      "schedule_url": "https://cdn.showmanager.com.au/public-files/events/50597/LOGANALLBREEDSDOGOBEDIENCECLUBINC_06-Feb-2027_OB_50597_Schedule_20261211_FT1Lx6SmMU-3OhnKgTEoSQ.pdf",
+      "address": "Gould Adams Park, Kingston Road, Kingston, Kingston Road, Kingston, 4114, QLD",
+      "open_now": true,
+      "is_past": false
     },
     {
       "title": "Sprintdog\u2122 Trial Whippet Club",
@@ -2448,16 +2489,19 @@
       "cancelled": false,
       "provider": null,
       "sources": [
-        "Dogs NSW"
+        "Dogs NSW",
+        "Show Manager"
       ],
-      "status": "approved_not_open",
-      "status_label": "Approved (unverified)",
-      "verified": false,
-      "entry_url": null,
-      "open_now": false,
-      "is_past": false,
+      "status": "open",
+      "status_label": "Open (verified)",
+      "verified": true,
+      "closes": "2027-02-08",
+      "entry_url": "https://www.showmanager.com.au/events/PublicEvents/Details/50422",
       "schedule_url": "https://cdn.showmanager.com.au/public-files/events/50422/BlacktownKennelTrainingClubInc_13-Feb-2027_TRICK_50422_Schedule_20261111_jLBStLfVGkS20zCxLQqxow.pdf",
-      "club": "Blacktown Kennel & Training Club Inc"
+      "address": "Blacktown City Canine Centre (Owen St), Owen St, Glendenning, 2761, NSW",
+      "club": "Blacktown Kennel & Training Club Inc",
+      "open_now": true,
+      "is_past": false
     },
     {
       "title": "Caboolture \u2013 Agility",
@@ -2841,10 +2885,10 @@
     },
     {
       "title": "Dq Sprintdog S'Cttee \u2013 Sprint",
-      "club": "Dq Sprintdog S'Cttee",
+      "club": "DogsQLD SprintDog\u2122 Subcommittee",
       "start": "2027-02-19",
       "end": "2027-02-19",
-      "location": "Queensland",
+      "location": "Dogs QLD Showgrounds, 247 King Avenue, Durack, 4077, QLD",
       "url": "https://dogsqueensland.org.au/events/showtrial-dates/",
       "category": "Sprint",
       "region": "QLD",
@@ -2852,13 +2896,17 @@
       "color": "#c0392b",
       "cancelled": false,
       "sources": [
-        "Dogs Queensland (trial calendar)"
+        "Dogs Queensland (trial calendar)",
+        "Show Manager"
       ],
-      "status": "approved_not_open",
-      "status_label": "Approved (unverified)",
-      "verified": false,
-      "entry_url": null,
-      "open_now": false,
+      "status": "open",
+      "status_label": "Open (verified)",
+      "verified": true,
+      "closes": "2027-02-05",
+      "entry_url": "https://www.showmanager.com.au/events/PublicEvents/Details/50678",
+      "schedule_url": "https://cdn.showmanager.com.au/public-files/events/50678/DogsQueenslandSprintDogSubcommittee_19-Feb-2027_SPRINT_50678_Schedule_20261216_LZtzDtkCl0W_QuohN6FvnA.pdf",
+      "address": "Dogs QLD Showgrounds, 247 King Avenue, Durack, 4077, QLD",
+      "open_now": true,
       "is_past": false
     },
     {
@@ -3567,10 +3615,10 @@
     },
     {
       "title": "Metropolitan \u2013 Obedience",
-      "club": "Metropolitan",
+      "club": "Metropolitan Dog Obedience Club Inc.",
       "start": "2027-02-27",
       "end": "2027-02-27",
-      "location": "Queensland",
+      "location": "Marchant Park, Chermside, QLD",
       "url": "https://dogsqueensland.org.au/events/showtrial-dates/",
       "category": "Obedience",
       "region": "QLD",
@@ -3578,13 +3626,17 @@
       "color": "#c0392b",
       "cancelled": false,
       "sources": [
-        "Dogs Queensland (trial calendar)"
+        "Dogs Queensland (trial calendar)",
+        "Show Manager"
       ],
-      "status": "approved_not_open",
-      "status_label": "Approved (unverified)",
-      "verified": false,
-      "entry_url": null,
-      "open_now": false,
+      "status": "open",
+      "status_label": "Open (verified)",
+      "verified": true,
+      "closes": "2027-02-03",
+      "entry_url": "https://www.showmanager.com.au/events/PublicEvents/Details/50685",
+      "schedule_url": "https://dkw0th85j7rqd.cloudfront.net/documents/ap-southeast-2:2e9f1b04-6a9e-c255-37e0-804c485967a9/51717-SCHEDULE-Metropolitan-Dog-Obedience-Club-Inc-(QLD)-V1.pdf",
+      "address": "Marchant Park, Chermside, QLD",
+      "open_now": true,
       "is_past": false
     },
     {
@@ -3676,6 +3728,37 @@
       "open_now": false,
       "is_past": false,
       "club": "Samoyed Club of Vic Inc"
+    },
+    {
+      "title": "Western Classic Scent Work 2027",
+      "start": "2027-02-28",
+      "end": "2027-03-01",
+      "location": "53 Reid St, Bassendean",
+      "url": "https://www.topdogevents.com.au/trials/2417",
+      "category": "Scent Work",
+      "cancelled": false,
+      "region": "WA",
+      "color": "#16887a",
+      "closes": "2027-02-19",
+      "topdog_open": false,
+      "source": "Top Dog Events",
+      "sources": [
+        "Top Dog Events"
+      ],
+      "status": "closed",
+      "status_label": "Entries closed",
+      "verified": true,
+      "entry_url": "https://www.topdogevents.com.au/trials/2417",
+      "open_now": false,
+      "is_past": false,
+      "schedule_url": "https://www.topdogevents.com.au/trials/2417/schedule/get",
+      "classes": [
+        "Novice",
+        "Advanced",
+        "Excellent",
+        "Masters"
+      ],
+      "club": "Western Classic Working Party"
     },
     {
       "title": "Gawler Dog Training Club Inc Scent Work Trial- Excellent Vehicles and Novice Interior",
@@ -3823,7 +3906,7 @@
       "club": "Caboolture Sports",
       "start": "2027-03-06",
       "end": "2027-03-06",
-      "location": "Queensland",
+      "location": "Abbott Park, Abbott Park, Casey Ave, Mackay, 4740, QLD",
       "url": "https://dogsqueensland.org.au/events/showtrial-dates/",
       "category": "Obedience",
       "region": "QLD",
@@ -3831,13 +3914,17 @@
       "color": "#c0392b",
       "cancelled": false,
       "sources": [
-        "Dogs Queensland (trial calendar)"
+        "Dogs Queensland (trial calendar)",
+        "Show Manager"
       ],
-      "status": "approved_not_open",
-      "status_label": "Approved (unverified)",
-      "verified": false,
-      "entry_url": null,
-      "open_now": false,
+      "status": "open",
+      "status_label": "Open (verified)",
+      "verified": true,
+      "entry_url": "https://www.showmanager.com.au/events/PublicEvents/Details/50705",
+      "schedule_url": "https://dkw0th85j7rqd.cloudfront.net/documents/ap-southeast-2:2e9f1b04-6a9e-c255-37e0-804c485967a9/51725-SCHEDULE-Magpies-Mackay-Dog-Obedience-Club-Inc-(Trial-1)-(QLD)-V1.pdf",
+      "closes": "2027-02-26",
+      "address": "Abbott Park, Abbott Park, Casey Ave, Mackay, 4740, QLD",
+      "open_now": true,
       "is_past": false
     },
     {
@@ -3845,7 +3932,7 @@
       "club": "Caboolture Sports",
       "start": "2027-03-06",
       "end": "2027-03-06",
-      "location": "Queensland",
+      "location": "Abbott Park, Abbott Park, Casey Ave, Mackay, 4740, QLD",
       "url": "https://dogsqueensland.org.au/events/showtrial-dates/",
       "category": "Rally Obedience",
       "region": "QLD",
@@ -3853,13 +3940,17 @@
       "color": "#c0392b",
       "cancelled": false,
       "sources": [
-        "Dogs Queensland (trial calendar)"
+        "Dogs Queensland (trial calendar)",
+        "Show Manager"
       ],
-      "status": "approved_not_open",
-      "status_label": "Approved (unverified)",
-      "verified": false,
-      "entry_url": null,
-      "open_now": false,
+      "status": "open",
+      "status_label": "Open (verified)",
+      "verified": true,
+      "entry_url": "https://www.showmanager.com.au/events/PublicEvents/Details/50708",
+      "schedule_url": "https://dkw0th85j7rqd.cloudfront.net/documents/ap-southeast-2:2e9f1b04-6a9e-c255-37e0-804c485967a9/51728-SCHEDULE-Magpies-Mackay-Dog-Obedience-Club-Inc-(Trial-2)-(QLD)-V1.pdf",
+      "closes": "2027-02-26",
+      "address": "Abbott Park, Abbott Park, Casey Ave, Mackay, 4740, QLD",
+      "open_now": true,
       "is_past": false
     },
     {
@@ -4004,55 +4095,11 @@
       "club": "Kyeamba Kennel & Training Club Inc"
     },
     {
-      "title": "Mackay \u2013 Obedience",
-      "club": "Mackay",
-      "start": "2027-03-06",
-      "end": "2027-03-06",
-      "location": "Queensland",
-      "url": "https://dogsqueensland.org.au/events/showtrial-dates/",
-      "category": "Obedience",
-      "region": "QLD",
-      "source": "Dogs Queensland (trial calendar)",
-      "color": "#c0392b",
-      "cancelled": false,
-      "sources": [
-        "Dogs Queensland (trial calendar)"
-      ],
-      "status": "approved_not_open",
-      "status_label": "Approved (unverified)",
-      "verified": false,
-      "entry_url": null,
-      "open_now": false,
-      "is_past": false
-    },
-    {
-      "title": "Mackay \u2013 Rally Obedience",
-      "club": "Mackay",
-      "start": "2027-03-06",
-      "end": "2027-03-06",
-      "location": "Queensland",
-      "url": "https://dogsqueensland.org.au/events/showtrial-dates/",
-      "category": "Rally Obedience",
-      "region": "QLD",
-      "source": "Dogs Queensland (trial calendar)",
-      "color": "#c0392b",
-      "cancelled": false,
-      "sources": [
-        "Dogs Queensland (trial calendar)"
-      ],
-      "status": "approved_not_open",
-      "status_label": "Approved (unverified)",
-      "verified": false,
-      "entry_url": null,
-      "open_now": false,
-      "is_past": false
-    },
-    {
       "title": "Mackay \u2013 Trick Dog",
-      "club": "Mackay",
+      "club": "Magpies Mackay & District Obedience Club Inc.",
       "start": "2027-03-06",
       "end": "2027-03-06",
-      "location": "Queensland",
+      "location": "Abbott Park, Abbott Park, Casey Ave, Mackay, 4740, QLD",
       "url": "https://dogsqueensland.org.au/events/showtrial-dates/",
       "category": "Trick Dog",
       "region": "QLD",
@@ -4060,13 +4107,17 @@
       "color": "#c0392b",
       "cancelled": false,
       "sources": [
-        "Dogs Queensland (trial calendar)"
+        "Dogs Queensland (trial calendar)",
+        "Show Manager"
       ],
-      "status": "approved_not_open",
-      "status_label": "Approved (unverified)",
-      "verified": false,
-      "entry_url": null,
-      "open_now": false,
+      "status": "open",
+      "status_label": "Open (verified)",
+      "verified": true,
+      "closes": "2027-02-26",
+      "entry_url": "https://www.showmanager.com.au/events/PublicEvents/Details/50701",
+      "schedule_url": "https://dkw0th85j7rqd.cloudfront.net/documents/ap-southeast-2:2e9f1b04-6a9e-c255-37e0-804c485967a9/51721-SCHEDULE-Magpies-Mackay-Dog-Obedience-Club-Inc-(Trial-1)-(QLD)-V1.pdf",
+      "address": "Abbott Park, Abbott Park, Casey Ave, Mackay, 4740, QLD",
+      "open_now": true,
       "is_past": false
     },
     {
@@ -4392,10 +4443,10 @@
     },
     {
       "title": "Logan \u2013 Scent Work",
-      "club": "Logan",
+      "club": "LOGAN ALL BREEDS DOG OBEDIENCE CLUB INC.",
       "start": "2027-03-10",
       "end": "2027-03-10",
-      "location": "Queensland",
+      "location": "Gould Adams Park, Kingston Road, Kingston, Kingston Road, Kingston, 4114, QLD",
       "url": "https://dogsqueensland.org.au/events/showtrial-dates/",
       "category": "Scent Work",
       "region": "QLD",
@@ -4403,13 +4454,21 @@
       "color": "#c0392b",
       "cancelled": false,
       "sources": [
-        "Dogs Queensland (trial calendar)"
+        "Dogs Queensland (trial calendar)",
+        "Show Manager"
       ],
-      "status": "approved_not_open",
-      "status_label": "Approved (unverified)",
-      "verified": false,
-      "entry_url": null,
-      "open_now": false,
+      "status": "open",
+      "status_label": "Open (verified)",
+      "verified": true,
+      "closes": "2027-03-03",
+      "entry_url": "https://www.showmanager.com.au/events/PublicEvents/Details/50716",
+      "schedule_url": "https://dkw0th85j7rqd.cloudfront.net/documents/ap-southeast-2:2e9f1b04-6a9e-c255-37e0-804c485967a9/51736-SCHEDULE-Logan-All-Breeds-Dog-Obedience-Club-Inc-(QLD)-V1.pdf",
+      "classes": [
+        "Novice",
+        "Advanced"
+      ],
+      "address": "Gould Adams Park, Kingston Road, Kingston, Kingston Road, Kingston, 4114, QLD",
+      "open_now": true,
       "is_past": false
     },
     {
@@ -5813,7 +5872,7 @@
       "club": "Sunshine Coast Kennel Club",
       "start": "2027-03-21",
       "end": "2027-03-21",
-      "location": "Queensland",
+      "location": "Maleny Showground, 13 Maleny-Stanley River Rd, Maleny, 4552, QLD",
       "url": "https://dogsqueensland.org.au/events/showtrial-dates/",
       "category": "Scent Work",
       "region": "QLD",
@@ -5821,13 +5880,23 @@
       "color": "#c0392b",
       "cancelled": false,
       "sources": [
-        "Dogs Queensland (trial calendar)"
+        "Dogs Queensland (trial calendar)",
+        "Show Manager"
       ],
-      "status": "approved_not_open",
-      "status_label": "Approved (unverified)",
-      "verified": false,
-      "entry_url": null,
-      "open_now": false,
+      "status": "open",
+      "status_label": "Open (verified)",
+      "verified": true,
+      "closes": "2027-03-12",
+      "entry_url": "https://www.showmanager.com.au/events/PublicEvents/Details/50732",
+      "schedule_url": "https://dkw0th85j7rqd.cloudfront.net/documents/ap-southeast-2:2e9f1b04-6a9e-c255-37e0-804c485967a9/51752-SCHEDULE-Sunshine-Coast-Kennel-Club-(QLD)-V1.pdf",
+      "classes": [
+        "Novice",
+        "Advanced",
+        "Excellent",
+        "Masters"
+      ],
+      "address": "Maleny Showground, 13 Maleny-Stanley River Rd, Maleny, 4552, QLD",
+      "open_now": true,
       "is_past": false
     },
     {
@@ -5835,7 +5904,7 @@
       "club": "Sunshine Coast Kennel Club",
       "start": "2027-03-21",
       "end": "2027-03-21",
-      "location": "Queensland",
+      "location": "Maleny Showground, 13 Maleny-Stanley River Rd, Maleny, 4552, QLD",
       "url": "https://dogsqueensland.org.au/events/showtrial-dates/",
       "category": "Trick Dog",
       "region": "QLD",
@@ -5843,13 +5912,17 @@
       "color": "#c0392b",
       "cancelled": false,
       "sources": [
-        "Dogs Queensland (trial calendar)"
+        "Dogs Queensland (trial calendar)",
+        "Show Manager"
       ],
-      "status": "approved_not_open",
-      "status_label": "Approved (unverified)",
-      "verified": false,
-      "entry_url": null,
-      "open_now": false,
+      "status": "open",
+      "status_label": "Open (verified)",
+      "verified": true,
+      "closes": "2027-03-12",
+      "entry_url": "https://www.showmanager.com.au/events/PublicEvents/Details/50733",
+      "schedule_url": "https://dkw0th85j7rqd.cloudfront.net/documents/ap-southeast-2:2e9f1b04-6a9e-c255-37e0-804c485967a9/51753-SCHEDULE-Sunshine-Coast-Kennel-Club-(QLD)-V1.pdf",
+      "address": "Maleny Showground, 13 Maleny-Stanley River Rd, Maleny, 4552, QLD",
+      "open_now": true,
       "is_past": false
     },
     {
@@ -6406,10 +6479,10 @@
     },
     {
       "title": "Sunshine Coast \u2013 Scent Work",
-      "club": "Sunshine Coast",
+      "club": "Sunshine Coast Dog Obedience Club Inc",
       "start": "2027-03-27",
       "end": "2027-03-27",
-      "location": "Queensland",
+      "location": "Ballinger Rd Sports, Balllinger Rd, Buderim, 4560, QLD",
       "url": "https://dogsqueensland.org.au/events/showtrial-dates/",
       "category": "Scent Work",
       "region": "QLD",
@@ -6417,12 +6490,22 @@
       "color": "#c0392b",
       "cancelled": false,
       "sources": [
-        "Dogs Queensland (trial calendar)"
+        "Dogs Queensland (trial calendar)",
+        "Show Manager"
       ],
-      "status": "approved_not_open",
-      "status_label": "Approved (unverified)",
-      "verified": false,
-      "entry_url": null,
+      "status": "closed",
+      "status_label": "Entries closed",
+      "verified": true,
+      "closes": "2027-03-19",
+      "entry_url": "https://www.showmanager.com.au/events/PublicEvents/Details/50739",
+      "schedule_url": "https://dkw0th85j7rqd.cloudfront.net/documents/ap-southeast-2:2e9f1b04-6a9e-c255-37e0-804c485967a9/51759-SCHEDULE-Sunshine-Coast-Dog-Obedience-Club-Inc-(QLD)-V1.pdf",
+      "classes": [
+        "Novice",
+        "Advanced",
+        "Excellent",
+        "Masters"
+      ],
+      "address": "Ballinger Rd Sports, Balllinger Rd, Buderim, 4560, QLD",
       "open_now": false,
       "is_past": false
     },
@@ -8049,16 +8132,19 @@
       "cancelled": false,
       "provider": null,
       "sources": [
-        "Dogs NSW"
+        "Dogs NSW",
+        "Show Manager"
       ],
-      "status": "approved_not_open",
-      "status_label": "Approved (unverified)",
-      "verified": false,
-      "entry_url": null,
-      "open_now": false,
-      "is_past": false,
+      "status": "open",
+      "status_label": "Open (verified)",
+      "verified": true,
+      "closes": "2027-04-04",
+      "entry_url": "https://www.showmanager.com.au/events/PublicEvents/Details/50248",
       "schedule_url": "https://cdn.showmanager.com.au/public-files/events/50248/NSWLureCoursingAssociationSighthoundTestTrial_11-Apr-2027_LURE_50248_Schedule_20261008_piaAhrdkfkKtnbHDnoujUw.pdf",
-      "club": "NSW Lure Coursing Association"
+      "address": "Marchmont Racecourse, Gums Lane, Yass, 2620, NSW",
+      "club": "NSW Lure Coursing Association",
+      "open_now": true,
+      "is_past": false
     },
     {
       "title": "Obedience & Rally Trials Southern River A&ODC",
@@ -12329,16 +12415,19 @@
       "cancelled": false,
       "provider": null,
       "sources": [
-        "Dogs NSW"
+        "Dogs NSW",
+        "Show Manager"
       ],
-      "status": "approved_not_open",
-      "status_label": "Approved (unverified)",
-      "verified": false,
-      "entry_url": null,
-      "open_now": false,
-      "is_past": false,
+      "status": "open",
+      "status_label": "Open (verified)",
+      "verified": true,
+      "closes": "2027-05-02",
+      "entry_url": "https://www.showmanager.com.au/events/PublicEvents/Details/50249",
       "schedule_url": "https://cdn.showmanager.com.au/public-files/events/50249/NSWLureCoursingAssociationSighthoundTestTrial_09-May-2027_LURE_50249_Schedule_20261008_OueZ4kHB9U-bcPeU6hlGZA.pdf",
-      "club": "NSW Lure Coursing Association"
+      "address": "Marchmont Racecourse, Gums Lane, Yass, 2620, NSW",
+      "club": "NSW Lure Coursing Association",
+      "open_now": true,
+      "is_past": false
     },
     {
       "title": "Retrieving Trial (All Age Stakes) Gundog Club of WA",
@@ -16270,16 +16359,19 @@
       "cancelled": false,
       "provider": null,
       "sources": [
-        "Dogs NSW"
+        "Dogs NSW",
+        "Show Manager"
       ],
-      "status": "approved_not_open",
-      "status_label": "Approved (unverified)",
-      "verified": false,
-      "entry_url": null,
-      "open_now": false,
-      "is_past": false,
+      "status": "open",
+      "status_label": "Open (verified)",
+      "verified": true,
+      "closes": "2027-05-30",
+      "entry_url": "https://www.showmanager.com.au/events/PublicEvents/Details/50253",
       "schedule_url": "https://cdn.showmanager.com.au/public-files/events/50253/NSWLureCoursingAssociation_06-Jun-2027_LURE_50253_Schedule_20261008_1hrdHjFRKEW6Mb1B87HkgA.pdf",
-      "club": "NSW Lure Coursing Association"
+      "address": "Marchmont Racecourse, Gums Lane, Yass, 2620, NSW",
+      "club": "NSW Lure Coursing Association",
+      "open_now": true,
+      "is_past": false
     },
     {
       "title": "Retrieving Trial - All Age Stakes (National Fundraiser) CAWA Events Ctee",
@@ -17114,15 +17206,18 @@
       "cancelled": false,
       "provider": null,
       "sources": [
-        "Dogs NSW"
+        "Dogs NSW",
+        "Show Manager"
       ],
-      "status": "approved_not_open",
-      "status_label": "Approved (unverified)",
-      "verified": false,
-      "entry_url": null,
-      "open_now": false,
-      "is_past": false,
+      "status": "open",
+      "status_label": "Open (verified)",
+      "verified": true,
+      "entry_url": "https://www.showmanager.com.au/events/PublicEvents/Details/45686",
       "schedule_url": "https://showmanagerservice.blob.core.windows.net/public-files/events/45686/BoxerClubofNSWGroup6RallyTrial_12-Jun-2027_RO_45686_Schedule_20260611.pdf",
+      "closes": "2027-05-07",
+      "address": "Bill Spilstead Complex, Luddenham Rd, Orchard Hills, 2748, NSW",
+      "open_now": true,
+      "is_past": false,
       "club": "Oxley Dog Training Club Inc"
     },
     {
@@ -17748,16 +17843,19 @@
       "cancelled": false,
       "provider": null,
       "sources": [
-        "Dogs NSW"
+        "Dogs NSW",
+        "Show Manager"
       ],
-      "status": "approved_not_open",
-      "status_label": "Approved (unverified)",
-      "verified": false,
-      "entry_url": null,
-      "open_now": false,
-      "is_past": false,
+      "status": "open",
+      "status_label": "Open (verified)",
+      "verified": true,
+      "closes": "2027-05-07",
+      "entry_url": "https://www.showmanager.com.au/events/PublicEvents/Details/45685",
       "schedule_url": "https://showmanagerservice.blob.core.windows.net/public-files/events/45685/BoxerClubofNSWGroup6ObedienceTrial_12-Jun-2027_OB_45685_Schedule_20260611.pdf",
-      "club": "Boxer Club of NSW"
+      "address": "Bill Spilstead Complex, Luddenham Rd, Orchard Hills, 2748, NSW",
+      "club": "Boxer Club of NSW",
+      "open_now": true,
+      "is_past": false
     },
     {
       "title": "Port Macquarie Dog Club Inc \u2013 Endurance",
@@ -22347,16 +22445,19 @@
       "cancelled": false,
       "provider": null,
       "sources": [
-        "Dogs NSW"
+        "Dogs NSW",
+        "Show Manager"
       ],
-      "status": "approved_not_open",
-      "status_label": "Approved (unverified)",
-      "verified": false,
-      "entry_url": null,
-      "open_now": false,
-      "is_past": false,
+      "status": "open",
+      "status_label": "Open (verified)",
+      "verified": true,
+      "closes": "2027-07-04",
+      "entry_url": "https://www.showmanager.com.au/events/PublicEvents/Details/50254",
       "schedule_url": "https://cdn.showmanager.com.au/public-files/events/50254/NSWLureCoursingAssociationSighthoundTestTrial_11-Jul-2027_LURE_50254_Schedule_20261008_7s1PbkCApES8NKJQlx2xcA.pdf",
-      "club": "NSW Lure Coursing Association"
+      "address": "Marchmont Racecourse, Gums Lane, Yass, 2620, NSW",
+      "club": "NSW Lure Coursing Association",
+      "open_now": true,
+      "is_past": false
     },
     {
       "title": "Retrieving Trial - Novice & Restricted Stakes Retrieving Club",
@@ -25706,16 +25807,19 @@
       "cancelled": false,
       "provider": null,
       "sources": [
-        "Dogs NSW"
+        "Dogs NSW",
+        "Show Manager"
       ],
-      "status": "approved_not_open",
-      "status_label": "Approved (unverified)",
-      "verified": false,
-      "entry_url": null,
-      "open_now": false,
-      "is_past": false,
+      "status": "open",
+      "status_label": "Open (verified)",
+      "verified": true,
+      "closes": "2027-07-25",
+      "entry_url": "https://www.showmanager.com.au/events/PublicEvents/Details/50255",
       "schedule_url": "https://cdn.showmanager.com.au/public-files/events/50255/NSWLureCoursingAssociationSighthoundTestTrial_01-Aug-2027_LURE_50255_Schedule_20261008_P6uQgh1Kk0KA9j9FurM4nw.pdf",
-      "club": "NSW Lure Coursing Association"
+      "address": "Marchmont Racecourse, Gums Lane, Yass, 2620, NSW",
+      "club": "NSW Lure Coursing Association",
+      "open_now": true,
+      "is_past": false
     },
     {
       "title": "Nanango \u2013 Endurance",
