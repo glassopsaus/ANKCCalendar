@@ -1,7 +1,7 @@
 {
-  "generated": "2026-12-20T19:56:44+00:00",
+  "generated": "2026-12-21T23:01:29+00:00",
   "year": 2027,
-  "count": 1856,
+  "count": 1862,
   "sources": [
     {
       "name": "Dogs ACT",
@@ -452,6 +452,7 @@
       "entry_url": "https://www.topdogevents.com.au/trials/2389",
       "open_now": true,
       "is_past": false,
+      "schedule_url": "https://www.topdogevents.com.au/trials/2389/schedule/get",
       "club": "Manly & District Kennel & Dog Training Club Inc"
     },
     {
@@ -529,27 +530,35 @@
       "club": "Canine Performance Association of Tasmania"
     },
     {
-      "title": "Western Sydney Scent Work Club Inc \u2013 Scent Work",
+      "title": "WSSW Container Carnivale",
       "start": "2027-01-09",
       "end": "2027-01-09",
-      "location": "",
-      "url": "https://www.dogsnsw.org.au/events/show-and-trials-guide/",
+      "location": "Showground Rd, Castle Hill, NSW, 2154",
+      "url": "https://www.topdogevents.com.au/trials/2394",
       "category": "Scent Work",
-      "region": "NSW",
-      "source": "Dogs NSW",
-      "color": "#7a3ea6",
       "cancelled": false,
-      "provider": null,
+      "region": "NSW",
+      "color": "#7a3ea6",
+      "closes": "2027-01-02",
+      "topdog_open": true,
+      "source": "Top Dog Events",
       "sources": [
+        "Top Dog Events",
         "Dogs NSW"
       ],
-      "status": "approved_not_open",
-      "status_label": "Approved (unverified)",
-      "verified": false,
-      "entry_url": null,
-      "open_now": false,
+      "status": "open",
+      "status_label": "Open (verified)",
+      "verified": true,
+      "entry_url": "https://www.topdogevents.com.au/trials/2394",
+      "open_now": true,
       "is_past": false,
-      "club": "Western Sydney Scent Work Club Inc"
+      "classes": [
+        "Novice",
+        "Advanced",
+        "Excellent",
+        "Masters"
+      ],
+      "club": "Western Sydney Scent Work Club"
     },
     {
       "title": "CPAT Tricks Under The Trees",
@@ -622,6 +631,56 @@
       "open_now": true,
       "is_past": false,
       "club": "Stellar Dogs Training and Education"
+    },
+    {
+      "title": "Oxley Dog Training Club Double Rally & Double Trick Trial",
+      "start": "2027-01-12",
+      "end": "2027-01-12",
+      "location": "Swan Street, Tamworth NSW 2340",
+      "url": "https://www.topdogevents.com.au/trials/2422",
+      "category": "Rally Obedience",
+      "cancelled": false,
+      "region": "NSW",
+      "color": "#7a3ea6",
+      "closes": "2027-01-04",
+      "topdog_open": false,
+      "source": "Top Dog Events",
+      "sources": [
+        "Top Dog Events"
+      ],
+      "status": "closed",
+      "status_label": "Entries closed",
+      "verified": true,
+      "entry_url": "https://www.topdogevents.com.au/trials/2422",
+      "open_now": false,
+      "is_past": false,
+      "schedule_url": "https://www.topdogevents.com.au/trials/2422/schedule/get",
+      "club": "Oxley Dog Training Club Inc"
+    },
+    {
+      "title": "Oxley Dog Training Club Double Obedience Trial",
+      "start": "2027-01-13",
+      "end": "2027-01-13",
+      "location": "Oxley Dog Training Club Inc",
+      "url": "https://www.topdogevents.com.au/trials/2423",
+      "category": "Obedience",
+      "cancelled": false,
+      "region": "NSW",
+      "color": "#7a3ea6",
+      "closes": "2027-01-04",
+      "topdog_open": false,
+      "source": "Top Dog Events",
+      "sources": [
+        "Top Dog Events"
+      ],
+      "status": "closed",
+      "status_label": "Entries closed",
+      "verified": true,
+      "entry_url": "https://www.topdogevents.com.au/trials/2423",
+      "open_now": false,
+      "is_past": false,
+      "schedule_url": "https://www.topdogevents.com.au/trials/2423/schedule/get",
+      "club": "Oxley Dog Training Club Inc"
     },
     {
       "title": "Lady Bay Kennel Club Inc",
@@ -1616,7 +1675,7 @@
       "title": "Double DWD Competition",
       "start": "2027-01-30",
       "end": "2027-01-30",
-      "location": "DOGS NSW, Amenities Building",
+      "location": "LOFTUS COMMUNITY CENTRE, 119\u2013129 LOFTUS AVENUE, LOFTUS 2233",
       "url": "https://readyentries.com/view-event-group/1793668223426x169896357860474880",
       "category": "Dances with Dogs",
       "region": "NSW",
@@ -1634,7 +1693,7 @@
       "verified": true,
       "open_now": true,
       "is_past": false,
-      "club": "DOGS NSW, Amenities Building"
+      "club": "Double DWD Competition"
     },
     {
       "title": "Redlands Double Jumping trial",
@@ -9995,6 +10054,30 @@
       "club": "Colac Ladies Kennel Club Inc (after 1pm)"
     },
     {
+      "title": "Earthdog Test Dachshund Club",
+      "club": "Earthdog Test Dachshund Club",
+      "start": "2027-04-25",
+      "end": "2027-04-25",
+      "location": "Western Australia",
+      "url": "https://dogswest.com/dogswest/Members-Yearly_Show_Date_Calendars.htm",
+      "category": "Earthdog",
+      "region": "WA",
+      "source": "Dogs West (WA calendar)",
+      "color": "#16887a",
+      "cancelled": false,
+      "breed_group": "Group 4 (Hounds)",
+      "breed": "dachshund",
+      "sources": [
+        "Dogs West (WA calendar)"
+      ],
+      "status": "approved_not_open",
+      "status_label": "Approved (unverified)",
+      "verified": false,
+      "entry_url": null,
+      "open_now": false,
+      "is_past": false
+    },
+    {
       "title": "Fast Paws Sydney Inc \u2013 Sled Sports",
       "start": "2027-04-25",
       "end": "2027-04-25",
@@ -14575,6 +14658,30 @@
       "cancelled": false,
       "sources": [
         "Dogs Queensland (trial calendar)"
+      ],
+      "status": "approved_not_open",
+      "status_label": "Approved (unverified)",
+      "verified": false,
+      "entry_url": null,
+      "open_now": false,
+      "is_past": false
+    },
+    {
+      "title": "Earthdog Test Dachshund Club",
+      "club": "Earthdog Test Dachshund Club",
+      "start": "2027-05-23",
+      "end": "2027-05-23",
+      "location": "Western Australia",
+      "url": "https://dogswest.com/dogswest/Members-Yearly_Show_Date_Calendars.htm",
+      "category": "Earthdog",
+      "region": "WA",
+      "source": "Dogs West (WA calendar)",
+      "color": "#16887a",
+      "cancelled": false,
+      "breed_group": "Group 4 (Hounds)",
+      "breed": "dachshund",
+      "sources": [
+        "Dogs West (WA calendar)"
       ],
       "status": "approved_not_open",
       "status_label": "Approved (unverified)",
@@ -29284,6 +29391,30 @@
       "is_past": false
     },
     {
+      "title": "Earthdog Test Dachshund Club",
+      "club": "Earthdog Test Dachshund Club",
+      "start": "2027-08-22",
+      "end": "2027-08-22",
+      "location": "Western Australia",
+      "url": "https://dogswest.com/dogswest/Members-Yearly_Show_Date_Calendars.htm",
+      "category": "Earthdog",
+      "region": "WA",
+      "source": "Dogs West (WA calendar)",
+      "color": "#16887a",
+      "cancelled": false,
+      "breed_group": "Group 4 (Hounds)",
+      "breed": "dachshund",
+      "sources": [
+        "Dogs West (WA calendar)"
+      ],
+      "status": "approved_not_open",
+      "status_label": "Approved (unverified)",
+      "verified": false,
+      "entry_url": null,
+      "open_now": false,
+      "is_past": false
+    },
+    {
       "title": "Port Stephens Dog Sports Club Inc \u2013 Tracking / Track & Search",
       "start": "2027-08-22",
       "end": "2027-08-22",
@@ -32153,6 +32284,28 @@
       "cancelled": false,
       "breed_group": "Group 6 (Utility)",
       "breed": "dobermann",
+      "sources": [
+        "Dogs West (WA calendar)"
+      ],
+      "status": "approved_not_open",
+      "status_label": "Approved (unverified)",
+      "verified": false,
+      "entry_url": null,
+      "open_now": false,
+      "is_past": false
+    },
+    {
+      "title": "Earthdog Test Dachsund Club",
+      "club": "Earthdog Test Dachsund Club",
+      "start": "2027-09-12",
+      "end": "2027-09-12",
+      "location": "Western Australia",
+      "url": "https://dogswest.com/dogswest/Members-Yearly_Show_Date_Calendars.htm",
+      "category": "Earthdog",
+      "region": "WA",
+      "source": "Dogs West (WA calendar)",
+      "color": "#16887a",
+      "cancelled": false,
       "sources": [
         "Dogs West (WA calendar)"
       ],

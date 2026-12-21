@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-20T19:49:49+00:00",
+  "generated": "2026-12-21T22:54:36+00:00",
   "year": 2026,
   "count": 2810,
   "sources": [
@@ -43364,16 +43364,15 @@
       "region": "VIC",
       "source": "Dogs Victoria (Vic Dog Trials)",
       "sources": [
-        "Dogs Victoria (Vic Dog Trials)",
-        "Show Manager"
+        "Dogs Victoria (Vic Dog Trials)"
       ],
       "color": "#3aa657",
       "cancelled": false,
       "status": "closed",
       "status_label": "Entries closed",
-      "verified": true,
+      "verified": false,
       "closes": "2026-10-30",
-      "entry_url": "https://www.showmanager.com.au/events/PublicEvents/Details/49769",
+      "entry_url": null,
       "schedule_url": "https://vicdog.com/wp-content/uploads/2026/10/20261107-Bairnsdale-Obedience-Rally-Schedule.pdf",
       "catalogue_url": "https://vicdog.com/wp-content/uploads/2026/11/20261107-Bairnsdale-Obedience-Rally-Catalogue.pdf",
       "classes": null,
@@ -43446,16 +43445,15 @@
       "region": "VIC",
       "source": "Dogs Victoria (Vic Dog Trials)",
       "sources": [
-        "Dogs Victoria (Vic Dog Trials)",
-        "Show Manager"
+        "Dogs Victoria (Vic Dog Trials)"
       ],
       "color": "#3aa657",
       "cancelled": false,
       "status": "closed",
       "status_label": "Entries closed",
-      "verified": true,
+      "verified": false,
       "closes": "2026-10-03",
-      "entry_url": "https://www.showmanager.com.au/events/PublicEvents/Details/49268",
+      "entry_url": null,
       "schedule_url": "https://vicdog.com/wp-content/uploads/2026/08/20261010-Golden-Retriever-RTG3-Obedience-Rally-Schedule.pdf",
       "catalogue_url": "https://vicdog.com/wp-content/uploads/2026/10/20261010-East-Gippsland-Agility-Catalogue.pdf",
       "classes": null,
