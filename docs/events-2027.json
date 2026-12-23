@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-22T21:27:01+00:00",
+  "generated": "2026-12-23T21:27:40+00:00",
   "year": 2027,
   "count": 1862,
   "sources": [
@@ -643,16 +643,16 @@
       "region": "NSW",
       "color": "#7a3ea6",
       "closes": "2027-01-04",
-      "topdog_open": false,
+      "topdog_open": true,
       "source": "Top Dog Events",
       "sources": [
         "Top Dog Events"
       ],
-      "status": "closed",
-      "status_label": "Entries closed",
+      "status": "open",
+      "status_label": "Open (verified)",
       "verified": true,
       "entry_url": "https://www.topdogevents.com.au/trials/2422",
-      "open_now": false,
+      "open_now": true,
       "is_past": false,
       "schedule_url": "https://www.topdogevents.com.au/trials/2422/schedule/get",
       "club": "Oxley Dog Training Club Inc"
@@ -668,16 +668,16 @@
       "region": "NSW",
       "color": "#7a3ea6",
       "closes": "2027-01-04",
-      "topdog_open": false,
+      "topdog_open": true,
       "source": "Top Dog Events",
       "sources": [
         "Top Dog Events"
       ],
-      "status": "closed",
-      "status_label": "Entries closed",
+      "status": "open",
+      "status_label": "Open (verified)",
       "verified": true,
       "entry_url": "https://www.topdogevents.com.au/trials/2423",
-      "open_now": false,
+      "open_now": true,
       "is_past": false,
       "schedule_url": "https://www.topdogevents.com.au/trials/2423/schedule/get",
       "club": "Oxley Dog Training Club Inc"
@@ -1240,7 +1240,7 @@
       "title": "Hungarian Vizsla Club of SA Inc Inaugural SprintDogTM",
       "start": "2027-01-23",
       "end": "2027-01-24",
-      "location": "Talunga Oval, Melrose Street. Mount Pleasant, South Australia, 5235",
+      "location": "44 Magnolia Road, Tanunda SA 5352",
       "url": "https://www.topdogevents.com.au/trials/2344",
       "category": "Sprint",
       "cancelled": false,
@@ -7622,6 +7622,31 @@
       "is_past": false
     },
     {
+      "title": "NFQ @ Glenreagh Mock",
+      "start": "2027-04-09",
+      "end": "2027-04-11",
+      "location": "Wollongong Dog Sports Club Inc.",
+      "url": "https://www.topdogevents.com.au/trials/2415",
+      "category": "Agility",
+      "cancelled": false,
+      "region": "NSW",
+      "color": "#7a3ea6",
+      "closes": "2027-03-26",
+      "topdog_open": true,
+      "source": "Top Dog Events",
+      "sources": [
+        "Top Dog Events",
+        "Dogs NSW"
+      ],
+      "status": "open",
+      "status_label": "Open (verified)",
+      "verified": true,
+      "entry_url": "https://www.topdogevents.com.au/trials/2415",
+      "open_now": true,
+      "is_past": false,
+      "club": "Wollongong Dog Sports Club Inc."
+    },
+    {
       "title": "Nanango Kc \u2013 Championship Show",
       "club": "Nanango Kc \u2013 Championship Show",
       "start": "2027-04-09",
@@ -7664,29 +7689,6 @@
       "entry_url": null,
       "open_now": false,
       "is_past": false
-    },
-    {
-      "title": "Wollongong Dog Sports Club \u2013 Agility",
-      "start": "2027-04-09",
-      "end": "2027-04-11",
-      "location": "",
-      "url": "https://www.dogsnsw.org.au/events/show-and-trials-guide/",
-      "category": "Agility",
-      "region": "NSW",
-      "source": "Dogs NSW",
-      "color": "#7a3ea6",
-      "cancelled": false,
-      "provider": null,
-      "sources": [
-        "Dogs NSW"
-      ],
-      "status": "approved_not_open",
-      "status_label": "Approved (unverified)",
-      "verified": false,
-      "entry_url": null,
-      "open_now": false,
-      "is_past": false,
-      "club": "Wollongong Dog Sports Club"
     },
     {
       "title": "Agility Subcommittee \u2013 Agility",
