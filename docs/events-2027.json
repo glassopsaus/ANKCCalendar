@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-25T21:15:42+00:00",
+  "generated": "2026-12-26T20:05:01+00:00",
   "year": 2027,
   "count": 1862,
   "sources": [
@@ -290,7 +290,7 @@
       "region": "SA",
       "color": "#c9a227",
       "closes": "2026-12-27",
-      "topdog_open": true,
+      "topdog_open": false,
       "source": "Top Dog Events",
       "sources": [
         "Top Dog Events"
@@ -298,11 +298,11 @@
       "classes": [
         "Masters"
       ],
-      "status": "open",
-      "status_label": "Open (verified)",
+      "status": "closing_today",
+      "status_label": "Closing today",
       "verified": true,
       "entry_url": "https://www.topdogevents.com.au/trials/2326",
-      "open_now": true,
+      "open_now": false,
       "is_past": false,
       "schedule_url": "https://www.topdogevents.com.au/trials/2326/schedule/get",
       "club": "Marion Kennel Club Inc."
