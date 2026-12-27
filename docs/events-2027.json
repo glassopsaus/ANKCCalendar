@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-26T20:05:01+00:00",
+  "generated": "2026-12-27T20:31:52+00:00",
   "year": 2027,
   "count": 1862,
   "sources": [
@@ -98,16 +98,16 @@
       "region": "WA",
       "color": "#16887a",
       "closes": "2026-12-28",
-      "topdog_open": true,
+      "topdog_open": false,
       "source": "Top Dog Events",
       "sources": [
         "Top Dog Events"
       ],
-      "status": "open",
-      "status_label": "Open (verified)",
+      "status": "closing_today",
+      "status_label": "Closing today",
       "verified": true,
       "entry_url": "https://www.topdogevents.com.au/trials/2387",
-      "open_now": true,
+      "open_now": false,
       "is_past": false,
       "club": "CASSA Events"
     },
@@ -298,8 +298,8 @@
       "classes": [
         "Masters"
       ],
-      "status": "closing_today",
-      "status_label": "Closing today",
+      "status": "closed",
+      "status_label": "Entries closed",
       "verified": true,
       "entry_url": "https://www.topdogevents.com.au/trials/2326",
       "open_now": false,
