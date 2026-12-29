@@ -1,7 +1,7 @@
 {
-  "generated": "2026-12-29T00:37:30+00:00",
+  "generated": "2026-12-29T22:13:44+00:00",
   "year": 2027,
-  "count": 1887,
+  "count": 1890,
   "sources": [
     {
       "name": "Dogs ACT",
@@ -335,6 +335,7 @@
       "open_now": false,
       "is_past": false,
       "schedule_url": "https://www.topdogevents.com.au/trials/2326/schedule/get",
+      "catalogue_url": "https://www.topdogevents.com.au/trials/2326/event_files/598/get",
       "club": "Marion Kennel Club Inc."
     },
     {
@@ -839,6 +840,30 @@
       "club": "Warrnambool & District K & O Club Inc"
     },
     {
+      "title": "2026 Dog of the Year Awards' Night",
+      "start": "2027-01-16",
+      "end": "2027-01-16",
+      "location": "2271 Albany Highway, Gosnells",
+      "url": "https://www.topdogevents.com.au/trials/2429",
+      "category": "Agility",
+      "cancelled": false,
+      "region": "WA",
+      "color": "#16887a",
+      "closes": "2027-01-10",
+      "topdog_open": true,
+      "source": "Top Dog Events",
+      "sources": [
+        "Top Dog Events"
+      ],
+      "status": "open",
+      "status_label": "Open (verified)",
+      "verified": true,
+      "entry_url": "https://www.topdogevents.com.au/trials/2429",
+      "open_now": true,
+      "is_past": false,
+      "club": "2026 Dog of the Year Awards' Night"
+    },
+    {
       "title": "Bulli District Kennel Club Inc \u2013 Conformation",
       "start": "2027-01-16",
       "end": "2027-01-17",
@@ -1085,7 +1110,7 @@
       "title": "Oxley Dog Training Club Inc \u2013 Scent Work",
       "start": "2027-01-19",
       "end": "2027-01-19",
-      "location": "",
+      "location": "Oxley Dog Training Club Inc",
       "url": "https://www.dogsnsw.org.au/events/show-and-trials-guide/",
       "category": "Scent Work",
       "region": "NSW",
@@ -1094,14 +1119,24 @@
       "cancelled": false,
       "provider": null,
       "sources": [
-        "Dogs NSW"
+        "Dogs NSW",
+        "Top Dog Events"
       ],
-      "status": "approved_not_open",
-      "status_label": "Approved (unverified)",
-      "verified": false,
-      "entry_url": null,
-      "open_now": false,
+      "topdog_open": true,
+      "closes": "2027-01-11",
+      "status": "open",
+      "status_label": "Open (verified)",
+      "verified": true,
+      "entry_url": "https://www.topdogevents.com.au/trials/2430",
+      "open_now": true,
       "is_past": false,
+      "schedule_url": "https://www.topdogevents.com.au/trials/2430/schedule/get",
+      "classes": [
+        "Novice",
+        "Advanced",
+        "Excellent",
+        "Masters"
+      ],
       "club": "Oxley Dog Training Club Inc"
     },
     {
@@ -3830,6 +3865,30 @@
       "open_now": false,
       "is_past": false,
       "club": "Samoyed Club of Vic Inc"
+    },
+    {
+      "title": "Western Classic Agility, Jumping & Teams 2027",
+      "start": "2027-02-28",
+      "end": "2027-02-28",
+      "location": "602 Warton Road, Southern River, WA, 6110",
+      "url": "https://www.topdogevents.com.au/trials/2419",
+      "category": "Agility",
+      "cancelled": false,
+      "region": "WA",
+      "color": "#16887a",
+      "closes": "2027-02-24",
+      "topdog_open": true,
+      "source": "Top Dog Events",
+      "sources": [
+        "Top Dog Events"
+      ],
+      "status": "open",
+      "status_label": "Open (verified)",
+      "verified": true,
+      "entry_url": "https://www.topdogevents.com.au/trials/2419",
+      "open_now": true,
+      "is_past": false,
+      "club": "Western Classic Working Party"
     },
     {
       "title": "Western Classic Scent Work 2027",
@@ -7480,15 +7539,16 @@
       "source": "Top Dog Events",
       "sources": [
         "Top Dog Events",
-        "Dogs Victoria (official calendar)"
+        "Dogs Victoria (official calendar)",
+        "Dogs Victoria (Vic Dog Trials)"
       ],
       "status": "open",
       "status_label": "Open (verified)",
       "verified": true,
       "entry_url": "https://www.topdogevents.com.au/trials/2408",
+      "schedule_url": "https://vicdog.com/wp-content/uploads/2026/12/20260408-Australian-Shepherd-Club-Scent-Work-Schedule.pdf",
       "open_now": true,
       "is_past": false,
-      "schedule_url": "https://www.topdogevents.com.au/trials/2408/schedule/get",
       "classes": [
         "Novice"
       ],
@@ -7555,19 +7615,20 @@
       "breed": "bearded collie",
       "sources": [
         "Top Dog Events",
-        "Dogs Victoria (official calendar)"
+        "Dogs Victoria (official calendar)",
+        "Dogs Victoria (Vic Dog Trials)"
       ],
       "status": "open",
       "status_label": "Open (verified)",
       "verified": true,
       "entry_url": "https://www.topdogevents.com.au/trials/2409",
+      "schedule_url": "https://vicdog.com/wp-content/uploads/2026/12/20260409-Bearded-Collie-Club-Scent-Work-Schedule.pdf",
+      "club": "Bearded Collie Club Victoria",
       "open_now": true,
       "is_past": false,
-      "schedule_url": "https://www.topdogevents.com.au/trials/2409/schedule/get",
       "classes": [
         "Advanced"
-      ],
-      "club": "Bearded Collie Club Victoria"
+      ]
     },
     {
       "title": "Cairns \u2013 Scent Work",
@@ -41336,6 +41397,33 @@
       "closes": null,
       "entry_url": null,
       "schedule_url": null,
+      "catalogue_url": null,
+      "classes": null,
+      "address": null,
+      "open_now": false,
+      "is_past": false
+    },
+    {
+      "title": "East Gippsland Dog Obedience Club Inc \u2013 Trick Dog Tests \u2013 Rally Obedience",
+      "club": "East Gippsland Dog Obedience Club Inc \u2013 Trick Dog Tests",
+      "start": "2027-03-21",
+      "end": "2027-03-21",
+      "location": "",
+      "url": "https://vicdog.com/events/20270321-east-gippsland-trick-dog-tests/",
+      "category": "Rally Obedience",
+      "region": "VIC",
+      "source": "Dogs Victoria (Vic Dog Trials)",
+      "sources": [
+        "Dogs Victoria (Vic Dog Trials)"
+      ],
+      "color": "#3aa657",
+      "cancelled": false,
+      "status": "approved_not_open",
+      "status_label": "Approved (unverified)",
+      "verified": false,
+      "closes": "2027-03-12",
+      "entry_url": null,
+      "schedule_url": "https://vicdog.com/wp-content/uploads/2026/12/20270321-East-Gippsland-Tricks-Schedule.pdf",
       "catalogue_url": null,
       "classes": null,
       "address": null,
