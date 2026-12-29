@@ -1,7 +1,7 @@
 {
-  "generated": "2026-12-27T20:24:41+00:00",
+  "generated": "2026-12-29T00:30:04+00:00",
   "year": 2026,
-  "count": 2810,
+  "count": 2811,
   "sources": [
     {
       "name": "Dogs ACT",
@@ -41270,7 +41270,7 @@
       "classes": [
         "Advanced"
       ],
-      "club": "Stellar Dogs Training and Education"
+      "club": "Stellar Dogs Training & Education - Summer Scentwork Courses (Nov-Dec)"
     },
     {
       "title": "Sw Sub Committee \u2013 Scent Work",
@@ -42538,6 +42538,34 @@
       "club": "Wigglebutts Boarding Training and Agility"
     },
     {
+      "title": "The Pointer Club of South Australia Inc - Twilight SprintDog Trials - DECEMBER 2026",
+      "start": "2026-12-27",
+      "end": "2026-12-28",
+      "location": "The Pointer Club of South Australia Inc",
+      "url": "https://www.topdogevents.com.au/trials/2342",
+      "category": "Sprint",
+      "cancelled": false,
+      "region": "SA",
+      "color": "#c9a227",
+      "closes": null,
+      "topdog_open": true,
+      "source": "Top Dog Events",
+      "breed_group": "Group 3 (Gundogs)",
+      "breed": "pointer",
+      "sources": [
+        "Top Dog Events"
+      ],
+      "status": "closed",
+      "status_label": "Entries closed",
+      "verified": true,
+      "entry_url": "https://www.topdogevents.com.au/trials/2342",
+      "open_now": false,
+      "is_past": true,
+      "schedule_url": "https://www.topdogevents.com.au/trials/2342/schedule/get",
+      "catalogue_url": "https://www.topdogevents.com.au/trials/2342/catalogue/get",
+      "club": "The Pointer Club of South Australia Inc"
+    },
+    {
       "title": "WSSW - Giddy Up Ultimate Trial",
       "start": "2026-12-27",
       "end": "2026-12-27",
@@ -42655,6 +42683,7 @@
       "open_now": false,
       "is_past": false,
       "schedule_url": "https://www.topdogevents.com.au/trials/2257/schedule/get",
+      "catalogue_url": "https://www.topdogevents.com.au/trials/2257/catalogue/get",
       "club": "Gawler Dog Training Club Inc."
     },
     {
@@ -42687,7 +42716,7 @@
       "title": "Jumpers, Gamblers NYE FR Trial - Fancy Dress",
       "start": "2026-12-31",
       "end": "2026-12-31",
-      "location": "Dogs Qld Sports Grounds, 247 King Ave, Durack  Qld  4077",
+      "location": "247 King Avenue, Durack, QLD, 4077",
       "url": "https://www.topdogevents.com.au/trials/2177",
       "category": "Agility",
       "cancelled": false,
