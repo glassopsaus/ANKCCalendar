@@ -1,7 +1,7 @@
 {
-  "generated": "2026-12-29T22:05:36+00:00",
+  "generated": "2026-12-30T21:51:41+00:00",
   "year": 2026,
-  "count": 2811,
+  "count": 2807,
   "sources": [
     {
       "name": "Dogs ACT",
@@ -42661,106 +42661,6 @@
       "club": "Dogs Victoria New Years Committee AM"
     },
     {
-      "title": "Gawler Dog Training Club - Rally Trial - New Years Eve",
-      "start": "2026-12-31",
-      "end": "2026-12-31",
-      "location": "Gawler Dog Training Club Inc.",
-      "url": "https://www.topdogevents.com.au/trials/2257",
-      "category": "Rally Obedience",
-      "cancelled": false,
-      "region": "SA",
-      "color": "#c9a227",
-      "closes": "2026-12-17",
-      "topdog_open": false,
-      "source": "Top Dog Events",
-      "sources": [
-        "Top Dog Events"
-      ],
-      "status": "closed",
-      "status_label": "Entries closed",
-      "verified": true,
-      "entry_url": "https://www.topdogevents.com.au/trials/2257",
-      "open_now": false,
-      "is_past": false,
-      "schedule_url": "https://www.topdogevents.com.au/trials/2257/schedule/get",
-      "catalogue_url": "https://www.topdogevents.com.au/trials/2257/catalogue/get",
-      "club": "Gawler Dog Training Club Inc."
-    },
-    {
-      "title": "Gawler Dog Training Club- Double Tricks - New Years Eve",
-      "start": "2026-12-31",
-      "end": "2026-12-31",
-      "location": "Willaston, South Australia 5118",
-      "url": "https://www.topdogevents.com.au/trials/2256",
-      "category": "Trick Dog",
-      "cancelled": false,
-      "region": "SA",
-      "color": "#c9a227",
-      "closes": "2026-12-17",
-      "topdog_open": false,
-      "source": "Top Dog Events",
-      "sources": [
-        "Top Dog Events"
-      ],
-      "status": "closed",
-      "status_label": "Entries closed",
-      "verified": true,
-      "entry_url": "https://www.topdogevents.com.au/trials/2256",
-      "open_now": false,
-      "is_past": false,
-      "schedule_url": "https://www.topdogevents.com.au/trials/2256/schedule/get",
-      "catalogue_url": "https://www.topdogevents.com.au/trials/2256/catalogue/get",
-      "club": "Gawler Dog Training Club Inc."
-    },
-    {
-      "title": "Jumpers, Gamblers NYE FR Trial - Fancy Dress",
-      "start": "2026-12-31",
-      "end": "2026-12-31",
-      "location": "247 King Avenue, Durack, QLD, 4077",
-      "url": "https://www.topdogevents.com.au/trials/2177",
-      "category": "Agility",
-      "cancelled": false,
-      "region": "QLD",
-      "color": "#c0392b",
-      "closes": "2026-12-27",
-      "topdog_open": false,
-      "source": "Top Dog Events",
-      "sources": [
-        "Top Dog Events"
-      ],
-      "status": "closed",
-      "status_label": "Entries closed",
-      "verified": true,
-      "entry_url": "https://www.topdogevents.com.au/trials/2177",
-      "open_now": false,
-      "is_past": false,
-      "club": "Queensland Dog Sports - Agility Sub-Committee"
-    },
-    {
-      "title": "Stellar Dogs Training & Education - Summer Scentwork Courses (Jan 2027)",
-      "start": "2026-12-31",
-      "end": "2026-12-31",
-      "location": "Stellar Dogs Training and Education",
-      "url": "https://www.topdogevents.com.au/trials/2425",
-      "category": "Scent Work",
-      "cancelled": false,
-      "region": "WA",
-      "color": "#16887a",
-      "closes": "2026-12-31",
-      "topdog_open": true,
-      "source": "Top Dog Events",
-      "sources": [
-        "Top Dog Events"
-      ],
-      "status": "open",
-      "status_label": "Open (verified)",
-      "verified": true,
-      "entry_url": "https://www.topdogevents.com.au/trials/2425",
-      "open_now": true,
-      "is_past": false,
-      "club": "Stellar Dogs Training and Education"
-    },
-    {
       "title": "Precision Agility Academy \u2013 Agility Trial (Twilight) \u2013 Rally Obedience",
       "club": "Precision Agility Academy \u2013 Agility Trial (Twilight)",
       "start": "2026-02-21",
@@ -69660,7 +69560,7 @@
       "verified": false,
       "entry_url": null,
       "open_now": false,
-      "is_past": false,
+      "is_past": true,
       "club": "Bay City All Breeds Kennel Club \u2013 Conformation"
     },
     {

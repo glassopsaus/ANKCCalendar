@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-29T22:13:44+00:00",
+  "generated": "2026-12-30T21:59:07+00:00",
   "year": 2027,
   "count": 1890,
   "sources": [
@@ -104,42 +104,18 @@
       "region": "SA",
       "color": "#c9a227",
       "closes": "2026-12-31",
-      "topdog_open": true,
-      "source": "Top Dog Events",
-      "sources": [
-        "Top Dog Events"
-      ],
-      "status": "open",
-      "status_label": "Open (verified)",
-      "verified": true,
-      "entry_url": "https://www.topdogevents.com.au/trials/2427",
-      "open_now": true,
-      "is_past": false,
-      "club": "Para District Obedience Dog Club"
-    },
-    {
-      "title": "CASSA Novelty Challenge",
-      "start": "2027-01-02",
-      "end": "2027-01-02",
-      "location": "17 Royal Street, Kenwick",
-      "url": "https://www.topdogevents.com.au/trials/2387",
-      "category": "Scent Work",
-      "cancelled": false,
-      "region": "WA",
-      "color": "#16887a",
-      "closes": "2026-12-28",
       "topdog_open": false,
       "source": "Top Dog Events",
       "sources": [
         "Top Dog Events"
       ],
-      "status": "closed",
-      "status_label": "Entries closed",
+      "status": "closing_today",
+      "status_label": "Closing today",
       "verified": true,
-      "entry_url": "https://www.topdogevents.com.au/trials/2387",
+      "entry_url": "https://www.topdogevents.com.au/trials/2427",
       "open_now": false,
       "is_past": false,
-      "club": "CASSA Events"
+      "club": "Para District Obedience Dog Club"
     },
     {
       "title": "New Year's Resolutions 2027",
@@ -271,18 +247,18 @@
       "region": "SA",
       "color": "#c9a227",
       "closes": "2026-12-31",
-      "topdog_open": true,
+      "topdog_open": false,
       "source": "Top Dog Events",
       "breed_group": "Group 3 (Gundogs)",
       "breed": "vizsla",
       "sources": [
         "Top Dog Events"
       ],
-      "status": "open",
-      "status_label": "Open (verified)",
+      "status": "closing_today",
+      "status_label": "Closing today",
       "verified": true,
       "entry_url": "https://www.topdogevents.com.au/trials/2346",
-      "open_now": true,
+      "open_now": false,
       "is_past": false,
       "club": "Hungarian Vizsla Club of SA Inc"
     },
@@ -2018,6 +1994,30 @@
       "open_now": false,
       "is_past": false,
       "club": "Bega Valley Kennel & Training Club Inc"
+    },
+    {
+      "title": "CASSA Novelty Challenge",
+      "start": "2027-02-06",
+      "end": "2027-02-06",
+      "location": "17 Royal Street, Kenwick",
+      "url": "https://www.topdogevents.com.au/trials/2387",
+      "category": "Scent Work",
+      "cancelled": false,
+      "region": "WA",
+      "color": "#16887a",
+      "closes": "2027-02-01",
+      "topdog_open": true,
+      "source": "Top Dog Events",
+      "sources": [
+        "Top Dog Events"
+      ],
+      "status": "open",
+      "status_label": "Open (verified)",
+      "verified": true,
+      "entry_url": "https://www.topdogevents.com.au/trials/2387",
+      "open_now": true,
+      "is_past": false,
+      "club": "CASSA Events"
     },
     {
       "title": "Classic Dog Show",
