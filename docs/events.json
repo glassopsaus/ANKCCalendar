@@ -1,7 +1,7 @@
 {
-  "generated": "2026-12-30T21:51:41+00:00",
+  "generated": "2026-12-31T21:46:41+00:00",
   "year": 2026,
-  "count": 2807,
+  "count": 2811,
   "sources": [
     {
       "name": "Dogs ACT",
@@ -41828,9 +41828,8 @@
         "Dogs West (WA calendar)",
         "Top Dog Events"
       ],
-      "topdog_open": true,
-      "status": "closed",
-      "status_label": "Entries closed",
+      "status": "listed",
+      "status_label": "Listed (verified)",
       "verified": true,
       "entry_url": "https://www.topdogevents.com.au/trials/2249",
       "open_now": false,
@@ -41934,28 +41933,6 @@
       "is_past": true
     },
     {
-      "title": "Championship Shows - ACT Ladies & Canberra All Breeds Kennel Clubs",
-      "start": "2026-12-05",
-      "end": "2026-12-06",
-      "location": "Dogs ACT Canine Complex, Exhibition Park, Cnr Stirling Ave & Federal Highway, Mitchell, ACT., Canberra, ACT, Australia",
-      "url": "https://dogsact.org.au/event/championship-shows-act-ladies-canberra-all-breeds-kennel-clubs-2/",
-      "category": "Conformation",
-      "source": "Dogs ACT",
-      "cancelled": false,
-      "region": "ACT",
-      "color": "#1d6fb8",
-      "sources": [
-        "Dogs ACT"
-      ],
-      "status": "approved_not_open",
-      "status_label": "Approved (unverified)",
-      "verified": false,
-      "entry_url": null,
-      "open_now": false,
-      "is_past": true,
-      "club": "Dogs ACT Canine Complex, Exhibition Park, Cnr Stirling Ave & Federal Highway, Mitchell, ACT., Canberra, ACT, Australia"
-    },
-    {
       "title": "Hawkesbury Dog Agility Club December Trial 2026",
       "start": "2026-12-05",
       "end": "2026-12-05",
@@ -41966,13 +41943,13 @@
       "region": "NSW",
       "color": "#7a3ea6",
       "closes": null,
-      "topdog_open": true,
+      "topdog_open": false,
       "source": "Top Dog Events",
       "sources": [
         "Top Dog Events"
       ],
-      "status": "closed",
-      "status_label": "Entries closed",
+      "status": "listed",
+      "status_label": "Listed (verified)",
       "verified": true,
       "entry_url": "https://www.topdogevents.com.au/trials/2237",
       "open_now": false,
@@ -41991,13 +41968,13 @@
       "region": "SA",
       "color": "#c9a227",
       "closes": null,
-      "topdog_open": true,
+      "topdog_open": false,
       "source": "Top Dog Events",
       "sources": [
         "Top Dog Events"
       ],
-      "status": "closed",
-      "status_label": "Entries closed",
+      "status": "listed",
+      "status_label": "Listed (verified)",
       "verified": true,
       "entry_url": "https://www.topdogevents.com.au/trials/2223",
       "open_now": false,
@@ -42416,28 +42393,6 @@
       "club": "Setter Club of SA Inc"
     },
     {
-      "title": "Scent Work Trial - CSSC",
-      "start": "2026-12-17",
-      "end": "2026-12-17",
-      "location": "ACT",
-      "url": "https://dogsact.org.au/event/scent-work-trial-cssc-7/",
-      "category": "Scent Work",
-      "source": "Dogs ACT",
-      "cancelled": false,
-      "region": "ACT",
-      "color": "#1d6fb8",
-      "sources": [
-        "Dogs ACT"
-      ],
-      "status": "approved_not_open",
-      "status_label": "Approved (unverified)",
-      "verified": false,
-      "entry_url": null,
-      "open_now": false,
-      "is_past": true,
-      "club": "Scent Work Trial - CSSC"
-    },
-    {
       "title": "CSSC Scent Work Trial",
       "start": "2026-12-18",
       "end": "2026-12-18",
@@ -42460,28 +42415,6 @@
       "open_now": false,
       "is_past": true,
       "club": "CSSC Scent Work Trial"
-    },
-    {
-      "title": "Scent Work Trial - Canberra Scent Sport Club",
-      "start": "2026-12-18",
-      "end": "2026-12-18",
-      "location": "ACT",
-      "url": "https://dogsact.org.au/event/scent-work-trial-canberra-scent-sport-club-19/",
-      "category": "Scent Work",
-      "source": "Dogs ACT",
-      "cancelled": false,
-      "region": "ACT",
-      "color": "#1d6fb8",
-      "sources": [
-        "Dogs ACT"
-      ],
-      "status": "approved_not_open",
-      "status_label": "Approved (unverified)",
-      "verified": false,
-      "entry_url": null,
-      "open_now": false,
-      "is_past": true,
-      "club": "Scent Work Trial - Canberra Scent Sport Club"
     },
     {
       "title": "Mock Trial Excellent and Masters Mock",
@@ -42614,7 +42547,7 @@
       "verified": false,
       "entry_url": null,
       "open_now": false,
-      "is_past": false
+      "is_past": true
     },
     {
       "title": "Agility Subcommittee \u2013 Agility",
@@ -42636,7 +42569,7 @@
       "verified": false,
       "entry_url": null,
       "open_now": false,
-      "is_past": false
+      "is_past": true
     },
     {
       "title": "Dogs Victoria New Years Committee AM",
@@ -42657,8 +42590,109 @@
       "verified": false,
       "entry_url": null,
       "open_now": false,
-      "is_past": false,
+      "is_past": true,
       "club": "Dogs Victoria New Years Committee AM"
+    },
+    {
+      "title": "Gawler Dog Training Club - Rally Trial - New Years Eve",
+      "start": "2026-12-31",
+      "end": "2026-12-31",
+      "location": "Gawler Dog Training Club Inc.",
+      "url": "https://www.topdogevents.com.au/trials/2257",
+      "category": "Rally Obedience",
+      "cancelled": false,
+      "region": "SA",
+      "color": "#c9a227",
+      "closes": null,
+      "topdog_open": true,
+      "source": "Top Dog Events",
+      "sources": [
+        "Top Dog Events"
+      ],
+      "status": "closed",
+      "status_label": "Entries closed",
+      "verified": true,
+      "entry_url": "https://www.topdogevents.com.au/trials/2257",
+      "open_now": false,
+      "is_past": true,
+      "schedule_url": "https://www.topdogevents.com.au/trials/2257/schedule/get",
+      "catalogue_url": "https://www.topdogevents.com.au/trials/2257/catalogue/get",
+      "club": "Gawler Dog Training Club Inc."
+    },
+    {
+      "title": "Gawler Dog Training Club- Double Tricks - New Years Eve",
+      "start": "2026-12-31",
+      "end": "2026-12-31",
+      "location": "Willaston, South Australia 5118",
+      "url": "https://www.topdogevents.com.au/trials/2256",
+      "category": "Trick Dog",
+      "cancelled": false,
+      "region": "SA",
+      "color": "#c9a227",
+      "closes": null,
+      "topdog_open": true,
+      "source": "Top Dog Events",
+      "sources": [
+        "Top Dog Events"
+      ],
+      "status": "closed",
+      "status_label": "Entries closed",
+      "verified": true,
+      "entry_url": "https://www.topdogevents.com.au/trials/2256",
+      "open_now": false,
+      "is_past": true,
+      "schedule_url": "https://www.topdogevents.com.au/trials/2256/schedule/get",
+      "catalogue_url": "https://www.topdogevents.com.au/trials/2256/catalogue/get",
+      "club": "Gawler Dog Training Club Inc."
+    },
+    {
+      "title": "Jumpers, Gamblers NYE FR Trial - Fancy Dress",
+      "start": "2026-12-31",
+      "end": "2026-12-31",
+      "location": "247 King Avenue, Durack, QLD, 4077",
+      "url": "https://www.topdogevents.com.au/trials/2177",
+      "category": "Agility",
+      "cancelled": false,
+      "region": "QLD",
+      "color": "#c0392b",
+      "closes": null,
+      "topdog_open": true,
+      "source": "Top Dog Events",
+      "sources": [
+        "Top Dog Events"
+      ],
+      "status": "closed",
+      "status_label": "Entries closed",
+      "verified": true,
+      "entry_url": "https://www.topdogevents.com.au/trials/2177",
+      "open_now": false,
+      "is_past": true,
+      "catalogue_url": "https://www.topdogevents.com.au/trials/2177/catalogue/get",
+      "club": "Queensland Dog Sports - Agility Sub-Committee"
+    },
+    {
+      "title": "Stellar Dogs Training & Education - Summer Scentwork Courses (Jan 2027)",
+      "start": "2026-12-31",
+      "end": "2026-12-31",
+      "location": "Stellar Dogs Training and Education",
+      "url": "https://www.topdogevents.com.au/trials/2425",
+      "category": "Scent Work",
+      "cancelled": false,
+      "region": "WA",
+      "color": "#16887a",
+      "closes": null,
+      "topdog_open": true,
+      "source": "Top Dog Events",
+      "sources": [
+        "Top Dog Events"
+      ],
+      "status": "closed",
+      "status_label": "Entries closed",
+      "verified": true,
+      "entry_url": "https://www.topdogevents.com.au/trials/2425",
+      "open_now": false,
+      "is_past": true,
+      "club": "Stellar Dogs Training and Education"
     },
     {
       "title": "Precision Agility Academy \u2013 Agility Trial (Twilight) \u2013 Rally Obedience",
@@ -43982,6 +44016,72 @@
       "address": null,
       "open_now": false,
       "is_past": true
+    },
+    {
+      "title": "Championship Shows - ACT Ladies & Canberra All Breeds Kennel Clubs",
+      "start": "2026-12-05",
+      "end": "2026-12-06",
+      "location": "Dogs ACT Canine Complex, Exhibition Park, Cnr Stirling Ave & Federal Highway, Mitchell, ACT., Canberra, ACT, Australia",
+      "url": "https://dogsact.org.au/event/championship-shows-act-ladies-canberra-all-breeds-kennel-clubs-2/",
+      "category": "Conformation",
+      "source": "Dogs ACT",
+      "cancelled": false,
+      "region": "ACT",
+      "color": "#1d6fb8",
+      "sources": [
+        "Dogs ACT"
+      ],
+      "status": "approved_not_open",
+      "status_label": "Approved (unverified)",
+      "verified": false,
+      "entry_url": null,
+      "open_now": false,
+      "is_past": true,
+      "club": "Dogs ACT Canine Complex, Exhibition Park, Cnr Stirling Ave & Federal Highway, Mitchell, ACT., Canberra, ACT, Australia"
+    },
+    {
+      "title": "Scent Work Trial - CSSC",
+      "start": "2026-12-17",
+      "end": "2026-12-17",
+      "location": "ACT",
+      "url": "https://dogsact.org.au/event/scent-work-trial-cssc-7/",
+      "category": "Scent Work",
+      "source": "Dogs ACT",
+      "cancelled": false,
+      "region": "ACT",
+      "color": "#1d6fb8",
+      "sources": [
+        "Dogs ACT"
+      ],
+      "status": "approved_not_open",
+      "status_label": "Approved (unverified)",
+      "verified": false,
+      "entry_url": null,
+      "open_now": false,
+      "is_past": true,
+      "club": "Scent Work Trial - CSSC"
+    },
+    {
+      "title": "Scent Work Trial - Canberra Scent Sport Club",
+      "start": "2026-12-18",
+      "end": "2026-12-18",
+      "location": "ACT",
+      "url": "https://dogsact.org.au/event/scent-work-trial-canberra-scent-sport-club-19/",
+      "category": "Scent Work",
+      "source": "Dogs ACT",
+      "cancelled": false,
+      "region": "ACT",
+      "color": "#1d6fb8",
+      "sources": [
+        "Dogs ACT"
+      ],
+      "status": "approved_not_open",
+      "status_label": "Approved (unverified)",
+      "verified": false,
+      "entry_url": null,
+      "open_now": false,
+      "is_past": true,
+      "club": "Scent Work Trial - Canberra Scent Sport Club"
     },
     {
       "title": "2026 Agility Nationals Qld Photo Fundraiser (Dogs Queensland Agility Committee) \u2013 Admin",
@@ -69583,7 +69683,7 @@
       "verified": false,
       "entry_url": null,
       "open_now": false,
-      "is_past": false,
+      "is_past": true,
       "club": "Medowie & District All Breeds Kennel Club \u2013 Conformation"
     },
     {
