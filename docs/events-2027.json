@@ -1,7 +1,7 @@
 {
-  "generated": "2026-12-31T21:54:06+00:00",
+  "generated": "2027-01-01T22:08:03+00:00",
   "year": 2027,
-  "count": 1891,
+  "count": 1890,
   "sources": [
     {
       "name": "Dogs ACT",
@@ -90,21 +90,21 @@
       "verified": false,
       "entry_url": null,
       "open_now": false,
-      "is_past": false,
+      "is_past": true,
       "club": "Dogs Victoria New Year Committee"
     },
     {
-      "title": "New Year's Resolutions 2027",
-      "start": "2027-01-02",
-      "end": "2027-01-03",
+      "title": "PDODC MEMBERS ONLY - Suspended Hides Workshop Mock",
+      "start": "2027-01-01",
+      "end": "2027-01-01",
       "location": "Para District Obedience Dog Club",
-      "url": "https://www.topdogevents.com.au/trials/2266",
-      "category": "Scent Work",
+      "url": "https://www.topdogevents.com.au/trials/2427",
+      "category": "Other",
       "cancelled": false,
       "region": "SA",
       "color": "#c9a227",
-      "closes": "2026-12-19",
-      "topdog_open": false,
+      "closes": null,
+      "topdog_open": true,
       "source": "Top Dog Events",
       "sources": [
         "Top Dog Events"
@@ -112,14 +112,9 @@
       "status": "closed",
       "status_label": "Entries closed",
       "verified": true,
-      "entry_url": "https://www.topdogevents.com.au/trials/2266",
+      "entry_url": "https://www.topdogevents.com.au/trials/2427",
       "open_now": false,
-      "is_past": false,
-      "schedule_url": "https://www.topdogevents.com.au/trials/2266/schedule/get",
-      "classes": [
-        "Advanced",
-        "Excellent"
-      ],
+      "is_past": true,
       "club": "Para District Obedience Dog Club"
     },
     {
@@ -213,32 +208,6 @@
       "club": "Wollondilly All Breeds Kennel Club Inc \u2013 Conformation"
     },
     {
-      "title": "\ud83c\udf9f\ufe0f Hungarian Vizsla Club of SA SprintDog\u2122 Guaranteed Entry Raffle",
-      "start": "2027-01-02",
-      "end": "2027-01-02",
-      "location": "Hungarian Vizsla Club of SA Inc",
-      "url": "https://www.topdogevents.com.au/trials/2346",
-      "category": "Admin",
-      "cancelled": false,
-      "region": "SA",
-      "color": "#c9a227",
-      "closes": "2026-12-31",
-      "topdog_open": false,
-      "source": "Top Dog Events",
-      "breed_group": "Group 3 (Gundogs)",
-      "breed": "vizsla",
-      "sources": [
-        "Top Dog Events"
-      ],
-      "status": "closed",
-      "status_label": "Entries closed",
-      "verified": true,
-      "entry_url": "https://www.topdogevents.com.au/trials/2346",
-      "open_now": false,
-      "is_past": false,
-      "club": "Hungarian Vizsla Club of SA Inc"
-    },
-    {
       "title": "DOGS NSW Fast N Furious Working Party \u2013 Conformation",
       "start": "2027-01-03",
       "end": "2027-01-03",
@@ -301,16 +270,16 @@
       "region": "SA",
       "color": "#c9a227",
       "closes": "2027-01-02",
-      "topdog_open": true,
+      "topdog_open": false,
       "source": "Top Dog Events",
       "sources": [
         "Top Dog Events"
       ],
-      "status": "open",
-      "status_label": "Open (verified)",
+      "status": "closing_today",
+      "status_label": "Closing today",
       "verified": true,
       "entry_url": "https://www.topdogevents.com.au/trials/2332",
-      "open_now": true,
+      "open_now": false,
       "is_past": false,
       "club": "Dances with Dogs Club of SA"
     },
@@ -378,8 +347,8 @@
       "sources": [
         "Top Dog Events"
       ],
-      "status": "closing_today",
-      "status_label": "Closing today",
+      "status": "closed",
+      "status_label": "Entries closed",
       "verified": true,
       "entry_url": "https://www.topdogevents.com.au/trials/2310",
       "open_now": false,
@@ -498,16 +467,16 @@
       "region": "TAS",
       "color": "#c8632a",
       "closes": "2027-01-02",
-      "topdog_open": true,
+      "topdog_open": false,
       "source": "Top Dog Events",
       "sources": [
         "Top Dog Events"
       ],
-      "status": "open",
-      "status_label": "Open (verified)",
+      "status": "closing_today",
+      "status_label": "Closing today",
       "verified": true,
       "entry_url": "https://www.topdogevents.com.au/trials/2324",
-      "open_now": true,
+      "open_now": false,
       "is_past": false,
       "schedule_url": "https://www.topdogevents.com.au/trials/2324/schedule/get",
       "club": "Canine Performance Association of Tasmania"
@@ -523,17 +492,17 @@
       "region": "NSW",
       "color": "#7a3ea6",
       "closes": "2027-01-02",
-      "topdog_open": true,
+      "topdog_open": false,
       "source": "Top Dog Events",
       "sources": [
         "Top Dog Events",
         "Dogs NSW"
       ],
-      "status": "open",
-      "status_label": "Open (verified)",
+      "status": "closing_today",
+      "status_label": "Closing today",
       "verified": true,
       "entry_url": "https://www.topdogevents.com.au/trials/2394",
-      "open_now": true,
+      "open_now": false,
       "is_past": false,
       "classes": [
         "Novice",
@@ -554,16 +523,16 @@
       "region": "TAS",
       "color": "#c8632a",
       "closes": "2027-01-02",
-      "topdog_open": true,
+      "topdog_open": false,
       "source": "Top Dog Events",
       "sources": [
         "Top Dog Events"
       ],
-      "status": "open",
-      "status_label": "Open (verified)",
+      "status": "closing_today",
+      "status_label": "Closing today",
       "verified": true,
       "entry_url": "https://www.topdogevents.com.au/trials/2325",
-      "open_now": true,
+      "open_now": false,
       "is_past": false,
       "schedule_url": "https://www.topdogevents.com.au/trials/2325/schedule/get",
       "club": "Canine Performance Association of Tasmania"
@@ -40829,8 +40798,8 @@
       "club": "Newcastle Toy & All Breeds Kennel Club \u2013 Conformation"
     },
     {
-      "title": "Precision Agility Academy \u2013 Agility Trial \u2013 Rally Obedience",
-      "club": "Precision Agility Academy \u2013 Agility Trial",
+      "title": "Precision Agility Academy \u2013 Agility & Jumping Trial (Twilight) \u2013 Rally Obedience",
+      "club": "Precision Agility Academy \u2013 Agility & Jumping Trial (Twilight)",
       "start": "2027-02-20",
       "end": "2027-02-20",
       "location": "",
@@ -40846,9 +40815,9 @@
       "status": "approved_not_open",
       "status_label": "Approved (unverified)",
       "verified": false,
-      "closes": null,
+      "closes": "2027-02-14",
       "entry_url": null,
-      "schedule_url": null,
+      "schedule_url": "https://vicdog.com/wp-content/uploads/2027/01/20270220-Precision-Agility-Schedule.pdf",
       "catalogue_url": null,
       "classes": null,
       "address": null,

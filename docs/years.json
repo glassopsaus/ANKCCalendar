@@ -1,21 +1,21 @@
 {
-  "generated": "2026-12-31T21:40:25+00:00",
-  "current_year": 2026,
+  "generated": "2027-01-01T21:55:00+00:00",
+  "current_year": 2027,
   "years": [
     {
-      "year": 2025,
-      "count": 1625,
-      "frozen": true,
-      "stable_runs": 5,
-      "signature": "6c611020ac6246952dae36307b361e7956868a7f19bf21085793f7fa6d56307e"
-    },
-    {
       "year": 2026,
-      "count": 2811
+      "count": 2758,
+      "signature": "ce1d053010ddf7c0aa5f5fd20b6c3f9839a930bc0dadec6a5df5e94fdb3c5a92",
+      "stable_runs": 1,
+      "frozen": false
     },
     {
       "year": 2027,
-      "count": 1891
+      "count": 1890
+    },
+    {
+      "year": 2028,
+      "count": 252
     }
   ]
 }
